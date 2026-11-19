@@ -1,52 +1,48 @@
-# Curs ASFAN – Introducere în ufologie (seria a patra)
+# ASFAN Course – Introduction to Ufology (fourth series)
 
-Site-ul cursului gratuit online **„Introducere în ufologie”** (seria a patra, 18 noiembrie 2026 – 26 mai 2027, miercuri 19:00–21:00, prin ZOOM), organizat de **ASFAN** – Asociația pentru studiul fenomenelor aerospațiale neidentificate. Coordonator: Dan D. Farcaș.
+**English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Adresa:** <https://curs.asfan.online> · **ASFAN:** <https://www.asfanufo.ro>
+Version: 0.1.0 · Last updated: 2026-11-19
 
-[Română](https://curs.asfan.online/) · [English](https://curs.asfan.online/en/) · [Français](https://curs.asfan.online/fr/) · [Italiano](https://curs.asfan.online/it/) · [Español](https://curs.asfan.online/es/) · [Português](https://curs.asfan.online/pt/) · [Deutsch](https://curs.asfan.online/de/) · [Magyar](https://curs.asfan.online/hu/)
+Website of the free online course **“Introduction to Ufology”** (fourth series, 18 November 2026 – 26 May 2027, Wednesdays 19:00–21:00 Romania time, via ZOOM), organised by **ASFAN** – the Association for the Study of Unidentified Aerospace Phenomena. Coordinator: Dan D. Farcaș.
 
-## Conținut
+**Address:** <https://curs.asfan.online> · **ASFAN:** <https://www.asfanufo.ro>
 
-| Ce | Unde |
+## Contents
+
+| What | Where |
 |---|---|
-| Site static, o singură pagină pe limbă (servit de GitHub Pages) | rădăcina depozitului: `index.html` (secțiuni: invitație, program, înscriere, QR) |
-| Redirecționări de la adresele vechi (`program.html`, `sesiune-N.html` etc.) și pagina 404 | `*.html` din rădăcină, `404.html` |
-| Domeniul propriu | `CNAME` (**nu se șterge**; `build.py` îl regenerează) |
-| Celelalte 7 limbi | `en/ fr/ it/ es/ pt/ de/ hu/` (aceeași structură; `hreflang` + `sitemap.xml`) |
-| Variantă într-un singur fișier HTML (offline, toate limbile) | se generează în `dist/` (necomisă); variantele livrate sunt pe ramura `variante` |
-| Imagini ale afișului, doar pentru varianta cu afiș | `src/art/` |
-| Imagini, CSS, JS, fonturi, coduri QR | `assets/` |
-| Calendare `.ics` (câte unul pe sesiune + cursul complet, per limbă) | `calendar/` |
-| Sursa generatorului și traducerile | `src/` |
+| Static site, one page per language (served by GitHub Pages) | repository root: `index.html` (sections: invitation, programme, registration, QR) |
+| Redirects from the old addresses (`program.html`, `sesiune-N.html`, etc.) and the 404 page | `*.html` in the root, `404.html` |
+| Custom domain | `CNAME` (**do not delete**; `build.py` regenerates it) |
+| The other 7 languages | `en/ fr/ it/ es/ pt/ de/ hu/` (same structure; `hreflang` + `sitemap.xml`) |
+| Single-file HTML edition (offline, all languages) | generated in `dist/` (not committed); the delivered variants are on the `variante` branch |
+| Poster images, only for the poster variant | `src/art/` |
+| Images, CSS, JS, fonts, QR codes | `assets/` |
+| Calendars `.ics` (one per session + the full course, per language) | `calendar/` |
+| Generator source and translations | `src/` |
 
-Două teme de design (**Moai** și **Anzi**, implicit Moai), reproducând afișele cursului pe desktop, cu variante optimizate pentru tabletă și mobil.
+Two design themes (**Moai** and **Anzi**, Moai by default), reproducing the course posters on desktop, with variants optimised for tablet and mobile.
 
-## Regenerare
+## Regeneration
 
 ```bash
 pip install segno pillow
-python3 src/build.py          # regenerează site-ul (8 limbi) în rădăcina depozitului
-python3 src/build_single.py   # regenerează dist/curs-asfan-online.html
+python3 src/build.py          # regenerates the site (8 languages) in the repository root
+python3 src/build_single.py   # regenerates dist/curs-asfan-online.html
 
-# variante (opțional)
-SIMPLE=1 python3 src/build.py   # fără titlurile/etichetele derivate: doar textul din plan
-# POSTER=1: varianta cu pagina-afiș (copiază întâi src/art/* în assets/)
-python3 src/i18n/check.py en  # validează o traducere față de ro.json
+# variants (optional)
+SIMPLE=1 python3 src/build.py   # without derived titles/labels: only the text from the plan
+# POSTER=1: the variant with the poster page (first copy src/art/* into assets/)
+python3 src/i18n/check.py en  # validates a translation against ro.json
 ```
 
-Textele sunt în `src/i18n/<cod>.json` (sursa: `ro.json`). Pentru o limbă nouă: copiază `ro.json`, tradu valorile (păstrând etichetele HTML și `{substituenții}`), adaugă codul în `LANGS` din `src/build.py` și `src/build_single.py`.
+The texts are in `src/i18n/<code>.json` (source: `ro.json`). For a new language: copy `ro.json`, translate the values (keeping HTML tags and `{placeholders}`), add the code to `LANGS` in `src/build.py` and `src/build_single.py`.
 
-## Credite și licențe
+## Credits and licences
 
-Fonturi: **Montserrat** și **Source Sans 3**, sub licența SIL Open Font License 1.1 (textele în `assets/fonts/OFL-*.txt`), încorporate prin pachetele Fontsource. Imaginile afișului și fotografia aparțin ASFAN / autorilor lor.
+Fonts: **Montserrat** and **Source Sans 3**, under the SIL Open Font License 1.1 (texts in `assets/fonts/OFL-*.txt`), bundled through the Fontsource packages. The poster images and the photograph belong to ASFAN / their authors.
 
-## Înscriere
+## Registration
 
-Prin e-mail la adrian.urzica@gmail.com, până la 17 noiembrie 2026 (butonul din site deschide e-mailul precompletat, în română, pentru organizatori; alternative: Gmail și „Copiază mesajul”).
-
----
-
-## English
-
-Website of ASFAN's free online course *Introduction to Ufology* (4th series, 18 Nov 2026 – 26 May 2027, Wednesdays 19:00–21:00 Romania time, via ZOOM). Static, bilingual-ready build in 8 languages (ro, en, fr, it, es, pt, de, hu), two poster-faithful themes, QR codes, per-session calendar files, and a single-file offline HTML edition. See the table above; regenerate with `src/build.py` and `src/build_single.py`.
+By e-mail to adrian.urzica@gmail.com, until 17 November 2026 (the button on the site opens the pre-filled e-mail, in Romanian, for the organisers; alternatives: Gmail and “Copy the message”).
