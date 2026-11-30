@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso de ASFAN – Enkonduko en ufologion
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-eo@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kurso de ASFAN – Enkonduko en ufologion (9/14)
+DESCRIPTION:Antikvaj civilizacioj\n\nAntikvaj civilizacioj\, Siluranoj\, At
+ lantido\, Nibiru\, Anunakoj\, Plejadanoj\, reptilianoj. Paleoastronaŭtiko
+ \, OOPArt-oj\, ciklopaj konstruaĵoj\, mumioj.\n\nUnu horo da prezentado\,
+  unu horo da diskuto. La akceptitoj ricevas la ZOOM-ligilon per retpoŝto.
+ \nDetaloj: https://curs.asfan.online/eo/#s9
+LOCATION:Rete\, per ZOOM
+URL:https://curs.asfan.online/eo/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:La kurso de ASFAN komenciĝas post unu horo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

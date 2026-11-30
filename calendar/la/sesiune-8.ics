@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (8/14)
+DESCRIPTION:Nexus religiosi\n\nNexus religiosi\, sectae\, apparitiones sanc
+ tae\, UFO in Biblia? Abductiones caelestes\, experimenta genetica\, satani
+ ca? Vaticanum\, Vallée.\n\nUna hora expositionis\, una hora disputationis
+ . Admissi nexum ZOOM per epistulam electronicam accipiunt.\nSingula: https
+ ://curs.asfan.online/la/#s8
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

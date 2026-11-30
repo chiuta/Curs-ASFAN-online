@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (3/14)
+DESCRIPTION:2017’den soñ: Kongres\, Pentagon\, NASA\, AARO\n\n2017’den
+  soñ: Kongres\, Pentagon\, NASA\, AARO ve ilâh. Hususiy teşebbüsler. A
+ merikan areketli senayesi UFO qalıqlarını qullandımı? Rusiye\, Çin v
+ e ICER\, diger cemiyetler. Resmiy UFO yapıları. Eñ soñki gizlilikten 
+ çıqarmalar.\n\nBir saat maruza\, bir saat muzakere. Qabul etilgenler ZOO
+ M bağlantısını e-poçta ile alırlar.\nTafsilât: https://curs.asfan.o
+ nline/crh/#s3
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

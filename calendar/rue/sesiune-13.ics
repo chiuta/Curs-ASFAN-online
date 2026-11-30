@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (13/14)
+DESCRIPTION:Методолоґия истражованя и фалшиви
+  НЛО\n\nМетодолоґия\, як истражуєме припад
+ ки УАП\, ресурси ASFAN (база дата\, архив дат
+ а итд.). Як розпознац/розликовац НЛО\, фал
+ шиви НЛО\, ляйдла\, сателити\, фотоґрафії 
+ и филми\, фалсификати.\n\nЄдна година пред
+ авания\, єдна година розгварки. Приявени 
+ достануц ZOOM линк з е-пошту.\nДетайли: https://
+ curs.asfan.online/rue/#s13
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

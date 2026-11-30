@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SQ
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kursi i ASFAN – Hyrje në ufologji
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-sq@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Kursi i ASFAN – Hyrje në ufologji (10/14)
+DESCRIPTION:Shpjegime të mundshme\n\nShpjegime të mundshme: udhëtarë n
+ ë kohë? Intraterrestrë? Etj. Dy hipoteza jashtëtokësore\, hiperqytet
+ ërime\, kushte\, vetëshkatërrim\, mosndërhyrje. Hipnoza kulturore\, ku
+ fijtë\, pasojat e mundshme.\n\nNjë orë prezantim\, një orë diskutim. 
+ Të pranuarit marrin lidhjen ZOOM me e-mail.\nDetaje: https://curs.asfan.o
+ nline/sq/#s10
+LOCATION:Në internet\, përmes ZOOM
+URL:https://curs.asfan.online/sq/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kursi i ASFAN fillon pas një ore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

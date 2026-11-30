@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (12/14)
+DESCRIPTION:Plures casus Romanici et expositiones apertae\n\nPlures casus R
+ omanici. Expositiones apertae. Pelliculae\, photographiae etc.\n\nUna hora
+  expositionis\, una hora disputationis. Admissi nexum ZOOM per epistulam e
+ lectronicam accipiunt.\nSingula: https://curs.asfan.online/la/#s12
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

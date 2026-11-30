@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (12/14)
+DESCRIPTION:Још румунских случајева и отворен
+ а излагања\n\nЈош румунских случајева. От
+ ворена излагања. Филмови\, фотографије и
+ тд.\n\nЈедан сат излагања\, један сат диску
+ сије. Примљени полазници ZOOM везу добијај
+ у имејлом.\nДетаљи: https://curs.asfan.online/sr/#s12
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (2/14)
+DESCRIPTION:Historia politico-militaris 1942–2017\n\nHistoria politico-mi
+ litaris 1942–2017\, nexus nucleares\, casus\, conflictus\, consilia\, Bl
+ ue Book\, Hynek\, praescripta. Secretum\, disinformatio\, tabu\, irrisio\,
+  complicitas instrumentorum communicationis\, mythologia UFO. Etiam in Rus
+ sia\, Britannia\, Gallia\, America Meridiana etc.\n\nUna hora expositionis
+ \, una hora disputationis. Admissi nexum ZOOM per epistulam electronicam a
+ ccipiunt.\nSingula: https://curs.asfan.online/la/#s2
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

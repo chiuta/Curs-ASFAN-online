@@ -1,0 +1,341 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (1/14)
+DESCRIPTION:Основи: нєидентификовани аеропрос
+ торови/аномални явы (УАП/НЛО)\n\nНєидентиф
+ иковани аеропросторови/аномални явы (УА
+ П/НЛО)\, основи: воздушни\, подводни\, косм
+ ични\, транс-медиюмни. Дньови\, нощни и ра
+ дарски обачліва. Характеристики\, призем
+ льованя. Аґресивни НЛО.\n\nЄдна година пре
+ давания\, єдна година розгварки. Приявен
+ и достануц ZOOM линк з е-пошту.\nДетайли: https
+ ://curs.asfan.online/rue/#s1
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (2/14)
+DESCRIPTION:Політично-война история 1942–2017\n\nП
+ олітично-война история 1942–2017\, нуклеарн
+ и звязи\, паданя\, конфлікти\, проєкти\, Blue 
+ Book\, Hynek\, пропису. Тайносц\, дезинформация
+ \, табу\, высмишованє\, співучасц медийох\,
+  мітолоґия НЛО. И у Росиї\, Британиї\, Фран
+ циї\, Южней Америки итд.\n\nЄдна година пре
+ давания\, єдна година розгварки. Приявен
+ и достануц ZOOM линк з е-пошту.\nДетайли: https
+ ://curs.asfan.online/rue/#s2
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (3/14)
+DESCRIPTION:По 2017: Конґрес\, Пентаґон\, NASA\, AARO\n\n
+ По 2017: Конґрес\, Пентаґон\, NASA\, AARO итд. При
+ ватни инициятиви. Ци америцка война инду
+ стрия хасновала остатки НЛО? Росия\, Кита
+ й и ICER\, други асоціації. Офіціялни струк
+ тури за НЛО. Остатнї декласификації.\n\nЄд
+ на година предавания\, єдна година розгв
+ арки. Приявени достануц ZOOM линк з е-пошту
+ .\nДетайли: https://curs.asfan.online/rue/#s3
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (4/14)
+DESCRIPTION:Блїски стретнуца 3. и 4. роду\n\nБлїск
+ и стретнуца 3. и 4. роду. Контакти\, контакт
+ овци\, одведзеня\, сценарио\, ґенетски екс
+ перименти\, индоктринація\, особни харак
+ теристики\, доказы\, одведзеня без вернуц
+ а. Hopkins\, Mack итд. Мутилації\, криптозоолоґи
+ я\, резервації?\n\nЄдна година предавания\,
+  єдна година розгварки. Приявени достану
+ ц ZOOM линк з е-пошту.\nДетайли: https://curs.asfan.onl
+ ine/rue/#s4
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (5/14)
+DESCRIPTION:Стара история явы\n\nСтара история 
+ явы\, фолклорни звязи\, иеле (вилоподобни 
+ жэнски бити зоз румунского фолклору)\, па
+ туљки\, Магония\, чарни кружи и кружи у жи
+ то\, Vallée.\n\nЄдна година предавания\, єдна 
+ година розгварки. Приявени достануц ZOOM л
+ инк з е-пошту.\nДетайли: https://curs.asfan.online/rue/#s
+ 5
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (6/14)
+DESCRIPTION:Звяза з параноралным\n\nЗвяза з пар
+ аноралным. Технїка CRV (Controlled Remote Viewing)\, че
+ нелинґ\, Акаша\, реинкарнації? Духовни ас
+ пекти\, путованя духа\, шамани\, технїки\, M
+ ack.\n\nЄдна година предавания\, єдна година
+  розгварки. Приявени достануц ZOOM линк з е
+ -пошту.\nДетайли: https://curs.asfan.online/rue/#s6
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (7/14)
+DESCRIPTION:Значни румунски припадки\n\nЗначни 
+ румунски припадки. История\, уфолоґи\, ас
+ оціації\, часописи.\n\nЄдна година предава
+ ния\, єдна година розгварки. Приявени дос
+ тануц ZOOM линк з е-пошту.\nДетайли: https://curs.a
+ sfan.online/rue/#s7
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (8/14)
+DESCRIPTION:Религійни звязи\n\nРелигійни звязи\
+ , секти\, швяти зявеня\, НЛО у Библиї? Нєбе
+ шки одведзеня\, ґенетски експерименти\, с
+ атански? Ватикан\, Vallée.\n\nЄдна година пре
+ давания\, єдна година розгварки. Приявен
+ и достануц ZOOM линк з е-пошту.\nДетайли: https
+ ://curs.asfan.online/rue/#s8
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (9/14)
+DESCRIPTION:Стари цивілизації\n\nСтари цивілиз
+ ації\, Силурци\, Атлантида\, Нібіру\, Ануна
+ кі\, Плејяди\, рептилци. Палеоастронавтик
+ а\, OOPArt\, циклопски будови\, мумиї.\n\nЄдна г
+ одина предавания\, єдна година розгварки
+ . Приявени достануц ZOOM линк з е-пошту.\nДе
+ тайли: https://curs.asfan.online/rue/#s9
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (10/14)
+DESCRIPTION:Можливи обяшнєня\n\nМожливи обяшнє
+ ня: путнїки през час? Интратеристри? Итд. 
+ Дві екстратерестрицки гипотези\, гиперц
+ ивілизації\, условія\, самознїщованє\, нє
+ мешанє. Културна гипноза\, границі\, можл
+ иви послїдки.\n\nЄдна година предавания\, 
+ єдна година розгварки. Приявени достану
+ ц ZOOM линк з е-пошту.\nДетайли: https://curs.asfan.onl
+ ine/rue/#s10
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (11/14)
+DESCRIPTION:Пробы одкриваня\n\nПробы одкриваня.
+  Декласификації. Будзе ци контакт? Як буд
+ зе вигляднуц? Под якима условіями? Тепер
+ ішнє становиско до одкриваня: войска\, ис
+ траживачі\, религійни людзе\, широка явно
+ сц.\n\nЄдна година предавания\, єдна годин
+ а розгварки. Приявени достануц ZOOM линк з 
+ е-пошту.\nДетайли: https://curs.asfan.online/rue/#s11
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (12/14)
+DESCRIPTION:Дальши румунски припадки и отверт
+ и предаваня\n\nДальши румунски припадки. 
+ Отверти предаваня. Филми\, фотоґрафії ит
+ д.\n\nЄдна година предавания\, єдна година 
+ розгварки. Приявени достануц ZOOM линк з е-
+ пошту.\nДетайли: https://curs.asfan.online/rue/#s12
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (13/14)
+DESCRIPTION:Методолоґия истражованя и фалшиви
+  НЛО\n\nМетодолоґия\, як истражуєме припад
+ ки УАП\, ресурси ASFAN (база дата\, архив дат
+ а итд.). Як розпознац/розликовац НЛО\, фал
+ шиви НЛО\, ляйдла\, сателити\, фотоґрафії 
+ и филми\, фалсификати.\n\nЄдна година пред
+ авания\, єдна година розгварки. Приявени 
+ достануц ZOOM линк з е-пошту.\nДетайли: https://
+ curs.asfan.online/rue/#s13
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (14/14)
+DESCRIPTION:Закончки\, питаня и закончна розгв
+ арка\n\nЗакончки\, питаня и закончна розгв
+ арка.\n\nЄдна година предавания\, єдна год
+ ина розгварки. Приявени достануц ZOOM линк
+  з е-пошту.\nДетайли: https://curs.asfan.online/rue/#s14
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

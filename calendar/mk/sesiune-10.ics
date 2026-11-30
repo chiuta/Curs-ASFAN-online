@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (10/
+ 14)
+DESCRIPTION:Можни објаснувања\n\nМожни објасну
+ вања: патници низ времето? Интратерестри
+ јалци? Итн. Две вонземјански хипотези\, х
+ иперцивилизации\, услови\, самоуништувањ
+ е\, неинтервенција. Културна хипноза\, гр
+ аници\, можни последици.\n\nЕден час излаг
+ ање\, еден час дискусија. Примените ја до
+ биваат врската за ZOOM по е-пошта.\nДетали: h
+ ttps://curs.asfan.online/mk/#s10
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

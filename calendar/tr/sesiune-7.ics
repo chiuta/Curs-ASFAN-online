@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (7/14)
+DESCRIPTION:Dikkat çekici Rumen vakaları\n\nDikkat çekici Rumen vakalar
+ ı. Tarih\, ufologlar\, dernekler\, dergiler.\n\nBir saat sunum\, bir saat
+  tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyr
+ ıntılar: https://curs.asfan.online/tr/#s7
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (1/14)
+DESCRIPTION:Osnove: neidentificirane zrakoplovne/anomalne pojave (UAP/NLO)\
+ n\nNeidentificirane zrakoplovne/anomalne pojave (UAP/NLO)\, osnove: zračn
+ e\, podvodne\, svemirske\, transmedijske. Dnevna\, noćna i radarska viđe
+ nja. Značajke\, slijetanja. Agresivni NLO-i.\n\nJedan sat izlaganja\, jed
+ an sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti
+ : https://curs.asfan.online/hr/#s1
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (2/14)
+DESCRIPTION:Politička i vojna povijest 1942.–2017.\n\nPolitička i vojna
+  povijest 1942.–2017.\, nuklearne poveznice\, padovi letjelica\, sukobi\
+ , projekti\, Plava knjiga\, Hynek\, propisi. Tajnovitost\, dezinformacije\
+ , tabu\, ismijavanje\, suučesništvo medija\, NLO mitologija. Također u 
+ Rusiji\, Britaniji\, Francuskoj\, Južnoj Americi itd.\n\nJedan sat izlaga
+ nja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPo
+ jedinosti: https://curs.asfan.online/hr/#s2
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (3/14)
+DESCRIPTION:Nakon 2017.: Kongres\, Pentagon\, NASA\, AARO\n\nNakon 2017.: K
+ ongres\, Pentagon\, NASA\, AARO itd. Privatne inicijative. Je li američka
+  vojna industrija koristila krhotine NLO-a? Rusija\, Kina i ICER\, druge u
+ druge. Službene NLO strukture. Najnovije deklasifikacije.\n\nJedan sat iz
+ laganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.
+ \nPojedinosti: https://curs.asfan.online/hr/#s3
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (4/14)
+DESCRIPTION:Bliski susreti 3. i 4. vrste\n\nBliski susreti 3. i 4. vrste. K
+ ontakti\, kontaktirani\, otmice\, scenarij\, genetski pokusi\, indoktrinac
+ ija\, posebne značajke\, dokazi\, otmice bez povratka. Hopkins\, Mack itd
+ . Sakaćenja\, kriptozoologija\, rezerve?\n\nJedan sat izlaganja\, jedan s
+ at rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: ht
+ tps://curs.asfan.online/hr/#s4
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (5/14)
+DESCRIPTION:Drevna povijest pojave\n\nDrevna povijest pojave\, folklorne po
+ veznice\, iele (vilama slična ženska bića rumunjskog folklora)\, patulj
+ ci\, Magonija\, čarobni krugovi i krugovi u žitu\, Vallée.\n\nJedan sat
+  izlaganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-pošt
+ om.\nPojedinosti: https://curs.asfan.online/hr/#s5
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (6/14)
+DESCRIPTION:Veza s paranormalnim\n\nVeza s paranormalnim. Tehnika CRV (kont
+ rolirano daljinsko viđenje)\, channeling\, Akasha\, reinkarnacije? Duhovn
+ i aspekti\, putovanja duha\, šamani\, tehnike\, Mack.\n\nJedan sat izlaga
+ nja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPo
+ jedinosti: https://curs.asfan.online/hr/#s6
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (7/14)
+DESCRIPTION:Značajni rumunjski slučajevi\n\nZnačajni rumunjski slučajev
+ i. Povijest\, ufolozi\, udruge\, časopisi.\n\nJedan sat izlaganja\, jedan
+  sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: 
+ https://curs.asfan.online/hr/#s7
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (8/14)
+DESCRIPTION:Religijske poveznice\n\nReligijske poveznice\, sekte\, sveta uk
+ azanja\, NLO-i u Bibliji? Nebeske otmice\, genetski pokusi\, sotonsko? Vat
+ ikan\, Vallée.\n\nJedan sat izlaganja\, jedan sat rasprave. Primljeni dob
+ ivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.online/hr
+ /#s8
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (9/14)
+DESCRIPTION:Drevne civilizacije\n\nDrevne civilizacije\, silurska\, Atlanti
+ da\, Nibiru\, Anunaki\, Plejadci\, reptilijanci. Paleoastronautika\, OOPAr
+ t-i\, ciklopske građevine\, mumije.\n\nJedan sat izlaganja\, jedan sat ra
+ sprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https:/
+ /curs.asfan.online/hr/#s9
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (10/14)
+DESCRIPTION:Moguća objašnjenja\n\nMoguća objašnjenja: putnici kroz vrij
+ eme? Intraterestrijalci? Itd. Dvije izvanzemaljske hipoteze\, hiperciviliz
+ acije\, uvjeti\, samouništenje\, neuplitanje. Kulturna hipnoza\, granice\
+ , moguće posljedice.\n\nJedan sat izlaganja\, jedan sat rasprave. Primlje
+ ni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.onl
+ ine/hr/#s10
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (11/14)
+DESCRIPTION:Pokušaji otkrivanja istine\n\nPokušaji otkrivanja istine. Dek
+ lasifikacije. Hoće li biti kontakta? Kako će izgledati? Pod kojim uvjeti
+ ma? Trenutačni stav prema otkrivanju istine: vojska\, istraživači\, vje
+ rnici\, šira javnost.\n\nJedan sat izlaganja\, jedan sat rasprave. Primlj
+ eni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.on
+ line/hr/#s11
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (12/14)
+DESCRIPTION:Još rumunjskih slučajeva i otvorena izlaganja\n\nJoš rumunjs
+ kih slučajeva. Otvorena izlaganja. Filmovi\, fotografije itd.\n\nJedan sa
+ t izlaganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poš
+ tom.\nPojedinosti: https://curs.asfan.online/hr/#s12
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (13/14)
+DESCRIPTION:Metodologija istraživanja i lažni NLO-i\n\nMetodologija\, kak
+ o istražujemo slučajeve UAP-a\, ASFAN-ovi resursi (baza podataka\, arhiv
+ a podataka itd.). Kako prepoznati/razlikovati NLO\, lažni NLO-i\, zrakopl
+ ovi\, sateliti\, fotografije i filmovi\, krivotvorine.\n\nJedan sat izlaga
+ nja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPo
+ jedinosti: https://curs.asfan.online/hr/#s13
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (14/14)
+DESCRIPTION:Zaključci\, pitanja i završna rasprava\n\nZaključci\, pitanj
+ a i završna rasprava.\n\nJedan sat izlaganja\, jedan sat rasprave. Primlj
+ eni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.on
+ line/hr/#s14
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

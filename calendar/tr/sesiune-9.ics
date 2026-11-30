@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (9/14)
+DESCRIPTION:Kadim uygarlıklar\n\nKadim uygarlıklar\, Silürler\, Atlantis
+ \, Nibiru\, Anunnakiler\, Pleiadeliler\, sürüngenimsiler. Paleoastronoti
+ k\, OOPArt’lar\, siklopik yapılar\, mumyalar.\n\nBir saat sunum\, bir s
+ aat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\n
+ Ayrıntılar: https://curs.asfan.online/tr/#s9
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

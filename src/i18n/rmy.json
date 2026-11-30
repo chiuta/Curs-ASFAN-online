@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "rmy",
+    "name": "Romani chib (Vlax)",
+    "html_lang": "rmy",
+    "locale": "rmy_RO"
+  },
+  "dates": {
+    "months": [
+      "",
+      "Januari",
+      "Februari",
+      "Marto",
+      "Aprilo",
+      "Mayo",
+      "Yunyo",
+      "Yulyo",
+      "Avgusto",
+      "Septemvri",
+      "Oktomvri",
+      "Noemvri",
+      "Dekemvri"
+    ],
+    "mon3": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Yun",
+      "Yul",
+      "Avg",
+      "Sep",
+      "Okt",
+      "Noe",
+      "Dek"
+    ],
+    "wd": [
+      "Luni",
+      "Marți",
+      "Mercuri",
+      "Joi",
+      "Vineri",
+      "Simbata",
+      "Duminika"
+    ],
+    "fmt_long": "{wd}, {d} {month} {y}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Kher",
+    "nav_program": "Programa",
+    "nav_about": "Pal o kurso",
+    "nav_enroll": "Zapisin tut",
+    "nav_qr": "QR kodo",
+    "nav_afise": "Afisha",
+    "afis_h": "Afisha le kursoske",
+    "afis_lead": "Le duj varianti le afishake le kursoske “Introdukcia ando ufologia”. Šaj len te tele-lines thaj te zumaves len te akhares aver manuša.",
+    "afis_a": "Variantа 1 – “O isto cherhen. Maj but gindi.”",
+    "afis_b": "Varianta 2 – “Čače pučimata. Šaj te avel lumi.”",
+    "afis_a_alt": "Afisha le kursoske, varianta 1: Machu Picchu, jek UFO opre thaj o portreto le koordinatorosko Dan D. Farcaș",
+    "afis_b_alt": "Afisha le kursoske, varianta 2: jek moai statua, jek UFO opre pe phuv thaj o portreto le koordinatorosko Dan D. Farcaș",
+    "afis_dl": "Tele-line i afisha (JPG)",
+    "afis_open": "Putar la ando bari mura",
+    "brand_small": "Kurso: Introdukcia ando ufologia",
+    "brand_aria": "ASFAN – Kurso: Introdukcia ando ufologia, kheresko limbo",
+    "menu_btn": "Menyu ☰",
+    "nav_aria": "Bari navigacia",
+    "theme_aria": "Alosar tema",
+    "skip": "Źa ko tharibe",
+    "lang_aria": "Alosar chib",
+    "crumb_home": "Kher",
+    "title_index": "Introdukcia ando ufologia – kurso le ASFAN-eskoro, štarto seria",
+    "desc_index": "Bi love online kurso ko ZOOM, 18 Noe 2026 – 26 May 2027, Mercuri 19:00–21:00 (ora le Romaniyakoro). 14 temi pal e na-pindžarde aerospațiale fenomena. Koordinatoro: Dan D. Farcaș. O kurso si ando rumunyiko chib.",
+    "ld_name": "Introdukcia ando ufologia (štarto seria)",
+    "ld_desc": "Bi love online kurso pal e na-pindžarde aerospațiale fenomena.",
+    "title_program": "Programa le kursoski – Introdukcia ando ufologia · ASFAN",
+    "desc_program": "E 14 sesii le ASFAN-eskere kursoske “Introdukcia ando ufologia” (štarto seria), 18 Noemvri 2026 – 26 May 2027, Mercuri 19:00–21:00 ko ZOOM.",
+    "title_about": "Pal o kurso – Introdukcia ando ufologia (štarto seria) · ASFAN",
+    "desc_about": "Sar kerel peske o kurso, ko koordinatoro, so trubul te len o diploma, e ladime thana thaj o pučimata so pučen but.",
+    "title_enroll": "Zapisin ando kurso – Introdukcia ando ufologia · ASFAN",
+    "desc_enroll": "Zapisin tut e-mailosa ko {MAIL} dži ko 17 Noemvri 2026. Bi love, ladime thana.",
+    "title_qr": "QR kodo – curs.asfan.online · ASFAN",
+    "desc_qr": "QR kodi le kursoske sajtoske (curs.asfan.online) thaj le www.asfanufo.ro, gata te tipaines len.",
+    "title_session": "Sesia {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, online ko ZOOM. {text}",
+    "hero_sub": "Introdukcia ando",
+    "hero_main": "UFOLOGIA",
+    "hero_h1_pre": "Introdukcia ando ",
+    "hero_h1_post": " – kurso le ASFAN-eskoro, štarto seria",
+    "hero_curs": "Kurso le ASFAN-eskoro",
+    "hero_serie": "(štarto seria)",
+    "hero_date": "Noemvri 2026 – Mayo 2027",
+    "hero_line": "Jek drom maškar e garavde le lumjako, uvdi le horizontostar.",
+    "hero_tags": "UFO/UAP|MANUŠA|GINDI|DOKAZI|EXPLIKACII",
+    "cta_enroll": "Zapisin tut bi love",
+    "cta_program": "Dikh i programa",
+    "mini_tags": "NAUKA|ISTORIA|KULTURA|MANUŠA|PUČIMATA|ANGLUNO VAKTO",
+    "hand_l": "Nauka<br>Istoria<br>Kultura<br>Manuša<br>Pučimata<br>Angluno vakto",
+    "hand_r": "Garavde.<br>Manuša.<br>Gindi.<br>Uvdi le horizontostar.",
+    "logo_alt": "ASFAN Romania",
+    "motto": "Rodas<br>Siklyovas<br>Rodas maj dur",
+    "about_assoc": "Asociacia pal o Sikljovipe le Na-pindžarde Aerospațiale Fenomenengo",
+    "coord_role1": "Koordinatoro le kursoskoro",
+    "coord_role2": "Presedinto le ASFAN-eskoro",
+    "cd_start": "O kurso lel peskoro dilibe – {label}, 19:00 (ora le Romaniyakoro)",
+    "cd_done": "I sesia lelas peskoro dilibe!",
+    "card_when": "Kana?",
+    "card_when_v": "18 Noemvri 2026 –<br>26 Mayo 2027",
+    "card_when_n": "Sar ekh maj but, ko duj kurke,<br>Mercuri<br>(bi e lilaje<br>thaj le studentengere ispitura)",
+    "card_time": "Ko vakto?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(jek ora prezentacia,<br>jek ora vorba)",
+    "card_where": "Kai?",
+    "card_where_v": "Online<br>ko ZOOM",
+    "card_who": "Ko si lestar?",
+    "card_who_v": "Sako save interesuil e bukjarde fenomena, i nauka, i istoria, i kultura thaj o garavde le lumjako.",
+    "h_study": "So ka siklyovas?",
+    "h_study_sub": "Katar <span class=\"oval\">UFO/UAP</span> dži ki bare pučimata le manušimaske.",
+    "box_free_t": "Bi love",
+    "box_free_p": "O kurso si bi love, thaj ko agor le kursoske, e manuša save si maj but trin nasime šaj mangen diploma.",
+    "box_seats_t": "Ladime thana",
+    "box_seats_p": "E thana si ladime. Ola save lelas len e-mailosa o ZOOM link le sako vakeribe.",
+    "box_enroll_t": "Zapisin tut",
+    "box_enroll_p": "Zapisin tut pe e-mailosa<br>ko: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>dži ko <b>17 Noemvri 2026</b>.<br>Ola save lelas ka džanen<br>sar ekh pal o rig le mangipe.",
+    "foot_tag_b": "ASFAN – Khetane ki džandini.",
+    "foot_tag_s": "CURIOSITATE · DŽANDINI · KOMUNITATE · MAJ LAČHO ANGLUNO VAKTO",
+    "foot_hand": "Čače pučimata.<br>Šaj te avel lumi.",
+    "foot_hand2": "O isto cherhen.<br>Maj but gindi.",
+    "foot_qr_aria": "QR kodi – curs.asfan.online",
+    "foot_qr_alt": "QR kodo curs.asfan.online",
+    "lb_aria": "Bari afisha",
+    "lb_dl": "Tele-line i afisha",
+    "lb_close": "Phand ✕",
+    "lb_alt": "Afisha le kursoske",
+    "prog_h1": "Programa le <em>kursoski</em>",
+    "prog_lead": "14 sesii, Mercuri, 19:00–21:00 (ora le Romaniyakoro), ko ZOOM: jek ora prezentacia thaj jek ora vorba. I struktura si kodoja so si ankalde le kursoske.",
+    "prog_expand": "Putar sa",
+    "prog_cal_all": "📅 Thov sa o kurso ando kalendaro",
+    "prog_filter_ph": "Rod jek tema (sar Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Rod ando programa",
+    "prog_session_page": "Patrin le sesiake →",
+    "prog_cal": "📅 Kalendaro",
+    "prog_note": "O vakti si ando romaniyako vakto (EET/EEST). O ZOOM link le sako vakeribaske bičhalel pe e-mailosa le manušenge save lelas len.",
+    "s_crumb": "Sesia {n}",
+    "s_lead": "{label}, 19:00–21:00 · online ko ZOOM",
+    "fact_date": "Dive",
+    "fact_time": "Vakto (Romania)",
+    "fact_format": "Formato",
+    "fact_place": "Than",
+    "s_format_v": "1 ora prezentacia + 1 ora vorba",
+    "s_place_v": "Online, ZOOM",
+    "s_cd_label": "Dži ki kadya sesia",
+    "s_cd_done": "I sesia lelas peskoro dilibe vaj agorisardya",
+    "s_about": "Pal so ka vakeras",
+    "s_topics": "Katar e temi le afishake",
+    "s_add_cal": "📅 Thov ando kalendaro",
+    "s_enroll": "Zapisin tut ando kurso",
+    "s_note": "O ZOOM link le sesiako bičhalel pe e-mailosa le manušenge save lelas len. O kurso si bi love; o diploma šaj te mangel pes si maj but trin nasime.",
+    "s_all": "Sa e sesii",
+    "about_h1": "Pal o <em>kurso</em>",
+    "about_lead": "ASFAN – i Asociacia pal o Sikljovipe le Na-pindžarde Aerospațiale Fenomenengo – akharel tut ko kurso “Introdukcia ando ufologia” (štarto seria).",
+    "about_invite": "Akharipe",
+    "about_p1": "O kurso del o bazi le na-pindžarde aerospațiale fenomenengo: o neve politikane thaj militarikane šajdipa, i dezinformacia, o lipe, o folklorikane, relidžiakere thaj paranormalikane phandipa, o šamani, e zumavipe te explikinen, i metodologia le rodimaskiri, e čoře UFO-ura, e internacionalikane organizacii ande kadya than thaj but aver.",
+    "about_p2": "O kurso ladžel ko ZOOM, sar ekh maj but ko duj kurke Mercuri katar 19:00 dži ko 21:00, jek ora prezentacia thaj jek ora vorba, maškar 18 Noemvri 2026 thaj 26 Mayo 2027, bi e lilaje thaj le studentengere ispitura.",
+    "about_p3": "O kurso si bi love, thaj ko agor le kursoske, e manuša save si maj but trin nasime šaj mangen diploma.",
+    "about_p4": "E thana si ladime. Zapisin tut bičhalindoj jek e-mailo ko <a href=\"mailto:{MAIL}\">{MAIL}</a> dži ko 17 Noemvri 2026. Ola save lelas (sar ekh pal o rig le mangipe) ka lel pe e-mailosa o ZOOM link le sako vakeribaske.",
+    "about_btn_enroll": "Zapisin tut",
+    "about_btn_program": "Programa",
+    "posters_h": "Afisha le kursoske",
+    "posters_sub": "thav opre te baryares",
+    "posters_note": "E originalna afisha si ando rumunyiko chib.",
+    "poster_moai_alt": "Afisha – varianta Moai",
+    "poster_anzi_alt": "Afisha – varianta Anzi",
+    "poster_moai": "Varianta Moai",
+    "poster_anzi": "Varianta Anzi",
+    "brief_h": "Pe kurto",
+    "f_period": "Perioda",
+    "f_period_v": "18 Noe 2026 – 26 May 2027",
+    "f_day": "Dive thaj vakto",
+    "f_day_v": "Mercuri, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 ora + 1 ora vorba",
+    "f_cost": "Presos",
+    "f_cost_v": "Bi love",
+    "f_diploma": "Diploma",
+    "f_diploma_v": "Maj but 3 nasime",
+    "f_seats": "Thana",
+    "f_seats_v": "Ladime",
+    "f_deadline": "Agoreski data le zapisimaske",
+    "f_deadline_v": "17 Noemvri 2026",
+    "f_sessions": "Sesii",
+    "faq_h": "Pučimata so pučen but",
+    "enr_h1": "Zapisin tut ando <em>kurso</em>",
+    "enr_lead": "Bi love · ladime thana · agoreski data: <b>17 Noemvri 2026</b>. Ola save lelas (sar ekh pal o rig le mangipe) lelas e-mailosa o ZOOM link.",
+    "enr_cd_label": "Dži ka phandel pes o zapisimo",
+    "enr_cd_done": "I agoreski data le zapisimaski (17 Noemvri 2026) nakhli. Šaj ma-li te pisines le organizatorenge.",
+    "enr_form_h": "Formularo",
+    "enr_note1": "Kana pherdes o formularo, ladžol jek e-mailo le organizatorenge ando tiro e-mailosko aplikacia; tuke si te bičhales les. Ti datura na ladžon pe kadya sajto.",
+    "enr_name": "Sa o anav *",
+    "enr_email": "E-mailo le ZOOM linkenge *",
+    "enr_loc": "Gav vaj foro (na trubul)",
+    "enr_motiv": "Nekobor lava pal ti interesa (na trubul)",
+    "enr_send": "✉️ Bičhal",
+    "enr_copy": "Kopiin o e-mailosko lil",
+    "enr_note2": "Thav pe “Bičhal”: putrel pes ti e-mailosko aplikacia, pherdi le primitoriponsa, le temaiponsa thaj le lilesa. Trubul tuke samo te bičhales o lil. O e-mailo si pisime ando rumunyiko chib, le organizatorenge.",
+    "enr_ok": "Te na putardya pes ti e-mailosko aplikacia, thav pe “Kopiin o e-mailosko lil” thaj bičhal les ko {MAIL}.",
+    "enr_direct_h": "Direkto e-mailosa",
+    "enr_write": "Pisin ko",
+    "enr_copy_addr": "Kopiin i adresa",
+    "enr_cond_h": "Kondicii",
+    "enr_cond": "Bi love|Ladime numero le thanengo|Diploma pe mangipe, si maj but trin nasime|Sesii Mercuri, 19:00–21:00, ko ZOOM",
+    "qr_h1": "<em>QR</em> kodi",
+    "qr_lead": "Le afishenge, le postinge thaj le tipairime materialenge. E kodi šaj te tele-linen pe sar PNG (bare) vaj SVG (vektoro, le tiparibaske).",
+    "qr_print": "🖨️ Tipai i patrin",
+    "qr_note": "O pervo kodo ladel ko {SITE}/, o dujto ko {ASFAN}.",
+    "qr_course_h": "Sajto le kursoskoro",
+    "qr_course_p": "Skaninin le programake, le detalenge thaj le zapisimaske.",
+    "qr_asfan_h": "Sajto le ASFAN-eskoro",
+    "qr_asfan_p": "Asociacia pal o Sikljovipe le Na-pindžarde Aerospațiale Fenomenengo.",
+    "qr_copy": "Kopiin o link",
+    "qr_alt": "QR kodo le {url}-eske",
+    "ics_summary": "Kurso le ASFAN-eskoro – Introdukcia ando ufologia ({n}/14)",
+    "ics_desc": "Jek ora prezentacia, jek ora vorba. Ola save lelas len o ZOOM link e-mailosa.\nDetali: {url}",
+    "ics_loc": "Online, ko ZOOM",
+    "ics_alarm": "O kurso le ASFAN-eskoro lel peskoro dilibe ando jek ora",
+    "ics_cal": "Kurso le ASFAN-eskoro – Introdukcia ando ufologia",
+    "lang_notice": "Dikh: o kurso si ando rumunyiko chib. Kadya sajto si ladino samo te informines tut.",
+    "faq_lang_q": "Ko save chib si o kurso?",
+    "faq_lang_a": "O kurso si ando rumunyiko chib (e prezentacii thaj e vorbi). Kadya sajto si ladino ande 27 chiba samo te informines tut.",
+    "f_lang": "Chib le kursoski",
+    "f_lang_v": "Rumunyiko",
+    "share_h": "Del duma pal o kurso",
+    "share_native": "Del duma…",
+    "share_copy": "Kopiin o link",
+    "share_via": "Del duma ko {net}",
+    "share_text": "Bi love online kurso “Introdukcia ando ufologia” (ASFAN), 18 Noe 2026 – 26 May 2027, ko ZOOM (ando rumunyiko chib)",
+    "inv_h": "AKHARIPE",
+    "inv_lead": "ASFAN akharel tut te len kotor ando kurso kai si le anavesko",
+    "inv_title": "INTRODUKCIA ANDO UFOLOGIA",
+    "inv_sign": "Koordinatoro le kursoskoro, presedinto le ASFAN-eskoro",
+    "plan_h": "Introdukcia ando ufologia",
+    "plan_sub": "Kurso le ASFAN-eskoro, Noe 2026 – May 2027",
+    "plan_kind": "struktura so si ankaldi",
+    "plan_cal": "📅 Thov sa o kurso ando kalendaro",
+    "enr_btn": "✉️ Zapisin tut e-mailosa",
+    "enr_hint": "Putrel pes ti e-mailosko aplikacia, pherdi le primitoriponsa, le temaiponsa thaj le lilesa; thov ti anav thaj bičhal les. O e-mailo si ando rumunyiko chib, le organizatorenge.",
+    "nav_top": "Opre",
+    "nav_inv": "Akharipe",
+    "plan_ics": "Kalendaro",
+    "tz_note": "O vakti si ando romaniyako vakto. Ando London: 17:00–19:00; ando Paris/Berlin: 18:00–20:00.",
+    "enr_gmail": "Putar ando Gmail",
+    "enr_copy_msg": "Kopiin o lil",
+    "enr_alt": "Naj tut e-mailosko aplikacia?",
+    "og_alt": "Afisha le kursoske “Introdukcia ando ufologia” – UFO, moai statua thaj portreto le Dan D. Farcaș",
+    "prog_none": "Naj nisi tema so šaj te del pes ti rodimaske.",
+    "over_note": "O kurso agorisardya. Mulțumesc sa le manušenge save lele kotor! Neve thaj i autari seria: www.asfanufo.ro",
+    "foot_priv": "Privatnost: kadya sajto na use cookies, analitika vaj thanimos thaj na ćidel datura. O zapisimo si ti e-mailosa, bičhado direkto le organizatorenge."
+  },
+  "js": {
+    "copied": "Kopiisardo ✓",
+    "copy_manual": "Kopiin vo korkoro",
+    "copy_fail": "Na šaj kopiisardya",
+    "expand": "Putar sa",
+    "collapse": "Phand sa",
+    "course_over": "O kurso agorisardya. Mulțumesc sa le manušenge save lele kotor!",
+    "course_starts": "O kurso lel peskoro dilibe – {label}",
+    "next_session": "Aver sesia ({n}/14) – {label}",
+    "started": "I sesia lelas peskoro dilibe!",
+    "u_d": "dive",
+    "u_h": "ori",
+    "u_m": "min",
+    "u_s": "sek",
+    "copy_to": "Ko",
+    "copy_subject": "Tema",
+    "copy_label": "Kopiin o e-mailosko lil",
+    "mail_ok": "Kerdo"
+  },
+  "faq": [
+    [
+      "Kobor kerel te len kotor?",
+      "O kurso si bi love."
+    ],
+    [
+      "Sar lav o ZOOM link?",
+      "Ola save lelas lel e-mailosa o ZOOM link le sako vakeribaske."
+    ],
+    [
+      "Sar zapisinav man?",
+      "Bičhalindoj jek e-mailo ko {MAIL} dži ko 17 Noemvri 2026. Šaj tut zumaves i formularo ki patrin le zapisimaski, savi ladžarel o e-mailo tuke."
+    ],
+    [
+      "Ando savo rig lelas e manuša?",
+      "E thana si ladime; ola save lelas si sar ekh alome pal o rig le mangipe."
+    ],
+    [
+      "Šaj lav diploma?",
+      "Va. Ko agor le kursoske, e manuša save si maj but trin nasime šaj mangen diploma."
+    ],
+    [
+      "Kobor ladžel jek sesia thaj kana si?",
+      "Mercuri, maškar 19:00 thaj 21:00: jek ora prezentacia thaj jek ora vorba. E sesii si sar ekh maj but ko duj kurke, bi e lilaje thaj le studentengere ispitura."
+    ],
+    [
+      "Pal save temi vakeras?",
+      "Pal e neve politikane thaj militarikane šajdipa, i dezinformacia, o lipe, o folklorikane, relidžiakere thaj paranormalikane phandipa, o šamani, e zumavipe te explikinen, i metodologia le rodimaskiri, e čoře UFO-ura, e internacionalikane organizacii ande kadya than thaj but aver."
+    ]
+  ],
+  "topics": [
+    [
+      "Na-pindžarde aerospațiale fenomena (UFO/UAP)",
+      "So džanas, thaj so ačhel garavdo?"
+    ],
+    [
+      "E neve politikane thaj militarikane šajdipa",
+      "Akanutno kontekstos, garavde proiekti, dokumenti."
+    ],
+    [
+      "Dezinformacia thaj čoře UFO-ura",
+      "Sar pindžaras len?"
+    ],
+    [
+      "Lipe thaj bukjarde dikhipa",
+      "Cazuri, dekle, tălmăčisarde."
+    ],
+    [
+      "Folklorikane thaj istorikane phandipa",
+      "Katar e paramisi dži ki nevi cazuri."
+    ],
+    [
+      "Relidžiakere, paranormalikane thaj šamanikane phandipa",
+      "Pačivale, tradicie, dikhipa."
+    ],
+    [
+      "Zumavipa te explikinen",
+      "Naučnikane ipotezi, aver teorii."
+    ],
+    [
+      "Metodologia le rodimaskiri",
+      "Sar analizinas jek cazo?"
+    ],
+    [
+      "Internacionalikane organizacii ande kadya than",
+      "Ko kerel buti pe kadya fenomeno pe sari lumi?"
+    ],
+    [
+      "Pindžarde thaj neve cazuri",
+      "Analiza thaj kritikano vorba."
+    ],
+    [
+      "Čoře droma thaj manipulacia",
+      "Te dikhas e čačipe katar i dezinformacia."
+    ],
+    [
+      "E UFO-ura ando kultura",
+      "Ando nauka, i arta, o filmo thaj i societate."
+    ],
+    [
+      "Konsekvence le anglune vaktoske",
+      "So siklyuvas katar o fenomeno?"
+    ],
+    [
+      "Putardi vorba thaj agorimata",
+      "Ti pučimata si importante."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "O bazi: na-pindžarde aerospațiale/anomalikane fenomena (UAP/UFO)",
+      "text": "Na-pindžarde aerospațiale/anomalikane fenomena (UAP/UFO), o bazi: ando vazduho, tele ando paji, ando kosmos, trans-medium. Dikhimata ando dive, ando rat thaj ko radaro. Karakteristiki, ačhipa pe phuv. Agresive UFO-ura.",
+      "chips": [
+        "Ando vazduho, tele ando paji, ando kosmos, trans-medium",
+        "Dikhimata ando dive, ando rat, ko radaro",
+        "Karakteristiki, ačhipa pe phuv",
+        "Agresive UFO-ura"
+      ]
+    },
+    {
+      "title": "Politiko-militariko istoria 1942–2017",
+      "text": "Politiko-militariko istoria 1942–2017, nuklearikane phandipa, perdipa, konflikti, proiekti, Blue Book, Hynek, regulamenti. Garavipe, dezinformacia, tabu, asaibe, medialo kompliciteto, UFO mitologia. Thaj ande Rusia, Britania, Franca, Južno Amerika etc.",
+      "chips": [
+        "Nuklearikane phandipa",
+        "Perdipa, konflikti, proiekti",
+        "Blue Book, Hynek, regulamenti",
+        "Garavipe, dezinformacia, tabu, asaibe",
+        "Medialo kompliciteto, UFO mitologia",
+        "Rusia, Britania, Franca, Južno Amerika"
+      ]
+    },
+    {
+      "title": "Pal 2017: Kongreso, Pentagono, NASA, AARO",
+      "text": "Pal 2017: o Kongreso, o Pentagono, i NASA, AARO etc. Privatne inicijativi. Si-li kaj i amerikanikî militariko industria use UFO-eskere kotora? Rusia, Kina thaj ICER, aver asociacii. Oficialne UFO strukturi. E neve deklasifikacii.",
+      "chips": [
+        "Kongreso, Pentagono, NASA, AARO",
+        "Privatne inicijativi",
+        "UFO kotora ande amerikanikî militariko industria?",
+        "Rusia, Kina, ICER, aver asociacii",
+        "Oficialne UFO strukturi",
+        "E neve deklasifikacii"
+      ]
+    },
+    {
+      "title": "Zakoni mištimata le 3-to–4-to soko",
+      "text": "Zakoni mištimata le 3-to–4-to soko. Kontakti, kontaktiši, lipe, scenario, genetikane eksperimenti, indoktrinacia, specijalne karakteristiki, dokazi, lipe bi te boldes pale. Hopkins, Mack etc. Mutilacii, kriptozoologia, rezervi?",
+      "chips": [
+        "Kontakti, kontaktiši",
+        "Lipe, scenario, genetikane eksperimenti",
+        "Indoktrinacia, specijalne karakteristiki, dokazi",
+        "Lipe bi te boldes pale",
+        "Hopkins, Mack",
+        "Mutilacii, kriptozoologia, rezervi?"
+      ]
+    },
+    {
+      "title": "I purani istoria le fenomenoski",
+      "text": "I purani istoria le fenomenoski, folklorikane phandipa, iele (e dzivine fatshe le romanyake folkloreskere), e kurcane, Magonia, e magikane kruguri thaj e crop circles, Vallée.",
+      "chips": [
+        "Folklorikane phandipa",
+        "Iele (fei), kurcane",
+        "Magonia",
+        "Magikane kruguri thaj crop circles",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "O phandipe le paranormalesa",
+      "text": "O phandipe le paranormalesa. I CRV tehnika (Controlled Remote Viewing), channeling, Akasha, boldipa ando dživdipe? Duhovnikane aspekti, droma le duhoskere, šamani, tehnike, Mack.",
+      "chips": [
+        "CRV remote viewing",
+        "Channeling, Akasha",
+        "Boldipa ando dživdipe?",
+        "Duhovnikane aspekti, droma le duhoskere",
+        "Šamani, tehnike",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Bare romanyane cazuri",
+      "text": "Bare romanyane cazuri. Istoria, ufologi, asociacii, žurnali.",
+      "chips": [
+        "Istoria",
+        "Ufologi",
+        "Asociacii",
+        "Žurnali"
+      ]
+    },
+    {
+      "title": "Relidžiakere phandipa",
+      "text": "Relidžiakere phandipa, sekti, sveti dikhipa, UFO-ura ando Bibla? Nebesne lipe, genetikane eksperimenti, sataniko? Vatikano, Vallée.",
+      "chips": [
+        "Sekti, sveti dikhipa",
+        "UFO-ura ando Bibla?",
+        "Nebesne lipe",
+        "Genetikane eksperimenti, sataniko?",
+        "Vatikano",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Purane civilizacii",
+      "text": "Purane civilizacii, Silurian, Atlantida, Nibiru, Anunnaki, Pleiadiane, reptilianura. Paleoastronautika, OOPArts, ciklopikane kerimata, mumii.",
+      "chips": [
+        "Silurian, Atlantida",
+        "Nibiru, Anunnaki",
+        "Pleiadiane, reptilianura",
+        "Paleoastronautika, OOPArts",
+        "Ciklopikane kerimata, mumii"
+      ]
+    },
+    {
+      "title": "Šaj explikacii",
+      "text": "Šaj explikacii: vaktoskere phirutne? Intraterestri? Etc. Duj ekstraterestrikane ipotezi, hipercivilizacii, kondicii, korko-nasalipe, bi te del pes mashkar. Kulturalo hipnoza, limiti, šaj konsekvence.",
+      "chips": [
+        "Vaktoskere phirutne? Intraterestri?",
+        "Duj ekstraterestrikane ipotezi",
+        "Hipercivilizacii, korko-nasalipe, bi te del pes maškar",
+        "Kulturalo hipnoza, limiti, konsekvence"
+      ]
+    },
+    {
+      "title": "Zumavipa te putaren o garavde",
+      "text": "Zumavipa te putaren o garavde. Deklasifikacii. Ka avel-li kontakto? Sar ka dikhel pes? Ande save kondicii? I akanutni pozicia pal o putaripe: militarija, rodutne, relidžiakere manuša, i publika.",
+      "chips": [
+        "Deklasifikacii",
+        "Ka avel-li kontakto? Sar ka dikhel pes?",
+        "Pozicii pal o putaripe: militarija, rodutne, relidžiakere manuša, i publika"
+      ]
+    },
+    {
+      "title": "Maj but romanyane cazuri thaj putarde prezentacii",
+      "text": "Maj but romanyane cazuri. Putarde prezentacii. Filmi, fotografii etc.",
+      "chips": [
+        "Maj but romanyane cazuri",
+        "Putarde prezentacii",
+        "Filmi, fotografii"
+      ]
+    },
+    {
+      "title": "Metodologia le rodimaskiri thaj čoře UFO-ura",
+      "text": "Metodologia, sar rodas e UAP cazuri, ASFAN resursi (baza le datengiri, arhiva le datengiri etc.). Sar pindžaras/ašaras jek UFO, čoře UFO-ura, aeroplani, satelitura, fotografii thaj filmi, falšificacii.",
+      "chips": [
+        "Sar rodas e UAP cazuri",
+        "ASFAN resursi (baza le datengiri, arhiva le datengiri)",
+        "Čoře UFO-ura: aeroplani, satelitura",
+        "Fotografii, filmi, falšificacii"
+      ]
+    },
+    {
+      "title": "Agorimata, pučimata thaj agoreski vorba",
+      "text": "Agorimata, pučimata thaj agoreski vorba.",
+      "chips": [
+        "Agorimata",
+        "Pučimata",
+        "Agoreski vorba"
+      ]
+    }
+  ]
+}

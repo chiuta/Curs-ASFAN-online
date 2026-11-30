@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (10/14)
+DESCRIPTION:Можливі пояснення\n\nМожливі поясн
+ ення: мандрівники в часі? Інтратерестріа
+ ли? Тощо. Дві позаземні гіпотези\, гіперц
+ ивілізації\, умови\, самознищення\, невтр
+ учання. Культурний гіпноз\, межі\, можлив
+ і наслідки.\n\nОдна година викладу\, одна г
+ одина обговорення. Прийняті учасники от
+ римують посилання ZOOM електронною поштою
+ .\nПодробиці: https://curs.asfan.online/uk/#s10
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

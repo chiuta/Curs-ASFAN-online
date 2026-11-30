@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (4/14)
+DESCRIPTION:Close encounters 3-го–4-го роду\n\nClose encounters 3
+ -го–4-го роду. Контакти\, контактери\, вик
+ радення\, сценарій\, генетичні експериме
+ нти\, індоктринація\, особливі характери
+ стики\, докази\, викрадення без поверненн
+ я. Гопкінс\, Мак тощо. Каліцтва тварин\, кр
+ иптозоологія\, резервації?\n\nОдна година 
+ викладу\, одна година обговорення. Прийн
+ яті учасники отримують посилання ZOOM еле
+ ктронною поштою.\nПодробиці: https://curs.asfan.onl
+ ine/uk/#s4
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (5/14)
+DESCRIPTION:Dávná historie jevu\n\nDávná historie jevu\, folklorní sou
+ vislosti\, iele (vílám podobné ženské bytosti rumunského folklóru)\
+ , trpaslíci\, Magonie\, magické kruhy a obilné kruhy\, Vallée.\n\nHodi
+ na přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-maile
+ m.\nPodrobnosti: https://curs.asfan.online/cs/#s5
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

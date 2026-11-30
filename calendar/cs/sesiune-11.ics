@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (11/14)
+DESCRIPTION:Pokusy o odhalení pravdy\n\nPokusy o odhalení pravdy (disclos
+ ure). Odtajnění. Dojde ke kontaktu? Jak bude vypadat? Za jakých podmín
+ ek? Současný postoj k odhalení: vojáci\, výzkumníci\, věřící\, 
+ široká veřejnost.\n\nHodina přednášky\, hodina diskuse. Přijatí ob
+ drží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.online/cs/
+ #s11
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

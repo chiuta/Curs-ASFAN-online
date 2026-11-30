@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (13/14)
+DESCRIPTION:Методологія розслідування та хибн
+ і НЛО\n\nМетодологія\, як ми розслідуємо в
+ ипадки UAP\, ресурси ASFAN (база даних\, архів 
+ даних тощо). Як розпізнати/відрізнити НЛ
+ О\, хибні НЛО\, літаки\, супутники\, фотогр
+ афії та фільми\, підробки.\n\nОдна година в
+ икладу\, одна година обговорення. Прийня
+ ті учасники отримують посилання ZOOM елек
+ тронною поштою.\nПодробиці: https://curs.asfan.onlin
+ e/uk/#s13
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

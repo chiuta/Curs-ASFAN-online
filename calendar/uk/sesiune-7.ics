@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (7/14)
+DESCRIPTION:Визначні румунські випадки\n\nВизн
+ ачні румунські випадки. Історія\, уфолог
+ и\, асоціації\, журнали.\n\nОдна година вик
+ ладу\, одна година обговорення. Прийняті 
+ учасники отримують посилання ZOOM електро
+ нною поштою.\nПодробиці: https://curs.asfan.online/uk/#
+ s7
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

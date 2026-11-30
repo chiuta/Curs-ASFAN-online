@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (5/14)
+DESCRIPTION:Η αρχαία ιστορία του φαινομένου\n\n
+ Η αρχαία ιστορία του φαινομένου\, λαογρα
+ φικές συνδέσεις\, οι iele (νεραϊδοειδή θηλυ
+ κά όντα της ρουμανικής λαογραφίας)\, νάνο
+ ι\, Magonia\, μαγικοί κύκλοι και κύκλοι στα σι
+ τάρια\, Vallée.\n\nΜία ώρα παρουσίαση\, μία ώρ
+ α συζήτηση. Όσοι γίνουν δεκτοί λαμβάνουν
+  τον σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: http
+ s://curs.asfan.online/el/#s5
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

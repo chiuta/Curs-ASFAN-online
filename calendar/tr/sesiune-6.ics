@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (6/14)
+DESCRIPTION:Paranormalle bağlantı\n\nParanormalle bağlantı. CRV (Kontro
+ llü Uzaktan Görme) tekniği\, kanal açma\, Akaşa\, reenkarnasyonlar? R
+ uhsal yönler\, ruhun yolculukları\, şamanlar\, teknikler\, Mack.\n\nBir
+  saat sunum\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e
+ -posta ile alır.\nAyrıntılar: https://curs.asfan.online/tr/#s6
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

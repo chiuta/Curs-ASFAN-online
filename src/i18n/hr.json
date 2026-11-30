@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "hr",
+    "name": "Hrvatski",
+    "html_lang": "hr",
+    "locale": "hr_HR"
+  },
+  "dates": {
+    "months": [
+      "",
+      "siječanj",
+      "veljača",
+      "ožujak",
+      "travanj",
+      "svibanj",
+      "lipanj",
+      "srpanj",
+      "kolovoz",
+      "rujan",
+      "listopad",
+      "studeni",
+      "prosinac"
+    ],
+    "mon3": [
+      "",
+      "sij",
+      "velj",
+      "ožu",
+      "tra",
+      "svi",
+      "lip",
+      "srp",
+      "kol",
+      "ruj",
+      "lis",
+      "stu",
+      "pro"
+    ],
+    "wd": [
+      "ponedjeljak",
+      "utorak",
+      "srijeda",
+      "četvrtak",
+      "petak",
+      "subota",
+      "nedjelja"
+    ],
+    "fmt_long": "{wd}, {d}. {month} {y}.",
+    "fmt_short": "{d}. {mon3} {y}."
+  },
+  "ui": {
+    "nav_home": "Početna",
+    "nav_program": "Program",
+    "nav_about": "O tečaju",
+    "nav_enroll": "Prijava",
+    "nav_qr": "QR kod",
+    "nav_afise": "Plakati",
+    "afis_h": "Plakati tečaja",
+    "afis_lead": "Dvije verzije plakata za tečaj „Uvod u ufologiju”. Možete ih preuzeti i koristiti za pozivanje drugih osoba.",
+    "afis_a": "Verzija 1 – „Isto nebo. Više odgovora.”",
+    "afis_b": "Verzija 2 – „Stvarna pitanja. Mogući svjetovi.”",
+    "afis_a_alt": "Plakat tečaja, verzija 1: Machu Picchu, NLO iznad i portret koordinatora Dana D. Farcaşa",
+    "afis_b_alt": "Plakat tečaja, verzija 2: kip moai, NLO iznad Zemlje i portret koordinatora Dana D. Farcaşa",
+    "afis_dl": "Preuzmi plakat (JPG)",
+    "afis_open": "Otvori u punoj veličini",
+    "brand_small": "Tečaj: Uvod u ufologiju",
+    "brand_aria": "ASFAN – Tečaj: Uvod u ufologiju, početna stranica",
+    "menu_btn": "Izbornik ☰",
+    "nav_aria": "Glavna navigacija",
+    "theme_aria": "Odaberite temu",
+    "skip": "Preskoči na sadržaj",
+    "lang_aria": "Odaberite jezik",
+    "crumb_home": "Početna",
+    "title_index": "Uvod u ufologiju – ASFAN-ov tečaj, četvrti ciklus",
+    "desc_index": "Besplatni online tečaj putem ZOOM-a, 18. 11. 2026. – 26. 5. 2027., srijedom 19:00–21:00 (rumunjsko vrijeme). 14 tema o neidentificiranim zrakoplovnim pojavama. Koordinator: Dan D. Farcaş. Predaje se na rumunjskom.",
+    "ld_name": "Uvod u ufologiju (četvrti ciklus)",
+    "ld_desc": "Besplatni online tečaj o neidentificiranim zrakoplovnim pojavama.",
+    "title_program": "Program tečaja – Uvod u ufologiju · ASFAN",
+    "desc_program": "14 susreta ASFAN-ova tečaja „Uvod u ufologiju” (četvrti ciklus), od 18. studenoga 2026. do 26. svibnja 2027., srijedom 19:00–21:00 putem ZOOM-a.",
+    "title_about": "O tečaju – Uvod u ufologiju (četvrti ciklus) · ASFAN",
+    "desc_about": "Kako tečaj funkcionira, tko ga koordinira, uvjeti za diplomu, ograničen broj mjesta i često postavljana pitanja.",
+    "title_enroll": "Prijava na tečaj – Uvod u ufologiju · ASFAN",
+    "desc_enroll": "Prijavite se e-poštom na {MAIL} do 17. studenoga 2026. Sudjelovanje je besplatno, broj mjesta je ograničen.",
+    "title_qr": "QR kod – curs.asfan.online · ASFAN",
+    "desc_qr": "QR kodovi za mrežno mjesto tečaja (curs.asfan.online) i za www.asfanufo.ro, spremni za ispis.",
+    "title_session": "Susret {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, online putem ZOOM-a. {text}",
+    "hero_sub": "Uvod u",
+    "hero_main": "UFOLOGIJU",
+    "hero_h1_pre": "Uvod u ",
+    "hero_h1_post": " – ASFAN-ov tečaj, četvrti ciklus",
+    "hero_curs": "ASFAN-ov tečaj",
+    "hero_serie": "(četvrti ciklus)",
+    "hero_date": "studeni 2026. – svibanj 2027.",
+    "hero_line": "Putovanje kroz tajne svijeta, iza horizonta.",
+    "hero_tags": "NLO/UAP|LJUDI|IDEJE|DOKAZI|OBJAŠNJENJA",
+    "cta_enroll": "Prijavite se besplatno",
+    "cta_program": "Pogledajte program",
+    "mini_tags": "ZNANOST|POVIJEST|KULTURA|LJUDI|PITANJA|BUDUĆNOST",
+    "hand_l": "Znanost<br>Povijest<br>Kultura<br>Ljudi<br>Pitanja<br>Budućnost",
+    "hand_r": "Tajne.<br>Ljudi.<br>Ideje.<br>Iza horizonta.",
+    "logo_alt": "ASFAN Rumunjska",
+    "motto": "Istražujemo<br>Učimo<br>Dijelimo",
+    "about_assoc": "Udruga za proučavanje neidentificiranih zrakoplovnih pojava",
+    "coord_role1": "Koordinator tečaja",
+    "coord_role2": "Predsjednik ASFAN-a",
+    "cd_start": "Tečaj počinje – {label}, 19:00 (rumunjsko vrijeme)",
+    "cd_done": "Susret je počeo!",
+    "card_when": "Kada?",
+    "card_when_v": "18. studenoga 2026. –<br>26. svibnja 2027.",
+    "card_when_n": "Općenito svaka dva tjedna,<br>srijedom<br>(izbjegavajući državne blagdane<br>i ispitne rokove studenata)",
+    "card_time": "U koje vrijeme?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(jedan sat izlaganja,<br>jedan sat rasprave)",
+    "card_where": "Gdje?",
+    "card_where_v": "Online<br>putem ZOOM-a",
+    "card_who": "Za koga je?",
+    "card_who_v": "Za sve koje zanimaju neobične pojave, znanost, povijest, kultura i tajne svijeta.",
+    "h_study": "Što ćemo proučavati?",
+    "h_study_sub": "Od <span class=\"oval\">NLO/UAP</span> do velikih pitanja čovječanstva.",
+    "box_free_t": "Besplatno sudjelovanje",
+    "box_free_p": "Sudjelovanje je besplatno, a na kraju tečaja polaznici s najviše tri izostanka mogu zatražiti diplomu.",
+    "box_seats_t": "Ograničen broj mjesta",
+    "box_seats_p": "Broj mjesta je ograničen. Primljeni će e-poštom dobiti ZOOM poveznicu za svako predavanje.",
+    "box_enroll_t": "Prijava",
+    "box_enroll_p": "Prijavite se slanjem e-poruke<br>na adresu: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>do <b>17. studenoga 2026.</b><br>Primljeni će biti obaviješteni<br>općenito redom prijave.",
+    "foot_tag_b": "ASFAN – Zajedno prema spoznaji.",
+    "foot_tag_s": "RADOZNALOST · SPOZNAJA · ZAJEDNICA · SVJETLIJA BUDUĆNOST",
+    "foot_hand": "Stvarna pitanja.<br>Mogući svjetovi.",
+    "foot_hand2": "Isto nebo.<br>Više odgovora.",
+    "foot_qr_aria": "QR kodovi – curs.asfan.online",
+    "foot_qr_alt": "QR kod curs.asfan.online",
+    "lb_aria": "Povećani plakat",
+    "lb_dl": "Preuzmi plakat",
+    "lb_close": "Zatvori ✕",
+    "lb_alt": "Plakat tečaja",
+    "prog_h1": "<em>Program</em> tečaja",
+    "prog_lead": "14 susreta, srijedom, 19:00–21:00 (rumunjsko vrijeme), putem ZOOM-a: jedan sat izlaganja i jedan sat rasprave. Struktura je ona predložena za tečaj.",
+    "prog_expand": "Proširi sve",
+    "prog_cal_all": "📅 Dodaj cijeli tečaj u kalendar",
+    "prog_filter_ph": "Potražite temu (npr. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Pretraži program",
+    "prog_session_page": "Stranica susreta →",
+    "prog_cal": "📅 Kalendar",
+    "prog_note": "Vrijeme je navedeno prema rumunjskom vremenu (EET/EEST). ZOOM poveznica za svako predavanje šalje se e-poštom primljenima.",
+    "s_crumb": "Susret {n}",
+    "s_lead": "{label}, 19:00–21:00 · online putem ZOOM-a",
+    "fact_date": "Datum",
+    "fact_time": "Vrijeme (Rumunjska)",
+    "fact_format": "Format",
+    "fact_place": "Mjesto",
+    "s_format_v": "1 h izlaganje + 1 h rasprava",
+    "s_place_v": "Online, ZOOM",
+    "s_cd_label": "Do ovog susreta",
+    "s_cd_done": "Susret je počeo ili je završio",
+    "s_about": "O čemu ćemo govoriti",
+    "s_topics": "Iz tema s plakata",
+    "s_add_cal": "📅 Dodaj u kalendar",
+    "s_enroll": "Prijavite se na tečaj",
+    "s_note": "ZOOM poveznica susreta šalje se e-poštom primljenim polaznicima. Sudjelovanje je besplatno; diplomu je moguće zatražiti s najviše tri izostanka.",
+    "s_all": "Svi susreti",
+    "about_h1": "O <em>tečaju</em>",
+    "about_lead": "ASFAN – Udruga za proučavanje neidentificiranih zrakoplovnih pojava – poziva vas na tečaj „Uvod u ufologiju” (četvrti ciklus).",
+    "about_invite": "Poziv",
+    "about_p1": "Tečaj obrađuje osnove neidentificiranih zrakoplovnih pojava: najnovija politička i vojna zbivanja, dezinformacije, otmice, folklorne, religijske i paranormalne poveznice, šamane, pokušaje objašnjenja, metodologiju istraživanja, lažne NLO-e, međunarodne organizacije u tom području i još mnogo toga.",
+    "about_p2": "Tečaj se održava putem ZOOM-a, općenito svaka dva tjedna srijedom od 19:00 do 21:00, s jednim satom izlaganja i jednim satom rasprave, između 18. studenoga 2026. i 26. svibnja 2027., uz izbjegavanje državnih blagdana i ispitnih rokova studenata.",
+    "about_p3": "Sudjelovanje je besplatno, a na kraju tečaja polaznici s najviše tri izostanka mogu zatražiti diplomu.",
+    "about_p4": "Broj mjesta je ograničen. Prijavite se slanjem e-poruke na <a href=\"mailto:{MAIL}\">{MAIL}</a> do 17. studenoga 2026. Primljeni (općenito redom prijave) dobit će e-poštom ZOOM poveznicu za svako predavanje.",
+    "about_btn_enroll": "Prijava",
+    "about_btn_program": "Program",
+    "posters_h": "Plakati tečaja",
+    "posters_sub": "kliknite za povećanje",
+    "posters_note": "Izvorni plakati su na rumunjskom.",
+    "poster_moai_alt": "Plakat – verzija Moai",
+    "poster_anzi_alt": "Plakat – verzija Anzi",
+    "poster_moai": "Verzija Moai",
+    "poster_anzi": "Verzija Anzi",
+    "brief_h": "Ukratko",
+    "f_period": "Razdoblje",
+    "f_period_v": "18. 11. 2026. – 26. 5. 2027.",
+    "f_day": "Dan i vrijeme",
+    "f_day_v": "srijedom, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 h + 1 h rasprava",
+    "f_cost": "Cijena",
+    "f_cost_v": "Besplatno",
+    "f_diploma": "Diploma",
+    "f_diploma_v": "Najviše 3 izostanka",
+    "f_seats": "Mjesta",
+    "f_seats_v": "Ograničen broj",
+    "f_deadline": "Rok za prijavu",
+    "f_deadline_v": "17. studenoga 2026.",
+    "f_sessions": "Susreti",
+    "faq_h": "Često postavljana pitanja",
+    "enr_h1": "<em>Prijava</em> na tečaj",
+    "enr_lead": "Besplatno sudjelovanje · ograničen broj mjesta · rok: <b>17. studenoga 2026.</b> Primljeni (općenito redom prijave) dobivaju ZOOM poveznicu e-poštom.",
+    "enr_cd_label": "Do zatvaranja prijava",
+    "enr_cd_done": "Rok za prijavu (17. studenoga 2026.) je istekao. I dalje možete pisati organizatorima.",
+    "enr_form_h": "Obrazac",
+    "enr_note1": "Ispunjavanjem obrasca u vašoj se aplikaciji za e-poštu priprema poruka organizatorima; ipak je morate poslati. Vaši se podaci ne pohranjuju na ovom mrežnom mjestu.",
+    "enr_name": "Ime i prezime *",
+    "enr_email": "E-pošta za ZOOM poveznice *",
+    "enr_loc": "Mjesto (neobavezno)",
+    "enr_motiv": "Nekoliko riječi o vašem interesu (neobavezno)",
+    "enr_send": "✉️ Pošalji",
+    "enr_copy": "Kopiraj tekst poruke",
+    "enr_note2": "Pritisnite „Pošalji”: otvorit će se vaša aplikacija za e-poštu s već ispunjenim primateljem, naslovom i tekstom. Preostaje samo poslati poruku. Poruka je napisana na rumunjskom, za organizatore.",
+    "enr_ok": "Ako se vaša aplikacija za e-poštu nije otvorila, pritisnite „Kopiraj tekst poruke” i pošaljite ga na {MAIL}.",
+    "enr_direct_h": "Izravno e-poštom",
+    "enr_write": "Pišite na",
+    "enr_copy_addr": "Kopiraj adresu",
+    "enr_cond_h": "Uvjeti",
+    "enr_cond": "Besplatno sudjelovanje|Ograničen broj mjesta|Diploma na zahtjev, s najviše tri izostanka|Susreti srijedom, 19:00–21:00, putem ZOOM-a",
+    "qr_h1": "<em>QR</em> kodovi",
+    "qr_lead": "Za plakate, objave i tiskani materijal. Kodovi se mogu preuzeti kao PNG (velik) ili SVG (vektorski, za tisak).",
+    "qr_print": "🖨️ Ispiši stranicu",
+    "qr_note": "Prvi kod vodi na {SITE}/, drugi na {ASFAN}.",
+    "qr_course_h": "Mrežno mjesto tečaja",
+    "qr_course_p": "Skenirajte za program, pojedinosti i prijavu.",
+    "qr_asfan_h": "Mrežno mjesto ASFAN-a",
+    "qr_asfan_p": "Udruga za proučavanje neidentificiranih zrakoplovnih pojava.",
+    "qr_copy": "Kopiraj poveznicu",
+    "qr_alt": "QR kod za {url}",
+    "ics_summary": "ASFAN-ov tečaj – Uvod u ufologiju ({n}/14)",
+    "ics_desc": "Jedan sat izlaganja, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: {url}",
+    "ics_loc": "Online, putem ZOOM-a",
+    "ics_alarm": "ASFAN-ov tečaj počinje za sat vremena",
+    "ics_cal": "ASFAN-ov tečaj – Uvod u ufologiju",
+    "lang_notice": "Napomena: tečaj se održava na rumunjskom. Ovo je mrežno mjesto prevedeno samo radi informiranja.",
+    "faq_lang_q": "Na kojem se jeziku održava tečaj?",
+    "faq_lang_a": "Tečaj se održava na rumunjskom (izlaganja i rasprave). Ovo je mrežno mjesto prevedeno na 27 jezika samo radi informiranja.",
+    "f_lang": "Jezik tečaja",
+    "f_lang_v": "rumunjski",
+    "share_h": "Podijelite tečaj",
+    "share_native": "Podijeli…",
+    "share_copy": "Kopiraj poveznicu",
+    "share_via": "Podijeli na: {net}",
+    "share_text": "Besplatni online tečaj „Uvod u ufologiju” (ASFAN), 18. 11. 2026. – 26. 5. 2027., putem ZOOM-a (održava se na rumunjskom)",
+    "inv_h": "POZIV",
+    "inv_lead": "ASFAN vas poziva da sudjelujete na tečaju pod nazivom",
+    "inv_title": "UVOD U UFOLOGIJU",
+    "inv_sign": "Koordinator tečaja, predsjednik ASFAN-a",
+    "plan_h": "Uvod u ufologiju",
+    "plan_sub": "ASFAN-ov tečaj, stud. 2026. – svi. 2027.",
+    "plan_kind": "predložena struktura",
+    "plan_cal": "📅 Dodaj cijeli tečaj u kalendar",
+    "enr_btn": "✉️ Prijava e-poštom",
+    "enr_hint": "Otvorit će se vaša aplikacija za e-poštu s već ispunjenim primateljem, naslovom i porukom; dodajte svoje ime i pošaljite. Poruka je na rumunjskom, za organizatore.",
+    "nav_top": "Vrh",
+    "nav_inv": "Poziv",
+    "plan_ics": "Kalendar",
+    "tz_note": "Vrijeme je navedeno prema rumunjskom vremenu. U Londonu: 17:00–19:00; u Parizu/Berlinu: 18:00–20:00.",
+    "enr_gmail": "Otvori u Gmailu",
+    "enr_copy_msg": "Kopiraj poruku",
+    "enr_alt": "Nemate aplikaciju za e-poštu?",
+    "og_alt": "Plakat tečaja „Uvod u ufologiju” – NLO, kip moai i portret Dana D. Farcaşa",
+    "prog_none": "Nijedna tema ne odgovara vašem pretraživanju.",
+    "over_note": "Tečaj je završio. Hvala svim polaznicima! Novosti i sljedeći ciklus: www.asfanufo.ro",
+    "foot_priv": "Privatnost: ovo mrežno mjesto ne koristi kolačiće, analitiku ni praćenje te ne prikuplja podatke. Prijava se obavlja vašom e-poštom, poslanom izravno organizatorima."
+  },
+  "js": {
+    "copied": "Kopirano ✓",
+    "copy_manual": "Kopirajte ručno",
+    "copy_fail": "Kopiranje nije uspjelo",
+    "expand": "Proširi sve",
+    "collapse": "Sažmi sve",
+    "course_over": "Tečaj je završio. Hvala svim polaznicima!",
+    "course_starts": "Tečaj počinje – {label}",
+    "next_session": "Sljedeći susret ({n}/14) – {label}",
+    "started": "Susret je počeo!",
+    "u_d": "dana",
+    "u_h": "sati",
+    "u_m": "min",
+    "u_s": "s",
+    "copy_to": "Primatelj",
+    "copy_subject": "Naslov",
+    "copy_label": "Kopiraj tekst poruke",
+    "mail_ok": "Gotovo"
+  },
+  "faq": [
+    [
+      "Koliko košta sudjelovanje?",
+      "Sudjelovanje je besplatno."
+    ],
+    [
+      "Kako dobivam ZOOM poveznicu?",
+      "Primljeni polaznici dobivaju ZOOM poveznicu za svako predavanje e-poštom."
+    ],
+    [
+      "Kako se prijaviti?",
+      "Slanjem e-poruke na {MAIL} do 17. studenoga 2026. Možete se poslužiti i obrascem na stranici za prijavu, koji vam priprema poruku."
+    ],
+    [
+      "Kojim se redom primaju polaznici?",
+      "Broj mjesta je ograničen; primljeni se općenito biraju redom prijave."
+    ],
+    [
+      "Mogu li dobiti diplomu?",
+      "Da. Na kraju tečaja polaznici s najviše tri izostanka mogu zatražiti diplomu."
+    ],
+    [
+      "Koliko traje jedan susret i kada se održava?",
+      "Srijedom, između 19:00 i 21:00: jedan sat izlaganja i jedan sat rasprave. Susreti se općenito održavaju svaka dva tjedna, uz izbjegavanje državnih blagdana i ispitnih rokova studenata."
+    ],
+    [
+      "Koje se teme obrađuju?",
+      "Najnovija politička i vojna zbivanja, dezinformacije, otmice, folklorne, religijske i paranormalne poveznice, šamani, pokušaji objašnjenja, metodologija istraživanja, lažni NLO-i, međunarodne organizacije u tom području i još mnogo toga."
+    ]
+  ],
+  "topics": [
+    [
+      "Neidentificirane zrakoplovne pojave (NLO/UAP)",
+      "Što znamo, a što ostaje misterij?"
+    ],
+    [
+      "Najnovija politička i vojna zbivanja",
+      "Aktualni kontekst, tajni projekti, dokumenti."
+    ],
+    [
+      "Dezinformacije i lažni NLO-i",
+      "Kako ih prepoznati?"
+    ],
+    [
+      "Otmice i čudna iskustva",
+      "Slučajevi, svjedočanstva, tumačenja."
+    ],
+    [
+      "Folklorne i povijesne poveznice",
+      "Od legendi do suvremenih slučajeva."
+    ],
+    [
+      "Religijske, paranormalne i šamanske poveznice",
+      "Vjerovanja, tradicije, iskustva."
+    ],
+    [
+      "Pokušaji objašnjenja",
+      "Znanstvene hipoteze, alternativne teorije."
+    ],
+    [
+      "Metodologija istraživanja",
+      "Kako analizirati slučaj?"
+    ],
+    [
+      "Međunarodne organizacije u tom području",
+      "Tko se bavi tom pojavom u svijetu?"
+    ],
+    [
+      "Poznati i nedavni slučajevi",
+      "Analiza i kritička rasprava."
+    ],
+    [
+      "Krivi tragovi i manipulacije",
+      "Razlikovanje stvarnosti od dezinformacija."
+    ],
+    [
+      "NLO-i u kulturi",
+      "U znanosti, umjetnosti, filmu i društvu."
+    ],
+    [
+      "Posljedice za budućnost",
+      "Što učimo iz te pojave?"
+    ],
+    [
+      "Otvorena rasprava i zaključci",
+      "Vaša su pitanja važna."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Osnove: neidentificirane zrakoplovne/anomalne pojave (UAP/NLO)",
+      "text": "Neidentificirane zrakoplovne/anomalne pojave (UAP/NLO), osnove: zračne, podvodne, svemirske, transmedijske. Dnevna, noćna i radarska viđenja. Značajke, slijetanja. Agresivni NLO-i.",
+      "chips": [
+        "Zračne, podvodne, svemirske, transmedijske",
+        "Dnevna, noćna, radarska viđenja",
+        "Značajke, slijetanja",
+        "Agresivni NLO-i"
+      ]
+    },
+    {
+      "title": "Politička i vojna povijest 1942.–2017.",
+      "text": "Politička i vojna povijest 1942.–2017., nuklearne poveznice, padovi letjelica, sukobi, projekti, Plava knjiga, Hynek, propisi. Tajnovitost, dezinformacije, tabu, ismijavanje, suučesništvo medija, NLO mitologija. Također u Rusiji, Britaniji, Francuskoj, Južnoj Americi itd.",
+      "chips": [
+        "Nuklearne poveznice",
+        "Padovi letjelica, sukobi, projekti",
+        "Plava knjiga, Hynek, propisi",
+        "Tajnovitost, dezinformacije, tabu, ismijavanje",
+        "Suučesništvo medija, NLO mitologija",
+        "Rusija, Britanija, Francuska, Južna Amerika"
+      ]
+    },
+    {
+      "title": "Nakon 2017.: Kongres, Pentagon, NASA, AARO",
+      "text": "Nakon 2017.: Kongres, Pentagon, NASA, AARO itd. Privatne inicijative. Je li američka vojna industrija koristila krhotine NLO-a? Rusija, Kina i ICER, druge udruge. Službene NLO strukture. Najnovije deklasifikacije.",
+      "chips": [
+        "Kongres, Pentagon, NASA, AARO",
+        "Privatne inicijative",
+        "Krhotine NLO-a u američkoj vojnoj industriji?",
+        "Rusija, Kina, ICER, druge udruge",
+        "Službene NLO strukture",
+        "Najnovije deklasifikacije"
+      ]
+    },
+    {
+      "title": "Bliski susreti 3. i 4. vrste",
+      "text": "Bliski susreti 3. i 4. vrste. Kontakti, kontaktirani, otmice, scenarij, genetski pokusi, indoktrinacija, posebne značajke, dokazi, otmice bez povratka. Hopkins, Mack itd. Sakaćenja, kriptozoologija, rezerve?",
+      "chips": [
+        "Kontakti, kontaktirani",
+        "Otmice, scenarij, genetski pokusi",
+        "Indoktrinacija, posebne značajke, dokazi",
+        "Otmice bez povratka",
+        "Hopkins, Mack",
+        "Sakaćenja, kriptozoologija, rezerve?"
+      ]
+    },
+    {
+      "title": "Drevna povijest pojave",
+      "text": "Drevna povijest pojave, folklorne poveznice, iele (vilama slična ženska bića rumunjskog folklora), patuljci, Magonija, čarobni krugovi i krugovi u žitu, Vallée.",
+      "chips": [
+        "Folklorne poveznice",
+        "Iele (vile), patuljci",
+        "Magonija",
+        "Čarobni krugovi i krugovi u žitu",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Veza s paranormalnim",
+      "text": "Veza s paranormalnim. Tehnika CRV (kontrolirano daljinsko viđenje), channeling, Akasha, reinkarnacije? Duhovni aspekti, putovanja duha, šamani, tehnike, Mack.",
+      "chips": [
+        "CRV daljinsko viđenje",
+        "Channeling, Akasha",
+        "Reinkarnacije?",
+        "Duhovni aspekti, putovanja duha",
+        "Šamani, tehnike",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Značajni rumunjski slučajevi",
+      "text": "Značajni rumunjski slučajevi. Povijest, ufolozi, udruge, časopisi.",
+      "chips": [
+        "Povijest",
+        "Ufolozi",
+        "Udruge",
+        "Časopisi"
+      ]
+    },
+    {
+      "title": "Religijske poveznice",
+      "text": "Religijske poveznice, sekte, sveta ukazanja, NLO-i u Bibliji? Nebeske otmice, genetski pokusi, sotonsko? Vatikan, Vallée.",
+      "chips": [
+        "Sekte, sveta ukazanja",
+        "NLO-i u Bibliji?",
+        "Nebeske otmice",
+        "Genetski pokusi, sotonsko?",
+        "Vatikan",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Drevne civilizacije",
+      "text": "Drevne civilizacije, silurska, Atlantida, Nibiru, Anunaki, Plejadci, reptilijanci. Paleoastronautika, OOPArt-i, ciklopske građevine, mumije.",
+      "chips": [
+        "Silurska, Atlantida",
+        "Nibiru, Anunaki",
+        "Plejadci, reptilijanci",
+        "Paleoastronautika, OOPArt-i",
+        "Ciklopske građevine, mumije"
+      ]
+    },
+    {
+      "title": "Moguća objašnjenja",
+      "text": "Moguća objašnjenja: putnici kroz vrijeme? Intraterestrijalci? Itd. Dvije izvanzemaljske hipoteze, hipercivilizacije, uvjeti, samouništenje, neuplitanje. Kulturna hipnoza, granice, moguće posljedice.",
+      "chips": [
+        "Putnici kroz vrijeme? Intraterestrijalci?",
+        "Dvije izvanzemaljske hipoteze",
+        "Hipercivilizacije, samouništenje, neuplitanje",
+        "Kulturna hipnoza, granice, posljedice"
+      ]
+    },
+    {
+      "title": "Pokušaji otkrivanja istine",
+      "text": "Pokušaji otkrivanja istine. Deklasifikacije. Hoće li biti kontakta? Kako će izgledati? Pod kojim uvjetima? Trenutačni stav prema otkrivanju istine: vojska, istraživači, vjernici, šira javnost.",
+      "chips": [
+        "Deklasifikacije",
+        "Hoće li biti kontakta? Kako će izgledati?",
+        "Stavovi prema otkrivanju istine: vojska, istraživači, vjernici, šira javnost"
+      ]
+    },
+    {
+      "title": "Još rumunjskih slučajeva i otvorena izlaganja",
+      "text": "Još rumunjskih slučajeva. Otvorena izlaganja. Filmovi, fotografije itd.",
+      "chips": [
+        "Još rumunjskih slučajeva",
+        "Otvorena izlaganja",
+        "Filmovi, fotografije"
+      ]
+    },
+    {
+      "title": "Metodologija istraživanja i lažni NLO-i",
+      "text": "Metodologija, kako istražujemo slučajeve UAP-a, ASFAN-ovi resursi (baza podataka, arhiva podataka itd.). Kako prepoznati/razlikovati NLO, lažni NLO-i, zrakoplovi, sateliti, fotografije i filmovi, krivotvorine.",
+      "chips": [
+        "Kako istražujemo slučajeve UAP-a",
+        "ASFAN-ovi resursi (baza podataka, arhiva podataka)",
+        "Lažni NLO-i: zrakoplovi, sateliti",
+        "Fotografije, filmovi, krivotvorine"
+      ]
+    },
+    {
+      "title": "Zaključci, pitanja i završna rasprava",
+      "text": "Zaključci, pitanja i završna rasprava.",
+      "chips": [
+        "Zaključci",
+        "Pitanja",
+        "Završna rasprava"
+      ]
+    }
+  ]
+}

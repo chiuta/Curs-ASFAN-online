@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Введение в уфологию
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-ru@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Курс ASFAN – Введение в уфологию (1/14)
+DESCRIPTION:Основы: неопознанные аэрокосмичес
+ кие/аномальные явления (НАЯ/НЛО)\n\nНеопоз
+ нанные аэрокосмические/аномальные явле
+ ния (НАЯ/НЛО)\, основы: воздушные\, подводн
+ ые\, космические\, трансмедиумные. Дневны
+ е\, ночные и радарные наблюдения. Характе
+ ристики\, посадки. Агрессивные НЛО.\n\nОди
+ н час доклада\, один час обсуждения. Прин
+ ятые участники получают ссылку ZOOM по эле
+ ктронной почте.\nПодробности: https://curs.asfan.o
+ nline/ru/#s1
+LOCATION:Онлайн\, в ZOOM
+URL:https://curs.asfan.online/ru/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN начнётся через один час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

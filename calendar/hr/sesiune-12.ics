@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (12/14)
+DESCRIPTION:Još rumunjskih slučajeva i otvorena izlaganja\n\nJoš rumunjs
+ kih slučajeva. Otvorena izlaganja. Filmovi\, fotografije itd.\n\nJedan sa
+ t izlaganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poš
+ tom.\nPojedinosti: https://curs.asfan.online/hr/#s12
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

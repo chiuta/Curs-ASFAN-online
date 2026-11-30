@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (13/14)
+DESCRIPTION:Metodologia badań i fałszywe UFO\n\nMetodologia\, jak badamy 
+ przypadki UAP\, zasoby ASFAN (baza danych\, archiwum danych itd.). Jak roz
+ poznać/odróżnić UFO\, fałszywe UFO\, samoloty\, satelity\, fotografie
+  i filmy\, fałszerstwa.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte
+  osoby otrzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.onl
+ ine/pl/#s13
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

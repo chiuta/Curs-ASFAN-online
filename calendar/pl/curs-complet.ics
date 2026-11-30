@@ -1,0 +1,306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (1/14)
+DESCRIPTION:Podstawy: niezidentyfikowane zjawiska lotniczo-kosmiczne/anomal
+ ne (UAP/UFO)\n\nNiezidentyfikowane zjawiska lotniczo-kosmiczne/anomalne (U
+ AP/UFO)\, podstawy: powietrzne\, podwodne\, kosmiczne\, transmedialne. Obs
+ erwacje dzienne\, nocne i radarowe. Cechy\, lądowania. Agresywne UFO.\n\n
+ Godzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM 
+ e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s1
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (2/14)
+DESCRIPTION:Historia polityczno-wojskowa 1942–2017\n\nHistoria polityczno
+ -wojskowa 1942–2017\, powiązania nuklearne\, katastrofy\, konflikty\, p
+ rojekty\, Blue Book\, Hynek\, regulacje. Tajność\, dezinformacja\, tabu\
+ , wyśmiewanie\, współudział mediów\, mitologia UFO. Także w Rosji\, 
+ Wielkiej Brytanii\, Francji\, Ameryce Południowej itd.\n\nGodzina wykład
+ u\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzcz
+ egóły: https://curs.asfan.online/pl/#s2
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (3/14)
+DESCRIPTION:Po 2017 roku: Kongres\, Pentagon\, NASA\, AARO\n\nPo 2017 roku:
+  Kongres\, Pentagon\, NASA\, AARO itd. Inicjatywy prywatne. Czy amerykańs
+ ki przemysł wojskowy wykorzystywał szczątki UFO? Rosja\, Chiny i ICER\,
+  inne stowarzyszenia. Oficjalne struktury zajmujące się UFO. Najnowsze o
+ dtajnienia.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzym
+ ują link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s3
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (4/14)
+DESCRIPTION:Bliskie spotkania 3. i 4. stopnia\n\nBliskie spotkania 3. i 4. 
+ stopnia. Kontakty\, kontaktowcy\, uprowadzenia\, scenariusz\, eksperymenty
+  genetyczne\, indoktrynacja\, cechy szczególne\, dowody\, uprowadzenia be
+ z powrotu. Hopkins\, Mack itd. Okaleczenia\, kryptozoologia\, rezerwaty?\n
+ \nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOO
+ M e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s4
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (5/14)
+DESCRIPTION:Starożytna historia zjawiska\n\nStarożytna historia zjawiska\
+ , powiązania folklorystyczne\, iele (wróżkopodobne istoty żeńskie z r
+ umuńskiego folkloru)\, krasnoludy\, Magonia\, kręgi magiczne i kręgi zb
+ ożowe\, Vallée.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte osoby 
+ otrzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.online/pl/
+ #s5
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (6/14)
+DESCRIPTION:Związek z paranormalnością\n\nZwiązek z paranormalnością.
+  Technika CRV (Controlled Remote Viewing\, kontrolowane widzenie na odleg
+ łość)\, channeling\, Akasha\, reinkarnacje? Aspekty duchowe\, podróże
+  ducha\, szamani\, techniki\, Mack.\n\nGodzina wykładu\, godzina dyskusji
+ . Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: https://cur
+ s.asfan.online/pl/#s6
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (7/14)
+DESCRIPTION:Wybitne przypadki rumuńskie\n\nWybitne przypadki rumuńskie. H
+ istoria\, ufolodzy\, stowarzyszenia\, czasopisma.\n\nGodzina wykładu\, go
+ dzina dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegół
+ y: https://curs.asfan.online/pl/#s7
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (8/14)
+DESCRIPTION:Powiązania religijne\n\nPowiązania religijne\, sekty\, świę
+ te objawienia\, UFO w Biblii? Niebiańskie uprowadzenia\, eksperymenty gen
+ etyczne\, satanistyczne? Watykan\, Vallée.\n\nGodzina wykładu\, godzina 
+ dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: htt
+ ps://curs.asfan.online/pl/#s8
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (9/14)
+DESCRIPTION:Starożytne cywilizacje\n\nStarożytne cywilizacje\, Silurianie
+ \, Atlantyda\, Nibiru\, Anunnaki\, Plejadianie\, reptilianie. Paleoastrona
+ utyka\, OOPArty\, budowle cyklopowe\, mumie.\n\nGodzina wykładu\, godzina
+  dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: ht
+ tps://curs.asfan.online/pl/#s9
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (10/14)
+DESCRIPTION:Możliwe wyjaśnienia\n\nMożliwe wyjaśnienia: podróżnicy w 
+ czasie? Intraterrestrianie? Itd. Dwie hipotezy pozaziemskie\, hipercywiliz
+ acje\, warunki\, samozagłada\, nieingerencja. Hipnoza kulturowa\, ogranic
+ zenia\, możliwe konsekwencje.\n\nGodzina wykładu\, godzina dyskusji. Prz
+ yjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asf
+ an.online/pl/#s10
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (11/14)
+DESCRIPTION:Próby ujawnienia\n\nPróby ujawnienia. Odtajnienia. Czy dojdzi
+ e do kontaktu? Jak będzie wyglądał? Na jakich warunkach? Obecne podejś
+ cie do ujawnienia: wojskowi\, badacze\, ludzie religijni\, szeroka publicz
+ ność.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują
+  link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s11
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (12/14)
+DESCRIPTION:Więcej przypadków rumuńskich i otwarte prezentacje\n\nWięce
+ j przypadków rumuńskich. Otwarte prezentacje. Filmy\, fotografie itd.\n\
+ nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM
+  e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s12
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (13/14)
+DESCRIPTION:Metodologia badań i fałszywe UFO\n\nMetodologia\, jak badamy 
+ przypadki UAP\, zasoby ASFAN (baza danych\, archiwum danych itd.). Jak roz
+ poznać/odróżnić UFO\, fałszywe UFO\, samoloty\, satelity\, fotografie
+  i filmy\, fałszerstwa.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte
+  osoby otrzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.onl
+ ine/pl/#s13
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (14/14)
+DESCRIPTION:Wnioski\, pytania i dyskusja końcowa\n\nWnioski\, pytania i dy
+ skusja końcowa.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte osoby o
+ trzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#
+ s14
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (2/14)
+DESCRIPTION:Політико-військова історія 1942–2017\
+ n\nПолітико-військова історія 1942–2017\, яде
+ рні зв’язки\, катастрофи\, конфлікти\, пр
+ оєкти\, «Блю бук»\, Гайнек\, регламентації
+ . Секретність\, дезінформація\, табу\, вис
+ міювання\, поблажливість медіа\, міфолог
+ ія НЛО. Також у Росії\, Британії\, Франції\
+ , Південній Америці тощо.\n\nОдна година в
+ икладу\, одна година обговорення. Прийня
+ ті учасники отримують посилання ZOOM елек
+ тронною поштою.\nПодробиці: https://curs.asfan.onlin
+ e/uk/#s2
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

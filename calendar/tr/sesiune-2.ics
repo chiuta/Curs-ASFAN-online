@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (2/14)
+DESCRIPTION:Siyasi-askeri tarih 1942–2017\n\nSiyasi-askeri tarih 1942–2
+ 017\, nükleer bağlantılar\, düşmeler\, çatışmalar\, projeler\, Blu
+ e Book\, Hynek\, düzenlemeler. Gizlilik\, dezenformasyon\, tabu\, alay\, 
+ medyanın suç ortaklığı\, UFO mitolojisi. Rusya’da\, Britanya’da\,
+  Fransa’da\, Güney Amerika’da vb. da.\n\nBir saat sunum\, bir saat ta
+ rtışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyrın
+ tılar: https://curs.asfan.online/tr/#s2
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (5/14)
+DESCRIPTION:Drevna povijest pojave\n\nDrevna povijest pojave\, folklorne po
+ veznice\, iele (vilama slična ženska bića rumunjskog folklora)\, patulj
+ ci\, Magonija\, čarobni krugovi i krugovi u žitu\, Vallée.\n\nJedan sat
+  izlaganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-pošt
+ om.\nPojedinosti: https://curs.asfan.online/hr/#s5
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

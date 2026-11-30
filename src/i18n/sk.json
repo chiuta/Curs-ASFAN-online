@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "sk",
+    "name": "Slovenčina",
+    "html_lang": "sk",
+    "locale": "sk_SK"
+  },
+  "dates": {
+    "months": [
+      "",
+      "januára",
+      "februára",
+      "marca",
+      "apríla",
+      "mája",
+      "júna",
+      "júla",
+      "augusta",
+      "septembra",
+      "októbra",
+      "novembra",
+      "decembra"
+    ],
+    "mon3": [
+      "",
+      "jan",
+      "feb",
+      "mar",
+      "apr",
+      "máj",
+      "jún",
+      "júl",
+      "aug",
+      "sep",
+      "okt",
+      "nov",
+      "dec"
+    ],
+    "wd": [
+      "pondelok",
+      "utorok",
+      "streda",
+      "štvrtok",
+      "piatok",
+      "sobota",
+      "nedeľa"
+    ],
+    "fmt_long": "{wd} {d}. {month} {y}",
+    "fmt_short": "{d}. {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Domov",
+    "nav_program": "Program",
+    "nav_about": "O kurze",
+    "nav_enroll": "Prihlásiť sa",
+    "nav_qr": "QR kód",
+    "nav_afise": "Plagáty",
+    "afis_h": "Plagáty kurzu",
+    "afis_lead": "Dve verzie plagátu kurzu „Úvod do ufológie“. Môžete si ich stiahnuť a použiť na pozvanie ďalších ľudí.",
+    "afis_a": "Verzia 1 – „Rovnaká obloha. Viac odpovedí.“",
+    "afis_b": "Verzia 2 – „Skutočné otázky. Možné svety.“",
+    "afis_a_alt": "Plagát kurzu, verzia 1: Machu Picchu, UFO nad ním a portrét koordinátora Dana D. Farcașa",
+    "afis_b_alt": "Plagát kurzu, verzia 2: socha moai, UFO nad Zemou a portrét koordinátora Dana D. Farcașa",
+    "afis_dl": "Stiahnuť plagát (JPG)",
+    "afis_open": "Otvoriť v plnej veľkosti",
+    "brand_small": "Kurz: Úvod do ufológie",
+    "brand_aria": "ASFAN – Kurz: Úvod do ufológie, domovská stránka",
+    "menu_btn": "Menu ☰",
+    "nav_aria": "Hlavná navigácia",
+    "theme_aria": "Vybrať vzhľad",
+    "skip": "Preskočiť na obsah",
+    "lang_aria": "Vybrať jazyk",
+    "crumb_home": "Domov",
+    "title_index": "Úvod do ufológie – kurz ASFAN, štvrtý ročník",
+    "desc_index": "Bezplatný online kurz cez ZOOM, 18. nov. 2026 – 26. mája 2027, v stredy o 19:00–21:00 (rumunský čas). 14 tém o neidentifikovaných vzdušných a vesmírnych javoch. Koordinátor: Dan D. Farcaș. Vyučuje sa v rumunčine.",
+    "ld_name": "Úvod do ufológie (štvrtý ročník)",
+    "ld_desc": "Bezplatný online kurz o neidentifikovaných vzdušných a vesmírnych javoch.",
+    "title_program": "Program kurzu – Úvod do ufológie · ASFAN",
+    "desc_program": "14 stretnutí kurzu ASFAN „Úvod do ufológie“ (štvrtý ročník), 18. novembra 2026 – 26. mája 2027, v stredy o 19:00–21:00 cez ZOOM.",
+    "title_about": "O kurze – Úvod do ufológie (štvrtý ročník) · ASFAN",
+    "desc_about": "Ako kurz funguje, kto ho koordinuje, podmienky na získanie diplomu, obmedzený počet miest a často kladené otázky.",
+    "title_enroll": "Prihlásenie na kurz – Úvod do ufológie · ASFAN",
+    "desc_enroll": "Prihláste sa e-mailom na {MAIL} do 17. novembra 2026. Účasť je bezplatná, počet miest je obmedzený.",
+    "title_qr": "QR kód – curs.asfan.online · ASFAN",
+    "desc_qr": "QR kódy webovej stránky kurzu (curs.asfan.online) a stránky www.asfanufo.ro, pripravené na tlač.",
+    "title_session": "Stretnutie {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, online cez ZOOM. {text}",
+    "hero_sub": "Úvod do",
+    "hero_main": "UFOLÓGIE",
+    "hero_h1_pre": "Úvod do ",
+    "hero_h1_post": " – kurz ASFAN, štvrtý ročník",
+    "hero_curs": "Kurz ASFAN",
+    "hero_serie": "(štvrtý ročník)",
+    "hero_date": "november 2026 – máj 2027",
+    "hero_line": "Cesta za záhadami sveta, za obzor.",
+    "hero_tags": "UFO/UAP|ĽUDIA|MYŠLIENKY|DÔKAZY|VYSVETLENIA",
+    "cta_enroll": "Prihlásiť sa zadarmo",
+    "cta_program": "Pozrieť program",
+    "mini_tags": "VEDA|HISTÓRIA|KULTÚRA|ĽUDIA|OTÁZKY|BUDÚCNOSŤ",
+    "hand_l": "Veda<br>História<br>Kultúra<br>Ľudia<br>Otázky<br>Budúcnosť",
+    "hand_r": "Záhady.<br>Ľudia.<br>Myšlienky.<br>Za obzorom.",
+    "logo_alt": "ASFAN Rumunsko",
+    "motto": "Skúmame<br>Učíme sa<br>Zdieľame",
+    "about_assoc": "Združenie pre štúdium neidentifikovaných vzdušných a vesmírnych javov",
+    "coord_role1": "Koordinátor kurzu",
+    "coord_role2": "Prezident ASFAN",
+    "cd_start": "Kurz sa začína – {label}, 19:00 (rumunský čas)",
+    "cd_done": "Stretnutie sa začalo!",
+    "card_when": "Kedy?",
+    "card_when_v": "18. novembra 2026 –<br>26. mája 2027",
+    "card_when_n": "Spravidla každé dva týždne,<br>v stredy<br>(mimo štátnych sviatkov<br>a študentských skúškových období)",
+    "card_time": "O koľkej?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(jedna hodina prednášky,<br>jedna hodina diskusie)",
+    "card_where": "Kde?",
+    "card_where_v": "Online<br>cez ZOOM",
+    "card_who": "Pre koho je určený?",
+    "card_who_v": "Pre každého, koho zaujímajú nezvyčajné javy, veda, história, kultúra a záhady sveta.",
+    "h_study": "Čo budeme študovať?",
+    "h_study_sub": "Od <span class=\"oval\">UFO/UAP</span> k veľkým otázkam ľudstva.",
+    "box_free_t": "Bezplatná účasť",
+    "box_free_p": "Účasť je bezplatná a na konci kurzu môžu účastníci s najviac tromi neúčasťami požiadať o diplom.",
+    "box_seats_t": "Obmedzený počet miest",
+    "box_seats_p": "Počet miest je obmedzený. Prijatí účastníci dostanú odkaz na ZOOM ku každej prednáške e-mailom.",
+    "box_enroll_t": "Prihlásenie",
+    "box_enroll_p": "Prihláste sa e-mailom<br>na adresu: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>do <b>17. novembra 2026</b>.<br>Prijatých účastníkov budeme informovať<br>spravidla v poradí prihlásenia.",
+    "foot_tag_b": "ASFAN – Spolu za poznaním.",
+    "foot_tag_s": "ZVEDAVOSŤ · POZNANIE · KOMUNITA · JASNEJŠIA BUDÚCNOSŤ",
+    "foot_hand": "Skutočné otázky.<br>Možné svety.",
+    "foot_hand2": "Rovnaká obloha.<br>Viac odpovedí.",
+    "foot_qr_aria": "QR kódy – curs.asfan.online",
+    "foot_qr_alt": "QR kód curs.asfan.online",
+    "lb_aria": "Zväčšený plagát",
+    "lb_dl": "Stiahnuť plagát",
+    "lb_close": "Zavrieť ✕",
+    "lb_alt": "Plagát kurzu",
+    "prog_h1": "<em>Program</em> kurzu",
+    "prog_lead": "14 stretnutí, v stredy o 19:00–21:00 (rumunský čas), cez ZOOM: jedna hodina prednášky a jedna hodina diskusie. Štruktúra je tá, ktorá bola pre kurz navrhnutá.",
+    "prog_expand": "Rozbaliť všetko",
+    "prog_cal_all": "📅 Pridať celý kurz do kalendára",
+    "prog_filter_ph": "Hľadať tému (napr. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Hľadať v programe",
+    "prog_session_page": "Stránka stretnutia →",
+    "prog_cal": "📅 Kalendár",
+    "prog_note": "Časy sú uvedené v rumunskom čase (EET/EEST). Odkaz na ZOOM ku každej prednáške sa posiela e-mailom prijatým účastníkom.",
+    "s_crumb": "Stretnutie {n}",
+    "s_lead": "{label}, 19:00–21:00 · online cez ZOOM",
+    "fact_date": "Dátum",
+    "fact_time": "Čas (Rumunsko)",
+    "fact_format": "Formát",
+    "fact_place": "Miesto",
+    "s_format_v": "1 h prednáška + 1 h diskusia",
+    "s_place_v": "Online, ZOOM",
+    "s_cd_label": "Do tohto stretnutia zostáva",
+    "s_cd_done": "Stretnutie sa začalo alebo skončilo",
+    "s_about": "O čom budeme hovoriť",
+    "s_topics": "Z tém plagátu",
+    "s_add_cal": "📅 Pridať do kalendára",
+    "s_enroll": "Prihlásiť sa na kurz",
+    "s_note": "Odkaz na ZOOM k stretnutiu sa posiela e-mailom prijatým účastníkom. Účasť je bezplatná; o diplom možno požiadať s najviac tromi neúčasťami.",
+    "s_all": "Všetky stretnutia",
+    "about_h1": "O <em>kurze</em>",
+    "about_lead": "ASFAN – Združenie pre štúdium neidentifikovaných vzdušných a vesmírnych javov – vás pozýva na kurz „Úvod do ufológie“ (štvrtý ročník).",
+    "about_invite": "Pozvánka",
+    "about_p1": "Kurz sa venuje základom neidentifikovaných vzdušných a vesmírnych javov: najnovším politickým a vojenským udalostiam, dezinformáciám, únosom, folklórnym, náboženským a paranormálnym súvislostiam, šamanom, pokusom o vysvetlenie, metodike vyšetrovania, falošným UFO, medzinárodným organizáciám v tejto oblasti a ďalším témam.",
+    "about_p2": "Kurz prebieha cez ZOOM, spravidla každé dva týždne v stredy od 19:00 do 21:00, s jednou hodinou prednášky a jednou hodinou diskusie, od 18. novembra 2026 do 26. mája 2027, mimo štátnych sviatkov a študentských skúškových období.",
+    "about_p3": "Účasť je bezplatná a na konci kurzu môžu účastníci s najviac tromi neúčasťami požiadať o diplom.",
+    "about_p4": "Počet miest je obmedzený. Prihláste sa e-mailom na adresu <a href=\"mailto:{MAIL}\">{MAIL}</a> do 17. novembra 2026. Prijatí účastníci (spravidla v poradí prihlásenia) dostanú odkaz na ZOOM ku každej prednáške e-mailom.",
+    "about_btn_enroll": "Prihlásiť sa",
+    "about_btn_program": "Program",
+    "posters_h": "Plagáty kurzu",
+    "posters_sub": "kliknutím zväčšíte",
+    "posters_note": "Pôvodné plagáty sú v rumunčine.",
+    "poster_moai_alt": "Plagát – verzia Moai",
+    "poster_anzi_alt": "Plagát – verzia Anzi",
+    "poster_moai": "Verzia Moai",
+    "poster_anzi": "Verzia Anzi",
+    "brief_h": "Stručne",
+    "f_period": "Obdobie",
+    "f_period_v": "18. nov. 2026 – 26. mája 2027",
+    "f_day": "Deň a čas",
+    "f_day_v": "Stredy, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 h + 1 h diskusia",
+    "f_cost": "Cena",
+    "f_cost_v": "Zadarmo",
+    "f_diploma": "Diplom",
+    "f_diploma_v": "Max. 3 neúčasti",
+    "f_seats": "Miesta",
+    "f_seats_v": "Obmedzený počet",
+    "f_deadline": "Termín prihlásenia",
+    "f_deadline_v": "17. novembra 2026",
+    "f_sessions": "Stretnutia",
+    "faq_h": "Často kladené otázky",
+    "enr_h1": "<em>Prihlásenie</em> na kurz",
+    "enr_lead": "Bezplatná účasť · obmedzený počet miest · termín: <b>17. novembra 2026</b>. Prijatí účastníci (spravidla v poradí prihlásenia) dostanú odkaz na ZOOM e-mailom.",
+    "enr_cd_label": "Do uzávierky prihlášok zostáva",
+    "enr_cd_done": "Termín prihlásenia (17. novembra 2026) uplynul. Organizátorom môžete stále napísať.",
+    "enr_form_h": "Formulár",
+    "enr_note1": "Vyplnením formulára sa vo vašej e-mailovej aplikácii pripraví e-mail pre organizátorov; musíte ho ešte odoslať. Vaše údaje sa na tejto stránke neukladajú.",
+    "enr_name": "Celé meno *",
+    "enr_email": "E-mail pre odkazy na ZOOM *",
+    "enr_loc": "Obec alebo mesto (nepovinné)",
+    "enr_motiv": "Niekoľko slov o vašom záujme (nepovinné)",
+    "enr_send": "✉️ Odoslať",
+    "enr_copy": "Skopírovať text e-mailu",
+    "enr_note2": "Stlačte „Odoslať“: otvorí sa vaša e-mailová aplikácia s už vyplneným príjemcom, predmetom a textom. Stačí už len správu odoslať. E-mail je napísaný v rumunčine, pre organizátorov.",
+    "enr_ok": "Ak sa vaša e-mailová aplikácia neotvorila, stlačte „Skopírovať text e-mailu“ a pošlite ho na adresu {MAIL}.",
+    "enr_direct_h": "Priamo e-mailom",
+    "enr_write": "Napísať na",
+    "enr_copy_addr": "Skopírovať adresu",
+    "enr_cond_h": "Podmienky",
+    "enr_cond": "Bezplatná účasť|Obmedzený počet miest|Diplom na požiadanie, s najviac tromi neúčasťami|Stretnutia v stredy, 19:00–21:00, cez ZOOM",
+    "qr_h1": "<em>QR</em> kódy",
+    "qr_lead": "Pre plagáty, príspevky a tlačené materiály. Kódy si môžete stiahnuť vo formáte PNG (veľké) alebo SVG (vektorové, na tlač).",
+    "qr_print": "🖨️ Vytlačiť stránku",
+    "qr_note": "Prvý kód vedie na {SITE}/, druhý na {ASFAN}.",
+    "qr_course_h": "Webová stránka kurzu",
+    "qr_course_p": "Naskenujte pre program, podrobnosti a prihlásenie.",
+    "qr_asfan_h": "Webová stránka ASFAN",
+    "qr_asfan_p": "Združenie pre štúdium neidentifikovaných vzdušných a vesmírnych javov.",
+    "qr_copy": "Skopírovať odkaz",
+    "qr_alt": "QR kód pre {url}",
+    "ics_summary": "Kurz ASFAN – Úvod do ufológie ({n}/14)",
+    "ics_desc": "Jedna hodina prednášky, jedna hodina diskusie. Prijatí účastníci dostanú odkaz na ZOOM e-mailom.\nPodrobnosti: {url}",
+    "ics_loc": "Online, cez ZOOM",
+    "ics_alarm": "Kurz ASFAN sa začína o hodinu",
+    "ics_cal": "Kurz ASFAN – Úvod do ufológie",
+    "lang_notice": "Upozornenie: kurz sa vyučuje v rumunčine. Táto webová stránka je preložená len na informačné účely.",
+    "faq_lang_q": "V akom jazyku sa kurz koná?",
+    "faq_lang_a": "Kurz sa koná v rumunčine (prednášky aj diskusie). Táto webová stránka je preložená do 27 jazykov len na informačné účely.",
+    "f_lang": "Jazyk kurzu",
+    "f_lang_v": "Rumunčina",
+    "share_h": "Zdieľať kurz",
+    "share_native": "Zdieľať…",
+    "share_copy": "Skopírovať odkaz",
+    "share_via": "Zdieľať na {net}",
+    "share_text": "Bezplatný online kurz „Úvod do ufológie“ (ASFAN), 18. nov. 2026 – 26. mája 2027, cez ZOOM (v rumunčine)",
+    "inv_h": "POZVÁNKA",
+    "inv_lead": "ASFAN vás pozýva na kurz s názvom",
+    "inv_title": "ÚVOD DO UFOLÓGIE",
+    "inv_sign": "Koordinátor kurzu, prezident ASFAN",
+    "plan_h": "Úvod do ufológie",
+    "plan_sub": "Kurz ASFAN, nov. 2026 – máj 2027",
+    "plan_kind": "navrhovaná štruktúra",
+    "plan_cal": "📅 Pridať celý kurz do kalendára",
+    "enr_btn": "✉️ Prihlásiť sa e-mailom",
+    "enr_hint": "Otvorí sa vaša e-mailová aplikácia s už vyplneným príjemcom, predmetom a správou; doplňte svoje meno a odošlite. E-mail je v rumunčine, pre organizátorov.",
+    "nav_top": "Hore",
+    "nav_inv": "Pozvánka",
+    "plan_ics": "Kalendár",
+    "tz_note": "Časy sú v rumunskom čase. V Londýne: 17:00–19:00; v Bratislave, Paríži a Berlíne: 18:00–20:00.",
+    "enr_gmail": "Otvoriť v Gmaile",
+    "enr_copy_msg": "Skopírovať správu",
+    "enr_alt": "Nemáte e-mailovú aplikáciu?",
+    "og_alt": "Plagát kurzu „Úvod do ufológie“ – UFO, socha moai a portrét Dana D. Farcașa",
+    "prog_none": "Vášmu hľadaniu nezodpovedá žiadna téma.",
+    "over_note": "Kurz sa skončil. Ďakujeme všetkým účastníkom! Novinky a ďalší ročník: www.asfanufo.ro",
+    "foot_priv": "Súkromie: táto stránka nepoužíva cookies, analytiku ani sledovanie a nezbiera žiadne údaje. Prihlásenie prebieha vaším vlastným e-mailom, odoslaným priamo organizátorom."
+  },
+  "js": {
+    "copied": "Skopírované ✓",
+    "copy_manual": "Skopírujte ručne",
+    "copy_fail": "Kopírovanie sa nepodarilo",
+    "expand": "Rozbaliť všetko",
+    "collapse": "Zbaliť všetko",
+    "course_over": "Kurz sa skončil. Ďakujeme všetkým účastníkom!",
+    "course_starts": "Kurz sa začína – {label}",
+    "next_session": "Ďalšie stretnutie ({n}/14) – {label}",
+    "started": "Stretnutie sa začalo!",
+    "u_d": "dní",
+    "u_h": "hodín",
+    "u_m": "min",
+    "u_s": "s",
+    "copy_to": "Komu",
+    "copy_subject": "Predmet",
+    "copy_label": "Skopírovať text e-mailu",
+    "mail_ok": "Hotovo"
+  },
+  "faq": [
+    [
+      "Koľko stojí účasť?",
+      "Účasť je bezplatná."
+    ],
+    [
+      "Ako získam odkaz na ZOOM?",
+      "Prijatí účastníci dostanú odkaz na ZOOM ku každej prednáške e-mailom."
+    ],
+    [
+      "Ako sa prihlásim?",
+      "Zaslaním e-mailu na adresu {MAIL} do 17. novembra 2026. Môžete použiť aj formulár na stránke prihlásenia, ktorý e-mail pripraví za vás."
+    ],
+    [
+      "V akom poradí sa účastníci prijímajú?",
+      "Počet miest je obmedzený; prijatí účastníci sa vyberajú spravidla v poradí prihlásenia."
+    ],
+    [
+      "Môžem získať diplom?",
+      "Áno. Na konci kurzu môžu účastníci s najviac tromi neúčasťami požiadať o diplom."
+    ],
+    [
+      "Ako dlho trvá stretnutie a kedy sa koná?",
+      "V stredy od 19:00 do 21:00: jedna hodina prednášky a jedna hodina diskusie. Stretnutia sa konajú spravidla každé dva týždne, mimo štátnych sviatkov a študentských skúškových období."
+    ],
+    [
+      "Aké témy sa preberajú?",
+      "Najnovšie politické a vojenské udalosti, dezinformácie, únosy, folklórne, náboženské a paranormálne súvislosti, šamani, pokusy o vysvetlenie, metodika vyšetrovania, falošné UFO, medzinárodné organizácie v tejto oblasti a ďalšie."
+    ]
+  ],
+  "topics": [
+    [
+      "Neidentifikované vzdušné a vesmírne javy (UFO/UAP)",
+      "Čo vieme a čo zostáva záhadou?"
+    ],
+    [
+      "Najnovšie politické a vojenské udalosti",
+      "Súčasný kontext, tajné projekty, dokumenty."
+    ],
+    [
+      "Dezinformácie a falošné UFO",
+      "Ako ich rozpoznať?"
+    ],
+    [
+      "Únosy a čudné zážitky",
+      "Prípady, svedectvá, interpretácie."
+    ],
+    [
+      "Folklórne a historické súvislosti",
+      "Od legiend po moderné prípady."
+    ],
+    [
+      "Náboženské, paranormálne a šamanské súvislosti",
+      "Viery, tradície, zážitky."
+    ],
+    [
+      "Pokusy o vysvetlenie",
+      "Vedecké hypotézy, alternatívne teórie."
+    ],
+    [
+      "Metodika vyšetrovania",
+      "Ako analyzujeme prípad?"
+    ],
+    [
+      "Medzinárodné organizácie v tejto oblasti",
+      "Kto sa zaoberá javom vo svete?"
+    ],
+    [
+      "Slávne a nedávne prípady",
+      "Analýza a kritická diskusia."
+    ],
+    [
+      "Falošné stopy a manipulácia",
+      "Ako odlíšiť realitu od dezinformácií."
+    ],
+    [
+      "UFO v kultúre",
+      "Vo vede, umení, filme a spoločnosti."
+    ],
+    [
+      "Dôsledky pre budúcnosť",
+      "Čo sa z tohto javu učíme?"
+    ],
+    [
+      "Otvorená diskusia a závery",
+      "Vaše otázky sú dôležité."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Základy: neidentifikované vzdušné a anomálne javy (UAP/UFO)",
+      "text": "Neidentifikované vzdušné a anomálne javy (UAP/UFO), základy: vzdušné, podvodné, vesmírne, transmediálne. Pozorovania cez deň, v noci a na radare. Charakteristiky, pristátia. Agresívne UFO.",
+      "chips": [
+        "Vzdušné, podvodné, vesmírne, transmediálne",
+        "Pozorovania cez deň, v noci, na radare",
+        "Charakteristiky, pristátia",
+        "Agresívne UFO"
+      ]
+    },
+    {
+      "title": "Politicko-vojenská história 1942–2017",
+      "text": "Politicko-vojenská história 1942–2017, jadrové súvislosti, havárie, konflikty, projekty, Blue Book, Hynek, predpisy. Utajovanie, dezinformácie, tabu, zosmiešňovanie, spoluvina médií, mytológia UFO. Aj v Rusku, Británii, Francúzsku, Južnej Amerike atď.",
+      "chips": [
+        "Jadrové súvislosti",
+        "Havárie, konflikty, projekty",
+        "Blue Book, Hynek, predpisy",
+        "Utajovanie, dezinformácie, tabu, zosmiešňovanie",
+        "Spoluvina médií, mytológia UFO",
+        "Rusko, Británia, Francúzsko, Južná Amerika"
+      ]
+    },
+    {
+      "title": "Po roku 2017: Kongres, Pentagon, NASA, AARO",
+      "text": "Po roku 2017: Kongres, Pentagon, NASA, AARO atď. Súkromné iniciatívy. Využil americký vojenský priemysel trosky UFO? Rusko, Čína a ICER, ďalšie združenia. Oficiálne štruktúry pre UFO. Najnovšie odtajnenia.",
+      "chips": [
+        "Kongres, Pentagon, NASA, AARO",
+        "Súkromné iniciatívy",
+        "Trosky UFO v americkom vojenskom priemysle?",
+        "Rusko, Čína, ICER, ďalšie združenia",
+        "Oficiálne štruktúry pre UFO",
+        "Najnovšie odtajnenia"
+      ]
+    },
+    {
+      "title": "Blízke stretnutia 3. a 4. stupňa",
+      "text": "Blízke stretnutia 3. a 4. stupňa. Kontakty, kontaktéri, únosy, scenár, genetické pokusy, indoktrinácia, osobitné charakteristiky, dôkazy, únosy bez návratu. Hopkins, Mack atď. Mutilácie, kryptozoológia, rezervácie?",
+      "chips": [
+        "Kontakty, kontaktéri",
+        "Únosy, scenár, genetické pokusy",
+        "Indoktrinácia, osobitné charakteristiky, dôkazy",
+        "Únosy bez návratu",
+        "Hopkins, Mack",
+        "Mutilácie, kryptozoológia, rezervácie?"
+      ]
+    },
+    {
+      "title": "Dávna história javu",
+      "text": "Dávna história javu, folklórne súvislosti, iele (bytosti podobné vílam z rumunského folklóru), trpaslíci, Magónia, magické kruhy a obilné kruhy, Vallée.",
+      "chips": [
+        "Folklórne súvislosti",
+        "Iele (víly), trpaslíci",
+        "Magónia",
+        "Magické kruhy a obilné kruhy",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Súvislosť s paranormálnom",
+      "text": "Súvislosť s paranormálnom. Technika CRV (Controlled Remote Viewing, riadené diaľkové videnie), channeling, akaša, reinkarnácie? Duchovné aspekty, cesty ducha, šamani, techniky, Mack.",
+      "chips": [
+        "CRV diaľkové videnie",
+        "Channeling, akaša",
+        "Reinkarnácie?",
+        "Duchovné aspekty, cesty ducha",
+        "Šamani, techniky",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Pozoruhodné rumunské prípady",
+      "text": "Pozoruhodné rumunské prípady. História, ufológovia, združenia, časopisy.",
+      "chips": [
+        "História",
+        "Ufológovia",
+        "Združenia",
+        "Časopisy"
+      ]
+    },
+    {
+      "title": "Náboženské súvislosti",
+      "text": "Náboženské súvislosti, siekty, sväté zjavenia, UFO v Biblii? Nebeské únosy, genetické pokusy, satanské? Vatikán, Vallée.",
+      "chips": [
+        "Siekty, sväté zjavenia",
+        "UFO v Biblii?",
+        "Nebeské únosy",
+        "Genetické pokusy, satanské?",
+        "Vatikán",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Staroveké civilizácie",
+      "text": "Staroveké civilizácie, Siluri, Atlantída, Nibiru, Anunnakovia, Plejáďania, reptiliáni. Paleoastronautika, OOPArts, kyklopské stavby, mumie.",
+      "chips": [
+        "Siluri, Atlantída",
+        "Nibiru, Anunnakovia",
+        "Plejáďania, reptiliáni",
+        "Paleoastronautika, OOPArts",
+        "Kyklopské stavby, mumie"
+      ]
+    },
+    {
+      "title": "Možné vysvetlenia",
+      "text": "Možné vysvetlenia: cestovatelia v čase? Vnútrozemšťania? Atď. Dve mimozemské hypotézy, hypercivilizácie, podmienky, sebazničenie, nezasahovanie. Kultúrna hypnóza, limity, možné dôsledky.",
+      "chips": [
+        "Cestovatelia v čase? Vnútrozemšťania?",
+        "Dve mimozemské hypotézy",
+        "Hypercivilizácie, sebazničenie, nezasahovanie",
+        "Kultúrna hypnóza, limity, dôsledky"
+      ]
+    },
+    {
+      "title": "Pokusy o zverejnenie",
+      "text": "Pokusy o zverejnenie. Odtajnenia. Dôjde ku kontaktu? Ako bude vyzerať? Za akých podmienok? Súčasný postoj k zverejneniu: vojaci, vedci, veriaci, široká verejnosť.",
+      "chips": [
+        "Odtajnenia",
+        "Dôjde ku kontaktu? Ako bude vyzerať?",
+        "Postoje k zverejneniu: vojaci, vedci, veriaci, široká verejnosť"
+      ]
+    },
+    {
+      "title": "Ďalšie rumunské prípady a otvorené prezentácie",
+      "text": "Ďalšie rumunské prípady. Otvorené prezentácie. Filmy, fotografie atď.",
+      "chips": [
+        "Ďalšie rumunské prípady",
+        "Otvorené prezentácie",
+        "Filmy, fotografie"
+      ]
+    },
+    {
+      "title": "Metodika vyšetrovania a falošné UFO",
+      "text": "Metodika, ako vyšetrujeme prípady UAP, zdroje ASFAN (databáza, archív údajov atď.). Ako rozpoznať a odlíšiť UFO, falošné UFO, lietadlá, satelity, fotografie a filmy, falzifikáty.",
+      "chips": [
+        "Ako vyšetrujeme prípady UAP",
+        "Zdroje ASFAN (databáza, archív údajov)",
+        "Falošné UFO: lietadlá, satelity",
+        "Fotografie, filmy, falzifikáty"
+      ]
+    },
+    {
+      "title": "Závery, otázky a záverečná diskusia",
+      "text": "Závery, otázky a záverečná diskusia.",
+      "chips": [
+        "Závery",
+        "Otázky",
+        "Záverečná diskusia"
+      ]
+    }
+  ]
+}

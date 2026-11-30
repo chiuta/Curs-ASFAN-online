@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (3/14)
+DESCRIPTION:נאָך 2017: קאָנגרעס\, פּענטאַגאָן\, NASA
+ \, AARO\n\nנאָך 2017: קאָנגרעס\, דער פּענטאַגאָן
+ \, NASA\, AARO א״א װ. פּריװאַטע איניציאַטיװן. צ
+ י האָט די אַמעריקאַנער מיליטערישע אינדו
+ סטריע אױסגענוצט אוּפֿאָ־רעשטלעך? רוסלאַ
+ נד\, כינע און ICER\, אַנדערע פֿאַראײנען. אָפ
+ ֿיציעלע אוּפֿאָ־סטרוקטורן. די נײַסטע דע
+ קלאַסיפֿיקאַציעס.\n\nאיין שעה פֿאָרלעזונ
+ ג\, איין שעה דיסקוסיע. די אָנגענומענע באַ
+ קומען דעם ZOOM־לינק דורך אימעיל.\nפּרטים: htt
+ ps://curs.asfan.online/yi/#s3
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

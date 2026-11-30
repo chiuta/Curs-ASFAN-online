@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (9/14)
+DESCRIPTION:אַלטע ציװיליזאַציעס\n\nאַלטע ציװיל
+ יזאַציעס\, סילורער\, אַטלאַנטיס\, נִיבירו\
+ , אַנונאַקי\, פּלעיאַדער\, רעפּטילאָידן. פ
+ ּאַלעאָאַסטראָנאַװטיק\, OOPArts\, קיקלאָפּי
+ שע געבײַדעס\, מומיעס.\n\nאיין שעה פֿאָרלעז
+ ונג\, איין שעה דיסקוסיע. די אָנגענומענע ב
+ אַקומען דעם ZOOM־לינק דורך אימעיל.\nפּרטים:
+  https://curs.asfan.online/yi/#s9
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

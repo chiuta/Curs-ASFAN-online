@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (2/14)
+DESCRIPTION:Politicko-vojenské dějiny 1942–2017\n\nPoliticko-vojenské 
+ dějiny 1942–2017\, jaderné souvislosti\, havárie\, konflikty\, projek
+ ty\, Blue Book\, Hynek\, předpisy. Utajování\, dezinformace\, tabu\, ze
+ směšňování\, spoluúčast médií\, mytologie UFO. Také v Rusku\, Br
+ itánii\, Francii\, Jižní Americe atd.\n\nHodina přednášky\, hodina d
+ iskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://c
+ urs.asfan.online/cs/#s2
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

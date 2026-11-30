@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (2/14)
+DESCRIPTION:Πολιτικοστρατιωτική ιστορία 1942–20
+ 17\n\nΠολιτικοστρατιωτική ιστορία 1942–2017\, 
+ πυρηνικές συνδέσεις\, συντριβές\, συγκρο
+ ύσεις\, προγράμματα\, Blue Book\, Hynek\, κανονισμ
+ οί. Μυστικότητα\, παραπληροφόρηση\, ταμπο
+ ύ\, γελοιοποίηση\, συνενοχή των μέσων ενη
+ μέρωσης\, μυθολογία των UFO. Επίσης στη Ρωσ
+ ία\, τη Βρετανία\, τη Γαλλία\, τη Νότια Αμε
+ ρική κ.ά.\n\nΜία ώρα παρουσίαση\, μία ώρα συ
+ ζήτηση. Όσοι γίνουν δεκτοί λαμβάνουν τον
+  σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://cur
+ s.asfan.online/el/#s2
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

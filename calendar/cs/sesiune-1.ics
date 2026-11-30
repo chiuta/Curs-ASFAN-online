@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (1/14)
+DESCRIPTION:Základy: neidentifikované aerokosmické/anomální jevy (UAP/
+ UFO)\n\nNeidentifikované aerokosmické/anomální jevy (UAP/UFO)\, zákla
+ dy: vzdušné\, podmořské\, kosmické\, transmediální. Pozorování ve
+  dne\, v noci a na radaru. Charakteristiky\, přistání. Agresivní UFO.\
+ n\nHodina přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM 
+ e-mailem.\nPodrobnosti: https://curs.asfan.online/cs/#s1
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

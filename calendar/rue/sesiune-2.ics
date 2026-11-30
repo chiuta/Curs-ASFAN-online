@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (2/14)
+DESCRIPTION:Політично-война история 1942–2017\n\nП
+ олітично-война история 1942–2017\, нуклеарн
+ и звязи\, паданя\, конфлікти\, проєкти\, Blue 
+ Book\, Hynek\, пропису. Тайносц\, дезинформация
+ \, табу\, высмишованє\, співучасц медийох\,
+  мітолоґия НЛО. И у Росиї\, Британиї\, Фран
+ циї\, Южней Америки итд.\n\nЄдна година пре
+ давания\, єдна година розгварки. Приявен
+ и достануц ZOOM линк з е-пошту.\nДетайли: https
+ ://curs.asfan.online/rue/#s2
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

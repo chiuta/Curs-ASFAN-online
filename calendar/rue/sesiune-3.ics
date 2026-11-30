@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (3/14)
+DESCRIPTION:По 2017: Конґрес\, Пентаґон\, NASA\, AARO\n\n
+ По 2017: Конґрес\, Пентаґон\, NASA\, AARO итд. При
+ ватни инициятиви. Ци америцка война инду
+ стрия хасновала остатки НЛО? Росия\, Кита
+ й и ICER\, други асоціації. Офіціялни струк
+ тури за НЛО. Остатнї декласификації.\n\nЄд
+ на година предавания\, єдна година розгв
+ арки. Приявени достануц ZOOM линк з е-пошту
+ .\nДетайли: https://curs.asfan.online/rue/#s3
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (6/14)
+DESCRIPTION:Paranormal ile bağlantı\n\nParanormal ile bağlantı. CRV (Ko
+ ntrolli Uzaqtan Körüv) tekniği\, kanalizatsiya\, Akaşa\, reinkarnatsiy
+ alar? Ruhiy cetler\, ruhnıñ seyaatları\, şamanlar\, teknikalar\, Mack.
+ \n\nBir saat maruza\, bir saat muzakere. Qabul etilgenler ZOOM bağlantıs
+ ını e-poçta ile alırlar.\nTafsilât: https://curs.asfan.online/crh/#s6
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (10/14)
+DESCRIPTION:Olası açıklamalar\n\nOlası açıklamalar: zaman yolcuları 
+ mı? Dünya içi varlıklar mı? Vb. İki dünya dışı hipotezi\, hiper-
+ uygarlıklar\, koşullar\, kendi kendini yok etme\, müdahale etmeme. Kül
+ türel hipnoz\, sınırlar\, olası sonuçlar.\n\nBir saat sunum\, bir saa
+ t tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAy
+ rıntılar: https://curs.asfan.online/tr/#s10
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

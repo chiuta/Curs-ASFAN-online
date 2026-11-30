@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (13/
+ 14)
+DESCRIPTION:Методологија на истражување и лаж
+ ни НЛО\n\nМетодологија\, како истражуваме 
+ случаи на УАП\, ресурси на ASFAN (база на под
+ атоци\, архива на податоци итн.). Како да с
+ е препознае/разликува едно НЛО\, лажни НЛ
+ О\, летала\, сателити\, фотографии и филмо
+ ви\, фалсификати.\n\nЕден час излагање\, ед
+ ен час дискусија. Примените ја добиваат 
+ врската за ZOOM по е-пошта.\nДетали: https://curs.a
+ sfan.online/mk/#s13
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

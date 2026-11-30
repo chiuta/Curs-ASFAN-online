@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "crh",
+    "name": "Qırımtatarca",
+    "html_lang": "crh",
+    "locale": "crh_UA"
+  },
+  "dates": {
+    "months": [
+      "",
+      "Yanvar",
+      "Fevral",
+      "Mart",
+      "Aprel",
+      "Mayıs",
+      "İyun",
+      "İyul",
+      "Avgust",
+      "Sentâbr",
+      "Oktâbr",
+      "Noyabr",
+      "Dekabr"
+    ],
+    "mon3": [
+      "",
+      "Yan",
+      "Fev",
+      "Mar",
+      "Apr",
+      "May",
+      "İyn",
+      "İyl",
+      "Avg",
+      "Sen",
+      "Okt",
+      "Noy",
+      "Dek"
+    ],
+    "wd": [
+      "Bazarertesi",
+      "Salı",
+      "Çarşembe",
+      "Perşembe",
+      "Cuma",
+      "Cumaertesi",
+      "Bazar"
+    ],
+    "fmt_long": "{d} {month} {y}, {wd}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Baş saife",
+    "nav_program": "Program",
+    "nav_about": "Kurs aqqında",
+    "nav_enroll": "Yazılmaq",
+    "nav_qr": "QR kod",
+    "nav_afise": "Afişalar",
+    "afis_h": "Kurs afişaları",
+    "afis_lead": "“Ufologiyağa kirsiş” kursunıñ afişasınıñ eki nusħası. Olarnı endirip, ögerekleri davet etmek içün qullanabilirsiñiz.",
+    "afis_a": "1-nci nusħa – “Bir kök. Daa çoq cevap.”",
+    "afis_b": "2-nci nusħa – “Hakiki suallar. Mümkün dünyalar.”",
+    "afis_a_alt": "Kurs afişası, 1-nci nusħa: Maçu-Pikçu, yuqarıda bir UFO ve koordinator Dan D. Farcaşnıñ portreti",
+    "afis_b_alt": "Kurs afişası, 2-nci nusħa: moai heykeli, Yer üstünde bir UFO ve koordinator Dan D. Farcaşnıñ portreti",
+    "afis_dl": "Afişanı endir (JPG)",
+    "afis_open": "Tam ölçüde aç",
+    "brand_small": "Kurs: Ufologiyağa kirsiş",
+    "brand_aria": "ASFAN – Kurs: Ufologiyağa kirsiş, baş saife",
+    "menu_btn": "Menü ☰",
+    "nav_aria": "Esas navigatsiya",
+    "theme_aria": "Tema seç",
+    "skip": "Mündericege keç",
+    "lang_aria": "Til seç",
+    "crumb_home": "Baş saife",
+    "title_index": "Ufologiyağa kirsiş – ASFAN kursı, dörtünci seriya",
+    "desc_index": "ZOOM vastasınen parasız onlayn kurs, 2026 senesi 18 noyabr – 2027 senesi 26 mayıs, çarşembe künleri 19:00–21:00 (Romaniya saatı ile). Añlaşılmağan aerokosmik hadiselerge ait 14 mevzu. Koordinator: Dan D. Farcaş. Kurs romen tilinde keçe.",
+    "ld_name": "Ufologiyağa kirsiş (dörtünci seriya)",
+    "ld_desc": "Añlaşılmağan aerokosmik hadiselerge ait parasız onlayn kurs.",
+    "title_program": "Kurs programı – Ufologiyağa kirsiş · ASFAN",
+    "desc_program": "ASFAN’nıñ “Ufologiyağa kirsiş” kursınıñ (dörtünci seriya) 14 dersi, 2026 senesi 18 noyabr – 2027 senesi 26 mayıs, çarşembe künleri 19:00–21:00, ZOOM vastasınen.",
+    "title_about": "Kurs aqqında – Ufologiyağa kirsiş (dörtünci seriya) · ASFAN",
+    "desc_about": "Kurs nasıl keçe, kim koordinatorlıq ete, diplom içün talaplar, cedelli yerler ve sıq berilgen suallar.",
+    "title_enroll": "Kursqa yazılmaq – Ufologiyağa kirsiş · ASFAN",
+    "desc_enroll": "2026 senesi 17 noyabrge qadar {MAIL} adresine e-poçta yazıp yazılıñız. Qatnaşuv parasız, yerler cedelli.",
+    "title_qr": "QR kod – curs.asfan.online · ASFAN",
+    "desc_qr": "Kurs saytı (curs.asfan.online) ve www.asfanufo.ro içün QR kodlar, basmağa azır.",
+    "title_session": "{n}-nci ders: {title}",
+    "desc_session": "{label}, 19:00–21:00, ZOOM vastasınen onlayn. {text}",
+    "hero_sub": "Kirsiş",
+    "hero_main": "UFOLOGİYAĞA",
+    "hero_h1_pre": "Ufologiyağa kirsiş",
+    "hero_h1_post": " – ASFAN kursı, dörtünci seriya",
+    "hero_curs": "ASFAN kursı",
+    "hero_serie": "(dörtünci seriya)",
+    "hero_date": "2026 noyabr – 2027 mayıs",
+    "hero_line": "Dünyanıñ sırları içinden, ufuqnıñ ötesine bir seyaat.",
+    "hero_tags": "UFO/UAP|İNSANLAR|FİKİRLER|DELİLLER|İZAHLAR",
+    "cta_enroll": "Parasız yazıl",
+    "cta_program": "Programnı kör",
+    "mini_tags": "İLİM|TARİH|MEDENİYET|İNSANLAR|SUALLAR|ISTİQBAL",
+    "hand_l": "İlim<br>Tarih<br>Medeniyet<br>İnsanlar<br>Suallar<br>Istiqbal",
+    "hand_r": "Sırlar.<br>İnsanlar.<br>Fikirler.<br>Ufuqnıñ ötesi.",
+    "logo_alt": "ASFAN Romaniya",
+    "motto": "Teşkeremiz<br>Ögrenemiz<br>Paylaşamız",
+    "about_assoc": "Añlaşılmağan Aerokosmik Hadiselerni Teşkerüv Cemiyeti",
+    "coord_role1": "Kurs koordinatorı",
+    "coord_role2": "ASFAN reisi",
+    "cd_start": "Kurs başlana – {label}, 19:00 (Romaniya saatı ile)",
+    "cd_done": "Ders başlandı!",
+    "card_when": "Ne vaqıt?",
+    "card_when_v": "2026 senesi 18 noyabr –<br>2027 senesi 26 mayıs",
+    "card_when_n": "Adetince eki afta añında bir,<br>çarşembe künleri<br>(devlet bayramlarından<br>ve talebe imtihan devirlerinden qaçınılıp)",
+    "card_time": "Saat neçede?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(bir saat maruza,<br>bir saat muzakere)",
+    "card_where": "Nerede?",
+    "card_where_v": "Onlayn<br>ZOOM vastasınen",
+    "card_who": "Kimler içün?",
+    "card_who_v": "Adetten tış hadiselerge, ilimge, tarihke, medeniyetke ve dünyanıñ sırlarına qızıqqan er kes içün.",
+    "h_study": "Neni ögrenecegiz?",
+    "h_study_sub": "<span class=\"oval\">UFO/UAP</span>’tan insaniyetniñ büyük sualları qadar.",
+    "box_free_t": "Parasız qatnaşuv",
+    "box_free_p": "Qatnaşuv parasız; kurs soñunda üçten çoq qaçırmağan qatnaşıcılar diplom isteyip bilir.",
+    "box_seats_t": "Cedelli yerler",
+    "box_seats_p": "Yerler cedelli. Qabul etilgenler er bir maruzanıñ ZOOM bağlantısını e-poçta ile alırlar.",
+    "box_enroll_t": "Yazılmaq",
+    "box_enroll_p": "E-poçta yazıp yazılıñız:<br><a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br><b>2026 senesi 17 noyabrge</b> qadar.<br>Qabul etilgenlerge adetince<br>müracaat sırasınen haber berilecek.",
+    "foot_tag_b": "ASFAN – Bilgige birlikte.",
+    "foot_tag_s": "MERAK · BİLGİ · CEMAAT · PARLAQ ISTIQBAL",
+    "foot_hand": "Hakiki suallar.<br>Mümkün dünyalar.",
+    "foot_hand2": "Bir kök.<br>Daa çoq cevap.",
+    "foot_qr_aria": "QR kodlar – curs.asfan.online",
+    "foot_qr_alt": "curs.asfan.online QR kodu",
+    "lb_aria": "Büyütilgen afişa",
+    "lb_dl": "Afişanı endir",
+    "lb_close": "Qapat ✕",
+    "lb_alt": "Kurs afişası",
+    "prog_h1": "Kurs <em>programı</em>",
+    "prog_lead": "14 ders, çarşembe künleri, 19:00–21:00 (Romaniya saatı ile), ZOOM vastasınen: bir saat maruza ve bir saat muzakere. Yapı kurs içün teklif etilgen yapıdır.",
+    "prog_expand": "Episini aç",
+    "prog_cal_all": "📅 Bütün kursnı taqvimiñe ekle",
+    "prog_filter_ph": "Mevzu qıdır (meselâ Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Programda qıdır",
+    "prog_session_page": "Ders saifesi →",
+    "prog_cal": "📅 Taqvim",
+    "prog_note": "Saatlar romen saatı ile (EET/EEST). Er bir maruzanıñ ZOOM bağlantısı qabul etilgenlerge e-poçta ile yollanıla.",
+    "s_crumb": "{n}-nci ders",
+    "s_lead": "{label}, 19:00–21:00 · ZOOM vastasınen onlayn",
+    "fact_date": "Tarih",
+    "fact_time": "Saat (Romaniya)",
+    "fact_format": "Şekil",
+    "fact_place": "Yer",
+    "s_format_v": "1 saat maruza + 1 saat muzakere",
+    "s_place_v": "Onlayn, ZOOM",
+    "s_cd_label": "Bu derske qadar",
+    "s_cd_done": "Ders başlandı yaki bitti",
+    "s_about": "Neden bahs etecegiz",
+    "s_topics": "Afişadaki mevzulardan",
+    "s_add_cal": "📅 Taqvimge ekle",
+    "s_enroll": "Kursqa yazıl",
+    "s_note": "Dersniñ ZOOM bağlantısı qabul etilgen qatnaşıcılarğa e-poçta ile yollanıla. Qatnaşuv parasız; diplom üçten çoq qaçırmağanda isteyip bilir.",
+    "s_all": "Bütün dersler",
+    "about_h1": "<em>Kurs</em> aqqında",
+    "about_lead": "ASFAN – Añlaşılmağan Aerokosmik Hadiselerni Teşkerüv Cemiyeti – sizni “Ufologiyağa kirsiş” kursına (dörtünci seriya) davet ete.",
+    "about_invite": "Davetiye",
+    "about_p1": "Kurs añlaşılmağan aerokosmik hadiselerniñ esaslarını ihata ete: eñ yañı siyasiy ve areketli inkişaflar, dezinformatsiya, qaçırmalar, folklor, dinî ve paranormal bağlantılar, şamanlar, izah etmege cehtler, teşkerüv metodologiyası, yalan UFO’lar, saada halqara teşkilâtlar ve daa çoq şey.",
+    "about_p2": "Kurs ZOOM vastasınen, adetince eki afta añında bir çarşembe künleri 19:00–21:00 arasında keçe: bir saat maruza ve bir saat muzakere, 2026 senesi 18 noyabr ile 2027 senesi 26 mayıs arasında, devlet bayramlarından ve talebe imtihan devirlerinden qaçınılıp.",
+    "about_p3": "Qatnaşuv parasız; kurs soñunda üçten çoq qaçırmağan qatnaşıcılar diplom isteyip bilir.",
+    "about_p4": "Yerler cedelli. 2026 senesi 17 noyabrge qadar <a href=\"mailto:{MAIL}\">{MAIL}</a> adresine e-poçta yazıp yazılıñız. Qabul etilgenler (adetince müracaat sırasınen) er bir maruzanıñ ZOOM bağlantısını e-poçta ile alırlar.",
+    "about_btn_enroll": "Yazılmaq",
+    "about_btn_program": "Program",
+    "posters_h": "Kurs afişaları",
+    "posters_sub": "büyütmek içün bas",
+    "posters_note": "Asıl afişalar romen tilindedir.",
+    "poster_moai_alt": "Afişa – Moai nusħası",
+    "poster_anzi_alt": "Afişa – Anzi nusħası",
+    "poster_moai": "Moai nusħası",
+    "poster_anzi": "Anzi nusħası",
+    "brief_h": "Qısqası",
+    "f_period": "Devir",
+    "f_period_v": "2026 18 noy. – 2027 26 may.",
+    "f_day": "Kün ve saat",
+    "f_day_v": "Çarşembe künleri, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 saat + 1 saat muzakere",
+    "f_cost": "Baha",
+    "f_cost_v": "Parasız",
+    "f_diploma": "Diplom",
+    "f_diploma_v": "Eñ çoq 3 qaçırma",
+    "f_seats": "Yerler",
+    "f_seats_v": "Cedelli",
+    "f_deadline": "Yazılmaq müddeti",
+    "f_deadline_v": "2026 senesi 17 noyabr",
+    "f_sessions": "Dersler",
+    "faq_h": "Sıq berilgen suallar",
+    "enr_h1": "Kursqa <em>yazılmaq</em>",
+    "enr_lead": "Parasız qatnaşuv · cedelli yerler · soñki kün: <b>2026 senesi 17 noyabr</b>. Qabul etilgenler (adetince müracaat sırasınen) ZOOM bağlantısını e-poçta ile alırlar.",
+    "enr_cd_label": "Yazılmaq qapanğanğa qadar",
+    "enr_cd_done": "Yazılmaq müddeti (2026 senesi 17 noyabr) keçti. Yañe de teşkilâtçılarğa yaza bilesiñiz.",
+    "enr_form_h": "Forma",
+    "enr_note1": "Formanı toldurğanıñızda e-poçta programmañızda teşkilâtçılarğa mektüp azırlana; onı yine de özüñiz yollamalısıñız. Malümatıñız bu saytta saqlanmay.",
+    "enr_name": "Tam ad-soyad *",
+    "enr_email": "ZOOM bağlantıları içün e-poçta *",
+    "enr_loc": "Şeer yaki köy (iste ise)",
+    "enr_motiv": "Qızığıñız aqqında birqaç söz (iste ise)",
+    "enr_send": "✉️ Yolla",
+    "enr_copy": "E-poçta metnini köçür",
+    "enr_note2": "“Yolla” tuğmesine basıñız: e-poçta programmañız alıcı, mevzu ve metin toldurılğan alda açılır. Mektübni yollamaq qala. E-poçta teşkilâtçılar içün romen tilinde yazılğan.",
+    "enr_ok": "E-poçta programmañız açılmağan olsa, “E-poçta metnini köçür” tuğmesine basıp onı {MAIL} adresine yollañız.",
+    "enr_direct_h": "Bevasıta e-poçta ile",
+    "enr_write": "Yazıñız:",
+    "enr_copy_addr": "Adresni köçür",
+    "enr_cond_h": "Şartlar",
+    "enr_cond": "Parasız qatnaşuv|Cedelli yer sayısı|Diplom, üçten çoq qaçırmağanda, istege köre|Çarşembe künleri, 19:00–21:00, ZOOM vastasınen dersler",
+    "qr_h1": "<em>QR</em> kodlar",
+    "qr_lead": "Afişalar, paylaşımlar ve basma materiallar içün. Kodlarnı PNG (büyük) yaki SVG (vektor, basma içün) olaraq endirip olasıñız.",
+    "qr_print": "🖨️ Saifeni bas",
+    "qr_note": "Birinci kod {SITE}/ adresine, ikinci kod {ASFAN} adresine alıp bara.",
+    "qr_course_h": "Kurs saytı",
+    "qr_course_p": "Program, tafsilât ve yazılmaq içün oqut.",
+    "qr_asfan_h": "ASFAN saytı",
+    "qr_asfan_p": "Añlaşılmağan Aerokosmik Hadiselerni Teşkerüv Cemiyeti.",
+    "qr_copy": "Bağlantını köçür",
+    "qr_alt": "{url} içün QR kod",
+    "ics_summary": "ASFAN kursı – Ufologiyağa kirsiş ({n}/14)",
+    "ics_desc": "Bir saat maruza, bir saat muzakere. Qabul etilgenler ZOOM bağlantısını e-poçta ile alırlar.\nTafsilât: {url}",
+    "ics_loc": "Onlayn, ZOOM vastasınen",
+    "ics_alarm": "ASFAN kursı bir saattan soñ başlana",
+    "ics_cal": "ASFAN kursı – Ufologiyağa kirsiş",
+    "lang_notice": "Diqqat: kurs romen tilinde keçe. Bu sayt yalnız malümat içün tercime etilgen.",
+    "faq_lang_q": "Kurs qaysı tilde keçe?",
+    "faq_lang_a": "Kurs romen tilinde keçe (maruzalar ve muzakereler). Bu sayt yalnız malümat içün 27 tilge tercime etilgen.",
+    "f_lang": "Kurs tili",
+    "f_lang_v": "Romence",
+    "share_h": "Kursnı paylaş",
+    "share_native": "Paylaş…",
+    "share_copy": "Bağlantını köçür",
+    "share_via": "{net} üzerinde paylaş",
+    "share_text": "“Ufologiyağa kirsiş” (ASFAN) parasız onlayn kursı, 2026 senesi 18 noyabr – 2027 senesi 26 mayıs, ZOOM vastasınen (romen tilinde keçe)",
+    "inv_h": "DAVETİYE",
+    "inv_lead": "ASFAN sizni şu adlı kursqa qatnaşmağa davet ete:",
+    "inv_title": "UFOLOGİYAĞA KİRSİŞ",
+    "inv_sign": "Kurs koordinatorı, ASFAN reisi",
+    "plan_h": "Ufologiyağa kirsiş",
+    "plan_sub": "ASFAN kursı, 2026 noyabr – 2027 mayıs",
+    "plan_kind": "teklif etilgen yapı",
+    "plan_cal": "📅 Bütün kursnı taqvimiñe ekle",
+    "enr_btn": "✉️ E-poçta ile yazıl",
+    "enr_hint": "E-poçta programmañız alıcı, mevzu ve mektüp toldurılğan alda açılır; adıñıznı ekleyip yollañız. E-poçta teşkilâtçılar içün romen tilindedir.",
+    "nav_top": "Yuqarı",
+    "nav_inv": "Davetiye",
+    "plan_ics": "Taqvim",
+    "tz_note": "Saatlar romen saatı ile. Londonda: 17:00–19:00; Parij/Berlinde: 18:00–20:00.",
+    "enr_gmail": "Gmail’de aç",
+    "enr_copy_msg": "Mektübni köçür",
+    "enr_alt": "E-poçta programması yoqmı?",
+    "og_alt": "“Ufologiyağa kirsiş” kursınıñ afişası – UFO, moai heykeli ve Dan D. Farcaşnıñ portreti",
+    "prog_none": "Qıdırğanıñızğa uyğun mevzu tapılmadı.",
+    "over_note": "Kurs tamamlandı. Bütün qatnaşıcılarğa raatlıq! Haberler ve soñraki seriya: www.asfanufo.ro",
+    "foot_priv": "Mahremiyet: bu sayt cookie, analitika yaki izlev qullanmay ve hiç bir malümat toplamay. Yazılmaq öz e-poçtañız ile, bevasıta teşkilâtçılarğa yollanıla."
+  },
+  "js": {
+    "copied": "Köçürildi ✓",
+    "copy_manual": "Qolnen köçür",
+    "copy_fail": "Köçürmek olmadı",
+    "expand": "Episini aç",
+    "collapse": "Episini qapat",
+    "course_over": "Kurs tamamlandı. Bütün qatnaşıcılarğa raatlıq!",
+    "course_starts": "Kurs başlana – {label}",
+    "next_session": "Soñraki ders ({n}/14) – {label}",
+    "started": "Ders başlandı!",
+    "u_d": "kün",
+    "u_h": "saat",
+    "u_m": "daq.",
+    "u_s": "san.",
+    "copy_to": "Kimge",
+    "copy_subject": "Mevzu",
+    "copy_label": "E-poçta metnini köçür",
+    "mail_ok": "Azır"
+  },
+  "faq": [
+    [
+      "Qatnaşuv neçeden tura?",
+      "Qatnaşuv parasız."
+    ],
+    [
+      "ZOOM bağlantısını nasıl alam?",
+      "Qabul etilgenler er bir maruzanıñ ZOOM bağlantısını e-poçta ile alırlar."
+    ],
+    [
+      "Nasıl yazılam?",
+      "2026 senesi 17 noyabrge qadar {MAIL} adresine e-poçta yazıp. Yazılmaq saifesindeki formanı da qullanabilirsiñiz; o e-poçtanı sizge azırlay."
+    ],
+    [
+      "Qatnaşıcılar qaysı sıra ile qabul etile?",
+      "Yerler cedelli; qabul etilgenler adetince müracaat sırasınen saylana."
+    ],
+    [
+      "Diplom ala bilemmi?",
+      "Evet. Kurs soñunda üçten çoq qaçırmağan qatnaşıcılar diplom isteyip bilir."
+    ],
+    [
+      "Bir ders ne qadar devam ete ve ne vaqıt keçe?",
+      "Çarşembe künleri, 19:00 ile 21:00 arasında: bir saat maruza ve bir saat muzakere. Dersler adetince eki afta añında bir keçe, devlet bayramlarından ve talebe imtihan devirlerinden qaçınılıp."
+    ],
+    [
+      "Qaysı mevzular ihata etile?",
+      "Eñ yañı siyasiy ve areketli inkişaflar, dezinformatsiya, qaçırmalar, folklor, dinî ve paranormal bağlantılar, şamanlar, izah etmege cehtler, teşkerüv metodologiyası, yalan UFO’lar, saada halqara teşkilâtlar ve daa çoq şey."
+    ]
+  ],
+  "topics": [
+    [
+      "Añlaşılmağan aerokosmik hadiseler (UFO/UAP)",
+      "Neni bilemiz ve neler sır olıp qala?"
+    ],
+    [
+      "Eñ yañı siyasiy ve areketli inkişaflar",
+      "Cari vaziyet, gizli proyektler, vesiqalar."
+    ],
+    [
+      "Dezinformatsiya ve yalan UFO’lar",
+      "Olarnı nasıl añlaymız?"
+    ],
+    [
+      "Qaçırmalar ve acayip tecribeler",
+      "Vaqialar, şaatlıqlar, tefsirler."
+    ],
+    [
+      "Folklor ve tarihiy bağlantılar",
+      "Efsanelerden zamanadaki vaqialarğa qadar."
+    ],
+    [
+      "Dinî, paranormal ve şamanlıq bağlantıları",
+      "Inançlar, an’aneler, tecribeler."
+    ],
+    [
+      "Izah etmege cehtler",
+      "İlmiy gipotezalar, alternativ nazariyeler."
+    ],
+    [
+      "Teşkerüv metodologiyası",
+      "Bir vaqianı nasıl tahlil etemiz?"
+    ],
+    [
+      "Saada halqara teşkilâtlar",
+      "Dünyada hadise ile kim meşğul?"
+    ],
+    [
+      "Meşhur ve yañı vaqialar",
+      "Tahlil ve tenqidiy muzakere."
+    ],
+    [
+      "Yalan izler ve manipulyatsiya",
+      "Hakiqatnı dezinformatsiyadan ayırmaq."
+    ],
+    [
+      "Medeniyette UFO’lar",
+      "İlimde, sanatta, kinoda ve cemiyette."
+    ],
+    [
+      "Istiqbalge tesirleri",
+      "Hadiseden ne ögrenemiz?"
+    ],
+    [
+      "Açıq muzakere ve netice",
+      "Sizniñ sualleriñiz ehemiyetli."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Esaslar: añlaşılmağan aerokosmik/anomal hadiseler (UAP/UFO)",
+      "text": "Añlaşılmağan aerokosmik/anomal hadiseler (UAP/UFO), esaslar: ava, suv altı, kosmos, trans-ortam. Künlik, gecelik ve radar körünüşleri. Hasiyetler, qonuşlar. Taarruzcı UFO’lar.",
+      "chips": [
+        "Ava, suv altı, kosmos, trans-ortam",
+        "Künlik, gecelik, radar körünüşleri",
+        "Hasiyetler, qonuşlar",
+        "Taarruzcı UFO’lar"
+      ]
+    },
+    {
+      "title": "Siyasiy-areketli tarih 1942–2017",
+      "text": "Siyasiy-areketli tarih 1942–2017, yadro bağlantıları, qazalar, çatışmalar, proyektler, Blue Book, Hynek, nizamlar. Gizlilik, dezinformatsiya, tabu, mesqere, matbuat sherikligi, UFO mifologiyası. Rusiyede, Büyük Britaniyada, Fransiyada, Cenübiy Amerikada ve ilâh.",
+      "chips": [
+        "Yadro bağlantıları",
+        "Qazalar, çatışmalar, proyektler",
+        "Blue Book, Hynek, nizamlar",
+        "Gizlilik, dezinformatsiya, tabu, mesqere",
+        "Matbuat sherikligi, UFO mifologiyası",
+        "Rusiye, Büyük Britaniya, Fransiya, Cenübiy Amerika"
+      ]
+    },
+    {
+      "title": "2017’den soñ: Kongres, Pentagon, NASA, AARO",
+      "text": "2017’den soñ: Kongres, Pentagon, NASA, AARO ve ilâh. Hususiy teşebbüsler. Amerikan areketli senayesi UFO qalıqlarını qullandımı? Rusiye, Çin ve ICER, diger cemiyetler. Resmiy UFO yapıları. Eñ soñki gizlilikten çıqarmalar.",
+      "chips": [
+        "Kongres, Pentagon, NASA, AARO",
+        "Hususiy teşebbüsler",
+        "Amerikan areketli senayesinde UFO qalıqları?",
+        "Rusiye, Çin, ICER, diger cemiyetler",
+        "Resmiy UFO yapıları",
+        "Eñ soñki gizlilikten çıqarmalar"
+      ]
+    },
+    {
+      "title": "3-4-nci derece yaqın temaslar",
+      "text": "3-4-nci derece yaqın temaslar. Temaslar, kontaktorlar, qaçırmalar, senariy, genetik tecribeler, telqin, hususiy hasiyetler, deliller, qaytmağan qaçırmalar. Hopkins, Mack ve ilâh. Mutilatsiyalar, kriptozoologiya, çekinmeler?",
+      "chips": [
+        "Temaslar, kontaktorlar",
+        "Qaçırmalar, senariy, genetik tecribeler",
+        "Telqin, hususiy hasiyetler, deliller",
+        "Qaytmağan qaçırmalar",
+        "Hopkins, Mack",
+        "Mutilatsiyalar, kriptozoologiya, çekinmeler?"
+      ]
+    },
+    {
+      "title": "Hadiseniñ qadim tarihi",
+      "text": "Hadiseniñ qadim tarihi, folklor bağlantıları, iele (romen folklorında perilerge benzegen qadın mahluqlar), cüceler, Magoniya, sihirli daireler ve ekin daireleri, Vallée.",
+      "chips": [
+        "Folklor bağlantıları",
+        "Iele (periler), cüceler",
+        "Magoniya",
+        "Sihirli daireler ve ekin daireleri",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Paranormal ile bağlantı",
+      "text": "Paranormal ile bağlantı. CRV (Kontrolli Uzaqtan Körüv) tekniği, kanalizatsiya, Akaşa, reinkarnatsiyalar? Ruhiy cetler, ruhnıñ seyaatları, şamanlar, teknikalar, Mack.",
+      "chips": [
+        "CRV uzaqtan körüv",
+        "Kanalizatsiya, Akaşa",
+        "Reinkarnatsiyalar?",
+        "Ruhiy cetler, ruhnıñ seyaatları",
+        "Şamanlar, teknikalar",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Romaniyanıñ dikqatqa layıq vaqiaları",
+      "text": "Romaniyanıñ dikqatqa layıq vaqiaları. Tarih, ufologlar, cemiyetler, mecmualar.",
+      "chips": [
+        "Tarih",
+        "Ufologlar",
+        "Cemiyetler",
+        "Mecmualar"
+      ]
+    },
+    {
+      "title": "Dinî bağlantılar",
+      "text": "Dinî bağlantılar, mezheplar, mukaddes körünişler, Incilde UFO’lar? Semaviy qaçırmalar, genetik tecribeler, şeytaniy? Vatikan, Vallée.",
+      "chips": [
+        "Mezheplar, mukaddes körünişler",
+        "Incilde UFO’lar?",
+        "Semaviy qaçırmalar",
+        "Genetik tecribeler, şeytaniy?",
+        "Vatikan",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Qadim medeniyetler",
+      "text": "Qadim medeniyetler, Silur, Atlantida, Nibiru, Anunnakiler, Pleyadalılar, reptiloidler. Paleoastronavtika, OOPArt’lar, kiklopik inşaatlar, mumiyalar.",
+      "chips": [
+        "Silur, Atlantida",
+        "Nibiru, Anunnakiler",
+        "Pleyadalılar, reptiloidler",
+        "Paleoastronavtika, OOPArt’lar",
+        "Kiklopik inşaatlar, mumiyalar"
+      ]
+    },
+    {
+      "title": "Mümkün izahlar",
+      "text": "Mümkün izahlar: zaman seyaatçileri? Içerzemin sakinleri? Ve ilâh. Eki yerdışı gipotezası, ipermedeniyetler, şartlar, özünü yoq etüv, qarışmamaq. Medeniy ipnoz, sıñırlar, mümkün netice.",
+      "chips": [
+        "Zaman seyaatçileri? Içerzemin sakinleri?",
+        "Eki yerdışı gipotezası",
+        "Ipermedeniyetler, özünü yoq etüv, qarışmamaq",
+        "Medeniy ipnoz, sıñırlar, neticeler"
+      ]
+    },
+    {
+      "title": "Aqiqatnı açmağa cehtler",
+      "text": "Aqiqatnı açmağa cehtler. Gizlilikten çıqarmalar. Temas olacaqmı? Nasıl körüngey? Qaysı şartlarda? Aqiqatnı açuvğa bugünki munasebet: areketliler, teşkerüvciler, dinî insanlar, keniş cemiyet.",
+      "chips": [
+        "Gizlilikten çıqarmalar",
+        "Temas olacaqmı? Nasıl körüngey?",
+        "Aqiqatnı açuvğa munasebet: areketliler, teşkerüvciler, dinî insanlar, keniş cemiyet"
+      ]
+    },
+    {
+      "title": "Romaniyadan daa çoq vaqialar ve açıq maruzalar",
+      "text": "Romaniyadan daa çoq vaqialar. Açıq maruzalar. Filmler, fotosuretler ve ilâh.",
+      "chips": [
+        "Romaniyadan daa çoq vaqialar",
+        "Açıq maruzalar",
+        "Filmler, fotosuretler"
+      ]
+    },
+    {
+      "title": "Teşkerüv metodologiyası ve yalan UFO’lar",
+      "text": "Metodologiya, UAP vaqialarını nasıl teşkeremiz, ASFAN imkânları (malümat bazası, malümat arhivi ve ilâh). UFO’nı nasıl tanımaq/ayırmaq, yalan UFO’lar, ayrıplanlar, kök cismleri, fotosuretler ve filmler, sahteler.",
+      "chips": [
+        "UAP vaqialarını nasıl teşkeremiz",
+        "ASFAN imkânları (malümat bazası, arhiv)",
+        "Yalan UFO’lar: ayrıplanlar, kök cismleri",
+        "Fotosuretler, filmler, sahteler"
+      ]
+    },
+    {
+      "title": "Netice, suallar ve soñki muzakere",
+      "text": "Netice, suallar ve soñki muzakere.",
+      "chips": [
+        "Netice",
+        "Suallar",
+        "Soñki muzakere"
+      ]
+    }
+  ]
+}

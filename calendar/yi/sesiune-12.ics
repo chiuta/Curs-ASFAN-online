@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (12/14)
+DESCRIPTION:נאָך רומענישע פֿאַלן און אָפֿענע פ
+ ּרעזענטאַציעס\n\nנאָך רומענישע פֿאַלן. אָ
+ פֿענע פּרעזענטאַציעס. פֿילמען\, פֿאָטאָג
+ ראַפֿיעס א״א װ.\n\nאיין שעה פֿאָרלעזונג\, א
+ יין שעה דיסקוסיע. די אָנגענומענע באַקומע
+ ן דעם ZOOM־לינק דורך אימעיל.\nפּרטים: https://cur
+ s.asfan.online/yi/#s12
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

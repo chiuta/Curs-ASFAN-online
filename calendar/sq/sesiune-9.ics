@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SQ
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kursi i ASFAN – Hyrje në ufologji
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-sq@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kursi i ASFAN – Hyrje në ufologji (9/14)
+DESCRIPTION:Qytetërimet e lashta\n\nQytetërimet e lashta\, silurianët\, 
+ Atlantida\, Nibiru\, anunakët\, plejadianët\, reptilianët. Paleoastrona
+ utika\, OOPArts\, ndërtimet ciklopike\, mumjet.\n\nNjë orë prezantim\, 
+ një orë diskutim. Të pranuarit marrin lidhjen ZOOM me e-mail.\nDetaje: 
+ https://curs.asfan.online/sq/#s9
+LOCATION:Në internet\, përmes ZOOM
+URL:https://curs.asfan.online/sq/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kursi i ASFAN fillon pas një ore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

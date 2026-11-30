@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (1/14)
+DESCRIPTION:Основи: неідентифіковані аерокосм
+ ічні/аномальні явища (UAP/НЛО)\n\nНеідентиф
+ іковані аерокосмічні/аномальні явища (UAP
+ /НЛО)\, основи: повітряні\, підводні\, косм
+ ічні\, транс-середовищні. Денні\, нічні та
+  радарні спостереження. Характеристики\,
+  посадки. Агресивні НЛО.\n\nОдна година ви
+ кладу\, одна година обговорення. Прийнят
+ і учасники отримують посилання ZOOM елект
+ ронною поштою.\nПодробиці: https://curs.asfan.online/
+ uk/#s1
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (2/14)
+DESCRIPTION:Політико-військова історія 1942–2017\
+ n\nПолітико-військова історія 1942–2017\, яде
+ рні зв’язки\, катастрофи\, конфлікти\, пр
+ оєкти\, «Блю бук»\, Гайнек\, регламентації
+ . Секретність\, дезінформація\, табу\, вис
+ міювання\, поблажливість медіа\, міфолог
+ ія НЛО. Також у Росії\, Британії\, Франції\
+ , Південній Америці тощо.\n\nОдна година в
+ икладу\, одна година обговорення. Прийня
+ ті учасники отримують посилання ZOOM елек
+ тронною поштою.\nПодробиці: https://curs.asfan.onlin
+ e/uk/#s2
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (3/14)
+DESCRIPTION:Після 2017 року: Конгрес\, Пентагон\, N
+ ASA\, AARO\n\nПісля 2017 року: Конгрес\, Пентагон\
+ , NASA\, AARO тощо. Приватні ініціативи. Чи вик
+ ористовувала американська військова пр
+ омисловість уламки НЛО? Росія\, Китай та I
+ CER\, інші асоціації. Офіційні структури з 
+ вивчення НЛО. Найновіші розсекречення.\n\
+ nОдна година викладу\, одна година обгово
+ рення. Прийняті учасники отримують поси
+ лання ZOOM електронною поштою.\nПодробиці: 
+ https://curs.asfan.online/uk/#s3
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (4/14)
+DESCRIPTION:Close encounters 3-го–4-го роду\n\nClose encounters 3
+ -го–4-го роду. Контакти\, контактери\, вик
+ радення\, сценарій\, генетичні експериме
+ нти\, індоктринація\, особливі характери
+ стики\, докази\, викрадення без поверненн
+ я. Гопкінс\, Мак тощо. Каліцтва тварин\, кр
+ иптозоологія\, резервації?\n\nОдна година 
+ викладу\, одна година обговорення. Прийн
+ яті учасники отримують посилання ZOOM еле
+ ктронною поштою.\nПодробиці: https://curs.asfan.onl
+ ine/uk/#s4
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (5/14)
+DESCRIPTION:Давня історія явища\n\nДавня історі
+ я явища\, фольклорні зв’язки\, іеле (феєп
+ одібні жіночі істоти румунського фолькл
+ ору)\, карлики\, Магонія\, магічні кола та 
+ кола на полях\, Валле.\n\nОдна година викла
+ ду\, одна година обговорення. Прийняті уч
+ асники отримують посилання ZOOM електронн
+ ою поштою.\nПодробиці: https://curs.asfan.online/uk/#s5
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (6/14)
+DESCRIPTION:Звʼязок з паранормальним\n\nЗвʼязо
+ к з паранормальним. Техніка CRV (Controlled Remote 
+ Viewing – контрольоване віддалене бачення)\
+ , ченнелінг\, Акаша\, реінкарнації? Духовн
+ і аспекти\, подорожі духу\, шамани\, техні
+ ки\, Мак.\n\nОдна година викладу\, одна годи
+ на обговорення. Прийняті учасники отрим
+ ують посилання ZOOM електронною поштою.\nП
+ одробиці: https://curs.asfan.online/uk/#s6
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (7/14)
+DESCRIPTION:Визначні румунські випадки\n\nВизн
+ ачні румунські випадки. Історія\, уфолог
+ и\, асоціації\, журнали.\n\nОдна година вик
+ ладу\, одна година обговорення. Прийняті 
+ учасники отримують посилання ZOOM електро
+ нною поштою.\nПодробиці: https://curs.asfan.online/uk/#
+ s7
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (8/14)
+DESCRIPTION:Релігійні зв’язки\n\nРелігійні зв
+ ’язки\, секти\, священні зʼявлення\, НЛО в
+  Біблії? Небесні викрадення\, генетичні е
+ ксперименти\, сатанинське? Ватикан\, Валл
+ е.\n\nОдна година викладу\, одна година обг
+ оворення. Прийняті учасники отримують п
+ осилання ZOOM електронною поштою.\nПодроби
+ ці: https://curs.asfan.online/uk/#s8
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (9/14)
+DESCRIPTION:Стародавні цивілізації\n\nСтародав
+ ні цивілізації\, силурійці\, Атлантида\, Н
+ ібіру\, анунаки\, плеядіанці\, рептилоїди.
+  Палеоастронавтика\, OOPArts\, циклопічні сп
+ оруди\, мумії.\n\nОдна година викладу\, одн
+ а година обговорення. Прийняті учасники 
+ отримують посилання ZOOM електронною пошт
+ ою.\nПодробиці: https://curs.asfan.online/uk/#s9
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (10/14)
+DESCRIPTION:Можливі пояснення\n\nМожливі поясн
+ ення: мандрівники в часі? Інтратерестріа
+ ли? Тощо. Дві позаземні гіпотези\, гіперц
+ ивілізації\, умови\, самознищення\, невтр
+ учання. Культурний гіпноз\, межі\, можлив
+ і наслідки.\n\nОдна година викладу\, одна г
+ одина обговорення. Прийняті учасники от
+ римують посилання ZOOM електронною поштою
+ .\nПодробиці: https://curs.asfan.online/uk/#s10
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (11/14)
+DESCRIPTION:Спроби розкриття\n\nСпроби розкрит
+ тя. Розсекречення. Чи відбудеться контак
+ т? Як він виглядатиме? За яких умов? Поточ
+ не ставлення до розкриття: військові\, до
+ слідники\, віруючі\, широка громадськіст
+ ь.\n\nОдна година викладу\, одна година обг
+ оворення. Прийняті учасники отримують п
+ осилання ZOOM електронною поштою.\nПодроби
+ ці: https://curs.asfan.online/uk/#s11
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (12/14)
+DESCRIPTION:Ще румунські випадки та відкриті в
+ иступи\n\nЩе румунські випадки. Відкриті 
+ виступи. Фільми\, фотографії тощо.\n\nОдна 
+ година викладу\, одна година обговорення
+ . Прийняті учасники отримують посилання 
+ ZOOM електронною поштою.\nПодробиці: https://cur
+ s.asfan.online/uk/#s12
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (13/14)
+DESCRIPTION:Методологія розслідування та хибн
+ і НЛО\n\nМетодологія\, як ми розслідуємо в
+ ипадки UAP\, ресурси ASFAN (база даних\, архів 
+ даних тощо). Як розпізнати/відрізнити НЛ
+ О\, хибні НЛО\, літаки\, супутники\, фотогр
+ афії та фільми\, підробки.\n\nОдна година в
+ икладу\, одна година обговорення. Прийня
+ ті учасники отримують посилання ZOOM елек
+ тронною поштою.\nПодробиці: https://curs.asfan.onlin
+ e/uk/#s13
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (14/14)
+DESCRIPTION:Висновки\, запитання та підсумкове
+  обговорення\n\nВисновки\, запитання та пі
+ дсумкове обговорення.\n\nОдна година викл
+ аду\, одна година обговорення. Прийняті у
+ часники отримують посилання ZOOM електрон
+ ною поштою.\nПодробиці: https://curs.asfan.online/uk/#s1
+ 4
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

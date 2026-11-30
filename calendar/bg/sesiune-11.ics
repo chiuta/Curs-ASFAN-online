@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//BG
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Въведение в уфология
+ та
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-bg@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Курс на ASFAN – Въведение в уфологията 
+ (11/14)
+DESCRIPTION:Опити за разкриване\n\nОпити за раз
+ криване. Разсекретявания. Ще има ли конт
+ акт? Как ще изглежда? При какви условия? С
+ егашното отношение към разкриването: во
+ енни\, изследователи\, религиозни хора\, ш
+ ироката общественост.\n\nЕдин час изложен
+ ие\, един час дискусия. Приетите получава
+ т връзката към ZOOM по имейл.\nПодробности: 
+ https://curs.asfan.online/bg/#s11
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/bg/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсът на ASFAN започва след един час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

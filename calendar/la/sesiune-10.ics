@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (10/14)
+DESCRIPTION:Explicationes possibiles\n\nExplicationes possibiles: viatores 
+ temporis? Intraterrestres? Etc. Duae hypotheses extraterrestres\, hyperciv
+ ilizationes\, condiciones\, sui interitus\, non-interventio. Hypnosis cult
+ uralis\, limites\, consequentiae possibiles.\n\nUna hora expositionis\, un
+ a hora disputationis. Admissi nexum ZOOM per epistulam electronicam accipi
+ unt.\nSingula: https://curs.asfan.online/la/#s10
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

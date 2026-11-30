@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufológie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-sk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufológie (8/14)
+DESCRIPTION:Náboženské súvislosti\n\nNáboženské súvislosti\, siekty
+ \, sväté zjavenia\, UFO v Biblii? Nebeské únosy\, genetické pokusy\, 
+ satanské? Vatikán\, Vallée.\n\nJedna hodina prednášky\, jedna hodina 
+ diskusie. Prijatí účastníci dostanú odkaz na ZOOM e-mailom.\nPodrobno
+ sti: https://curs.asfan.online/sk/#s8
+LOCATION:Online\, cez ZOOM
+URL:https://curs.asfan.online/sk/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN sa začína o hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

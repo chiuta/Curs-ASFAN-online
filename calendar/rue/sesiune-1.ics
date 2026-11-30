@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (1/14)
+DESCRIPTION:Основи: нєидентификовани аеропрос
+ торови/аномални явы (УАП/НЛО)\n\nНєидентиф
+ иковани аеропросторови/аномални явы (УА
+ П/НЛО)\, основи: воздушни\, подводни\, косм
+ ични\, транс-медиюмни. Дньови\, нощни и ра
+ дарски обачліва. Характеристики\, призем
+ льованя. Аґресивни НЛО.\n\nЄдна година пре
+ давания\, єдна година розгварки. Приявен
+ и достануц ZOOM линк з е-пошту.\nДетайли: https
+ ://curs.asfan.online/rue/#s1
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

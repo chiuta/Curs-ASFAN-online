@@ -1,0 +1,306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (1/14)
+DESCRIPTION:Temeller: kimliği belirsiz hava-uzay/anomali olayları (UAP/UF
+ O)\n\nKimliği belirsiz hava-uzay/anomali olayları (UAP/UFO)\, temeller: 
+ havada\, su altında\, uzayda\, ortamlar arası. Gündüz\, gece ve radar 
+ gözlemleri. Özellikler\, inişler. Saldırgan UFO’lar.\n\nBir saat sun
+ um\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta il
+ e alır.\nAyrıntılar: https://curs.asfan.online/tr/#s1
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (2/14)
+DESCRIPTION:Siyasi-askeri tarih 1942–2017\n\nSiyasi-askeri tarih 1942–2
+ 017\, nükleer bağlantılar\, düşmeler\, çatışmalar\, projeler\, Blu
+ e Book\, Hynek\, düzenlemeler. Gizlilik\, dezenformasyon\, tabu\, alay\, 
+ medyanın suç ortaklığı\, UFO mitolojisi. Rusya’da\, Britanya’da\,
+  Fransa’da\, Güney Amerika’da vb. da.\n\nBir saat sunum\, bir saat ta
+ rtışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyrın
+ tılar: https://curs.asfan.online/tr/#s2
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (3/14)
+DESCRIPTION:2017’den sonra: Kongre\, Pentagon\, NASA\, AARO\n\n2017’den
+  sonra: Kongre\, Pentagon\, NASA\, AARO vb. Özel girişimler. Amerikan as
+ keri sanayisi UFO enkazından yararlandı mı? Rusya\, Çin ve ICER\, diğ
+ er dernekler. Resmi UFO yapıları. En son gizlilik kaldırmaları.\n\nBir
+  saat sunum\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e
+ -posta ile alır.\nAyrıntılar: https://curs.asfan.online/tr/#s3
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (4/14)
+DESCRIPTION:3.–4. türden yakın karşılaşmalar\n\n3.–4. türden yak
+ ın karşılaşmalar. Temaslar\, temaslılar\, kaçırılmalar\, senaryo\,
+  genetik deneyler\, telkin\, özel nitelikler\, kanıtlar\, dönüşü olm
+ ayan kaçırılmalar. Hopkins\, Mack vb. Sakatlamalar\, kriptozooloji\, ç
+ ekinceler?\n\nBir saat sunum\, bir saat tartışma. Kabul edilenler ZOOM b
+ ağlantısını e-posta ile alır.\nAyrıntılar: https://curs.asfan.onlin
+ e/tr/#s4
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (5/14)
+DESCRIPTION:Olgunun kadim tarihi\n\nOlgunun kadim tarihi\, folklorik bağla
+ ntılar\, iele (Rumen folklorunda peri benzeri dişi varlıklar)\, cücele
+ r\, Magonia\, büyülü daireler ve ekin daireleri\, Vallée.\n\nBir saat 
+ sunum\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta
+  ile alır.\nAyrıntılar: https://curs.asfan.online/tr/#s5
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (6/14)
+DESCRIPTION:Paranormalle bağlantı\n\nParanormalle bağlantı. CRV (Kontro
+ llü Uzaktan Görme) tekniği\, kanal açma\, Akaşa\, reenkarnasyonlar? R
+ uhsal yönler\, ruhun yolculukları\, şamanlar\, teknikler\, Mack.\n\nBir
+  saat sunum\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e
+ -posta ile alır.\nAyrıntılar: https://curs.asfan.online/tr/#s6
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (7/14)
+DESCRIPTION:Dikkat çekici Rumen vakaları\n\nDikkat çekici Rumen vakalar
+ ı. Tarih\, ufologlar\, dernekler\, dergiler.\n\nBir saat sunum\, bir saat
+  tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyr
+ ıntılar: https://curs.asfan.online/tr/#s7
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (8/14)
+DESCRIPTION:Dinsel bağlantılar\n\nDinsel bağlantılar\, tarikatlar\, kut
+ sal görüntüler\, İncil’de UFO’lar mı? Göksel kaçırılmalar\, g
+ enetik deneyler\, şeytani mi? Vatikan\, Vallée.\n\nBir saat sunum\, bir 
+ saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\
+ nAyrıntılar: https://curs.asfan.online/tr/#s8
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (9/14)
+DESCRIPTION:Kadim uygarlıklar\n\nKadim uygarlıklar\, Silürler\, Atlantis
+ \, Nibiru\, Anunnakiler\, Pleiadeliler\, sürüngenimsiler. Paleoastronoti
+ k\, OOPArt’lar\, siklopik yapılar\, mumyalar.\n\nBir saat sunum\, bir s
+ aat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\n
+ Ayrıntılar: https://curs.asfan.online/tr/#s9
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (10/14)
+DESCRIPTION:Olası açıklamalar\n\nOlası açıklamalar: zaman yolcuları 
+ mı? Dünya içi varlıklar mı? Vb. İki dünya dışı hipotezi\, hiper-
+ uygarlıklar\, koşullar\, kendi kendini yok etme\, müdahale etmeme. Kül
+ türel hipnoz\, sınırlar\, olası sonuçlar.\n\nBir saat sunum\, bir saa
+ t tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAy
+ rıntılar: https://curs.asfan.online/tr/#s10
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (11/14)
+DESCRIPTION:Açıklama girişimleri\n\nGerçeklerin açıklanması girişim
+ leri. Gizliliğin kaldırılması. Temas olacak mı? Nasıl görünecek? H
+ angi koşullarda? Açıklamaya yönelik güncel tutum: askerler\, araştı
+ rmacılar\, dindarlar\, geniş kamuoyu.\n\nBir saat sunum\, bir saat tart
+ ışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyrınt
+ ılar: https://curs.asfan.online/tr/#s11
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (12/14)
+DESCRIPTION:Daha fazla Rumen vakası ve açık sunumlar\n\nDaha fazla Rumen
+  vakası. Açık sunumlar. Filmler\, fotoğraflar vb.\n\nBir saat sunum\, 
+ bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile al
+ ır.\nAyrıntılar: https://curs.asfan.online/tr/#s12
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (13/14)
+DESCRIPTION:Araştırma yöntemi ve sahte UFO’lar\n\nYöntem\, UAP vakala
+ rını nasıl araştırırız\, ASFAN kaynakları (veri tabanı\, veri ar
+ şivi vb.). Bir UFO’yu nasıl tanır/ayırt ederiz\, sahte UFO’lar\, u
+ çaklar\, uydular\, fotoğraflar ve filmler\, sahtekârlıklar.\n\nBir saa
+ t sunum\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-pos
+ ta ile alır.\nAyrıntılar: https://curs.asfan.online/tr/#s13
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (14/14)
+DESCRIPTION:Sonuçlar\, sorular ve son tartışma\n\nSonuçlar\, sorular ve
+  son tartışma.\n\nBir saat sunum\, bir saat tartışma. Kabul edilenler 
+ ZOOM bağlantısını e-posta ile alır.\nAyrıntılar: https://curs.asfan
+ .online/tr/#s14
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (11/14)
+DESCRIPTION:Pokušaji otkrivanja istine\n\nPokušaji otkrivanja istine. Dek
+ lasifikacije. Hoće li biti kontakta? Kako će izgledati? Pod kojim uvjeti
+ ma? Trenutačni stav prema otkrivanju istine: vojska\, istraživači\, vje
+ rnici\, šira javnost.\n\nJedan sat izlaganja\, jedan sat rasprave. Primlj
+ eni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.on
+ line/hr/#s11
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

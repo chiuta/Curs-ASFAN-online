@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (5/14)
+DESCRIPTION:Hadiseniñ qadim tarihi\n\nHadiseniñ qadim tarihi\, folklor ba
+ ğlantıları\, iele (romen folklorında perilerge benzegen qadın mahluql
+ ar)\, cüceler\, Magoniya\, sihirli daireler ve ekin daireleri\, Vallée.\
+ n\nBir saat maruza\, bir saat muzakere. Qabul etilgenler ZOOM bağlantıs
+ ını e-poçta ile alırlar.\nTafsilât: https://curs.asfan.online/crh/#s5
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

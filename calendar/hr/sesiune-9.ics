@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (9/14)
+DESCRIPTION:Drevne civilizacije\n\nDrevne civilizacije\, silurska\, Atlanti
+ da\, Nibiru\, Anunaki\, Plejadci\, reptilijanci. Paleoastronautika\, OOPAr
+ t-i\, ciklopske građevine\, mumije.\n\nJedan sat izlaganja\, jedan sat ra
+ sprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https:/
+ /curs.asfan.online/hr/#s9
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (14/14)
+DESCRIPTION:Եզրակացություններ\, հարցեր և եզրափ
+ ակիչ քննարկում\n\nԵզրակացություններ\, հար
+ ցեր և եզրափակիչ քննարկում:\n\nՄեկ ժամ զեկո
+ ւցում\, մեկ ժամ քննարկում: Ընդունվածները 
+ ZOOM հղումը ստանում են էլ. փոստով:\nՄանրամա
+ սներ՝ https://curs.asfan.online/hy/#s14
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

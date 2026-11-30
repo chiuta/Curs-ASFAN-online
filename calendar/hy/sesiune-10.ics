@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (10/14)
+DESCRIPTION:Հնարավոր բացատրություններ\n\nՀնարա
+ վոր բացատրություններ. ժամանակի ճամփորդն
+ ե՞ր: Ներերկրայիննե՞ր: Եվ այլն: Երկու արտա
+ երկրային վարկած\, գերքաղաքակրթություննե
+ ր\, պայմաններ\, ինքնաոչնչացում\, չմիջամտո
+ ւթյուն: Մշակութային հիպնոս\, սահմաններ\, 
+ հնարավոր հետևանքներ:\n\nՄեկ ժամ զեկուցում
+ \, մեկ ժամ քննարկում: Ընդունվածները ZOOM հղ
+ ումը ստանում են էլ. փոստով:\nՄանրամասներ՝
+  https://curs.asfan.online/hy/#s10
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

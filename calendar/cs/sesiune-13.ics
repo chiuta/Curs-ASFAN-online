@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (13/14)
+DESCRIPTION:Metodologie šetření a falešná UFO\n\nMetodologie\, jak še
+ tříme případy UAP\, zdroje ASFAN (databáze\, datový archiv atd.). Ja
+ k rozpoznat/odlišit UFO\, falešná UFO\, letadla\, satelity\, fotografie
+  a filmy\, falzifikáty.\n\nHodina přednášky\, hodina diskuse. Přijat
+ í obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.onlin
+ e/cs/#s13
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

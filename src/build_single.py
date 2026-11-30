@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get("SITE_DIR") or os.path.join(ROOT, "site")
 A = SITE + "/assets/"
 rd = lambda p: open(p, encoding="utf-8").read()
-LANGS = ["ro", "en", "fr", "it", "es", "pt", "de", "hu"]
+LANGS = ["ro", "en", "fr", "it", "es", "pt", "de", "hu", "uk", "rmy", "tr", "crh", "ru", "sr", "sk", "bg", "hr", "el", "yi", "cs", "pl", "hy", "rue", "sq", "mk", "eo", "la"]
 PAGES = ["index"]
 
 def jpeg_uri(path, maxw=None, q=82):

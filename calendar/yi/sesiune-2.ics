@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (2/14)
+DESCRIPTION:פּאָליטיש־מיליטערישע געשיכטע 1942–
+ 2017\n\nפּאָליטיש־מיליטערישע געשיכטע 1942–201
+ 7\, נוקלעאַרע פֿאַרבינדונגען\, אַבסטורצן\,
+  קאָנפֿליקטן\, פּראָיעקטן\, בלו בוק\, הײַנ
+ עק\, רעגולאַציעס. געהײמהאַלטונג\, דעזינפֿ
+ אָרמאַציע\, טאַבו\, לעכערלעכמאַכונג\, מיט
+ װירקונג פֿון דער פּרעסע\, אוּפֿאָ־מיטאָל
+ אָגיע. אױך אין רוסלאַנד\, ענגלאַנד\, פֿראַ
+ נקרײַך\, דרום־אַמעריקע א״א װ.\n\nאיין שעה פ
+ ֿאָרלעזונג\, איין שעה דיסקוסיע. די אָנגענ
+ ומענע באַקומען דעם ZOOM־לינק דורך אימעיל.\n
+ פּרטים: https://curs.asfan.online/yi/#s2
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

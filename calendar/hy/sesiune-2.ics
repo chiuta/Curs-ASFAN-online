@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (2/14)
+DESCRIPTION:Քաղաքական-ռազմական պատմություն 1942
+ –2017\n\nՔաղաքական-ռազմական պատմություն 1942
+ –2017\, միջուկային կապեր\, կործանումներ\, հ
+ ակամարտություններ\, ծրագրեր\, «Կապույտ գ
+ իրք»\, Հայնեկ\, կանոնակարգեր: Գաղտնիությո
+ ւն\, ապատեղեկատվություն\, տաբու\, ծաղր\, լր
+ ատվամիջոցների մեղսակցություն\, ՈՒՕՕ-ներ
+ ի առասպելաբանություն: Նաև Ռուսաստանում\,
+  Բրիտանիայում\, Ֆրանսիայում\, Հարավային Ա
+ մերիկայում և այլուր:\n\nՄեկ ժամ զեկուցում\
+ , մեկ ժամ քննարկում: Ընդունվածները ZOOM հղո
+ ւմը ստանում են էլ. փոստով:\nՄանրամասներ՝ h
+ ttps://curs.asfan.online/hy/#s2
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (12/
+ 14)
+DESCRIPTION:Уште романски случаи и отворени пр
+ езентации\n\nУште романски случаи. Отворе
+ ни презентации. Филмови\, фотографии итн.
+ \n\nЕден час излагање\, еден час дискусија.
+  Примените ја добиваат врската за ZOOM по е
+ -пошта.\nДетали: https://curs.asfan.online/mk/#s12
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

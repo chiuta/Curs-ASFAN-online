@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (1/14)
+DESCRIPTION:Podstawy: niezidentyfikowane zjawiska lotniczo-kosmiczne/anomal
+ ne (UAP/UFO)\n\nNiezidentyfikowane zjawiska lotniczo-kosmiczne/anomalne (U
+ AP/UFO)\, podstawy: powietrzne\, podwodne\, kosmiczne\, transmedialne. Obs
+ erwacje dzienne\, nocne i radarowe. Cechy\, lądowania. Agresywne UFO.\n\n
+ Godzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM 
+ e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s1
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

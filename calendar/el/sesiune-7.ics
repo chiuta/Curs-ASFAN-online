@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (7/14)
+DESCRIPTION:Αξιοσημείωτες ρουμανικές περιπτώ
+ σεις\n\nΑξιοσημείωτες ρουμανικές περιπτώ
+ σεις. Ιστορία\, ουφολόγοι\, ενώσεις\, περι
+ οδικά.\n\nΜία ώρα παρουσίαση\, μία ώρα συζή
+ τηση. Όσοι γίνουν δεκτοί λαμβάνουν τον σ
+ ύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.a
+ sfan.online/el/#s7
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

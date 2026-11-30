@@ -1,0 +1,390 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (1/14)
+DESCRIPTION:די יסודות: אומאידענטיפֿיצירטע לופ
+ ֿט־/װעלטראַום־/אַנאָמאַלע דערשײַנונגען 
+ (UAP/UFO)\n\nאומאידענטיפֿיצירטע לופֿט־/װעלטר
+ אַום־/אַנאָמאַלע דערשײַנונגען (UAP/UFO)\, די 
+ יסודות: אין דער לופֿט\, אונטערן װאַסער\, א
+ ין װעלטראַום\, טראַנס־מעדיום. זעונגען בײ
+ ַ טאָג\, בײַ נאַכט און אױף ראַדאַר. אײגנקײ
+ טן\, לאַנדונגען. אַגרעסיװע אוּפֿאָס.\n\nאי
+ ין שעה פֿאָרלעזונג\, איין שעה דיסקוסיע. ד
+ י אָנגענומענע באַקומען דעם ZOOM־לינק דורך 
+ אימעיל.\nפּרטים: https://curs.asfan.online/yi/#s1
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (2/14)
+DESCRIPTION:פּאָליטיש־מיליטערישע געשיכטע 1942–
+ 2017\n\nפּאָליטיש־מיליטערישע געשיכטע 1942–201
+ 7\, נוקלעאַרע פֿאַרבינדונגען\, אַבסטורצן\,
+  קאָנפֿליקטן\, פּראָיעקטן\, בלו בוק\, הײַנ
+ עק\, רעגולאַציעס. געהײמהאַלטונג\, דעזינפֿ
+ אָרמאַציע\, טאַבו\, לעכערלעכמאַכונג\, מיט
+ װירקונג פֿון דער פּרעסע\, אוּפֿאָ־מיטאָל
+ אָגיע. אױך אין רוסלאַנד\, ענגלאַנד\, פֿראַ
+ נקרײַך\, דרום־אַמעריקע א״א װ.\n\nאיין שעה פ
+ ֿאָרלעזונג\, איין שעה דיסקוסיע. די אָנגענ
+ ומענע באַקומען דעם ZOOM־לינק דורך אימעיל.\n
+ פּרטים: https://curs.asfan.online/yi/#s2
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (3/14)
+DESCRIPTION:נאָך 2017: קאָנגרעס\, פּענטאַגאָן\, NASA
+ \, AARO\n\nנאָך 2017: קאָנגרעס\, דער פּענטאַגאָן
+ \, NASA\, AARO א״א װ. פּריװאַטע איניציאַטיװן. צ
+ י האָט די אַמעריקאַנער מיליטערישע אינדו
+ סטריע אױסגענוצט אוּפֿאָ־רעשטלעך? רוסלאַ
+ נד\, כינע און ICER\, אַנדערע פֿאַראײנען. אָפ
+ ֿיציעלע אוּפֿאָ־סטרוקטורן. די נײַסטע דע
+ קלאַסיפֿיקאַציעס.\n\nאיין שעה פֿאָרלעזונ
+ ג\, איין שעה דיסקוסיע. די אָנגענומענע באַ
+ קומען דעם ZOOM־לינק דורך אימעיל.\nפּרטים: htt
+ ps://curs.asfan.online/yi/#s3
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (4/14)
+DESCRIPTION:נאָענטע באַגעגענישן פֿון דער 3טער
+ –4טער סאָרט\n\nנאָענטע באַגעגענישן פֿון ד
+ ער 3טער–4טער סאָרט. קאָנטאַקטן\, קאָנטאַק
+ טירטע\, אַנטפֿירונגען\, סצענאַר\, גענעטיש
+ ע עקספּערימענטן\, אינדאָקטרינאַציע\, באַ
+ זונדערע אײגנקײטן\, באַװײַזן\, אַנטפֿירונ
+ גען אָן אומקער. האָפּקינס\, מעק א״א װ. פֿא
+ ַרשטימלונגען\, קריפּטאָזאָאָלאָגיע\, רעז
+ ערװאַציעס?\n\nאיין שעה פֿאָרלעזונג\, איין 
+ שעה דיסקוסיע. די אָנגענומענע באַקומען דע
+ ם ZOOM־לינק דורך אימעיל.\nפּרטים: https://curs.asfan
+ .online/yi/#s4
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (5/14)
+DESCRIPTION:די אַלטע געשיכטע פֿון דער דערשײַנו
+ נג\n\nדי אַלטע געשיכטע פֿון דער דערשײַנונ
+ ג\, פֿאָלקלאָריסטישע פֿאַרבינדונגען\, יע
+ לע (פֿײַע־ענלעכע װײַבלעכע באַשעפֿענישן 
+ פֿון דער רומענישער פֿאָלקלאָר)\, זשעמעס\, 
+ מאַגאָניע\, מאַגישע קרײַזן און קאָרן־קרײ
+ ַזן\, װאַלע.\n\nאיין שעה פֿאָרלעזונג\, איין 
+ שעה דיסקוסיע. די אָנגענומענע באַקומען דע
+ ם ZOOM־לינק דורך אימעיל.\nפּרטים: https://curs.asfan
+ .online/yi/#s5
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (6/14)
+DESCRIPTION:די פֿאַרבינדונג מיטן פּאַראַנאָרמ
+ אַלן\n\nדי פֿאַרבינדונג מיטן פּאַראַנאָר
+ מאַלן. די טעכניק CRV (קאָנטראָלירטע װײַט־ז
+ עונג)\, טשאַנעלינג\, אַקאַשאַ\, גילגולים? ג
+ ײַסטיקע אַספּעקטן\, רײַזעס פֿון דער נשמה\
+ , שאַמאַנען\, טעכניקן\, מעק.\n\nאיין שעה פֿא
+ ָרלעזונג\, איין שעה דיסקוסיע. די אָנגענומ
+ ענע באַקומען דעם ZOOM־לינק דורך אימעיל.\nפּ
+ רטים: https://curs.asfan.online/yi/#s6
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (7/14)
+DESCRIPTION:באַמערקענסװערטע רומענישע פֿאַלן\n\
+ nבאַמערקענסװערטע רומענישע פֿאַלן. געשיכ
+ טע\, אוּפֿאָלאָגן\, פֿאַראײנען\, זשורנאַל
+ ן.\n\nאיין שעה פֿאָרלעזונג\, איין שעה דיסקו
+ סיע. די אָנגענומענע באַקומען דעם ZOOM־לינק
+  דורך אימעיל.\nפּרטים: https://curs.asfan.online/yi/#s7
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (8/14)
+DESCRIPTION:רעליגיעזע פֿאַרבינדונגען\n\nרעליגי
+ עזע פֿאַרבינדונגען\, סעקטן\, הײליקע דערשײ
+ ַנונגען\, אוּפֿאָס אין דער ביבל? הימלישע 
+ אַנטפֿירונגען\, גענעטישע עקספּערימענטן\,
+  שׂטניש? דער װאַטיקאַן\, װאַלע.\n\nאיין שעה 
+ פֿאָרלעזונג\, איין שעה דיסקוסיע. די אָנגע
+ נומענע באַקומען דעם ZOOM־לינק דורך אימעיל.
+ \nפּרטים: https://curs.asfan.online/yi/#s8
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (9/14)
+DESCRIPTION:אַלטע ציװיליזאַציעס\n\nאַלטע ציװיל
+ יזאַציעס\, סילורער\, אַטלאַנטיס\, נִיבירו\
+ , אַנונאַקי\, פּלעיאַדער\, רעפּטילאָידן. פ
+ ּאַלעאָאַסטראָנאַװטיק\, OOPArts\, קיקלאָפּי
+ שע געבײַדעס\, מומיעס.\n\nאיין שעה פֿאָרלעז
+ ונג\, איין שעה דיסקוסיע. די אָנגענומענע ב
+ אַקומען דעם ZOOM־לינק דורך אימעיל.\nפּרטים:
+  https://curs.asfan.online/yi/#s9
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (10/14)
+DESCRIPTION:מעגלעכע דערקלערונגען\n\nמעגלעכע דע
+ רקלערונגען: צײַט־רײַזנדיקע? אינטראַטערע
+ סטרישע? א״א װ. צװײ עקסטראַטערעסטרישע היפ
+ ּאָטעזעס\, היפּערציװיליזאַציעס\, באַדינג
+ ונגען\, זעלבסט־חורבן\, נישט־אײַנמישונג. ק
+ ולטורעלע היפּנאָזע\, גרענעצן\, מעגלעכע פֿ
+ אָלגן.\n\nאיין שעה פֿאָרלעזונג\, איין שעה ד
+ יסקוסיע. די אָנגענומענע באַקומען דעם ZOOM־
+ לינק דורך אימעיל.\nפּרטים: https://curs.asfan.online/y
+ i/#s10
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (11/14)
+DESCRIPTION:פּרווון פֿון אַנטפּלעקונג\n\nפּרוו
+ ון פֿון אַנטפּלעקונג. דעקלאַסיפֿיקאַציע
+ ס. װעט עס זײַן קאָנטאַקט? װי אַזױ װעט ער א
+ ױסזען? אונטער װאָסערע באַדינגונגען? די א
+ יצטיקע באַציִונג צו אַנטפּלעקונג: מיליט
+ ער\, פֿאָרשער\, רעליגיעזע מענטשן\, דער ברײ
+ טער עולם.\n\nאיין שעה פֿאָרלעזונג\, איין שע
+ ה דיסקוסיע. די אָנגענומענע באַקומען דעם Z
+ OOM־לינק דורך אימעיל.\nפּרטים: https://curs.asfan.onl
+ ine/yi/#s11
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (12/14)
+DESCRIPTION:נאָך רומענישע פֿאַלן און אָפֿענע פ
+ ּרעזענטאַציעס\n\nנאָך רומענישע פֿאַלן. אָ
+ פֿענע פּרעזענטאַציעס. פֿילמען\, פֿאָטאָג
+ ראַפֿיעס א״א װ.\n\nאיין שעה פֿאָרלעזונג\, א
+ יין שעה דיסקוסיע. די אָנגענומענע באַקומע
+ ן דעם ZOOM־לינק דורך אימעיל.\nפּרטים: https://cur
+ s.asfan.online/yi/#s12
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (13/14)
+DESCRIPTION:מעטאָדאָלאָגיע פֿון אונטערזוכונג 
+ און פֿאַלשע אוּפֿאָס\n\nמעטאָדאָלאָגיע\, 
+ װי אַזױ מיר אונטערזוכן UAP־פֿאַלן\, ASFAN־רע
+ סורסן (דאַטנבאַזע\, דאַטן־אַרכיװ א״א װ.). 
+ װי אַזױ צו דערקענען/אונטערשײדן אַן אוּפֿ
+ אָ\, פֿאַלשע אוּפֿאָס\, פֿליפֿלאַנען\, סאַ
+ טעליטן\, פֿאָטאָגראַפֿיעס און פֿילמען\, פ
+ ֿאַלשונגען.\n\nאיין שעה פֿאָרלעזונג\, איין
+  שעה דיסקוסיע. די אָנגענומענע באַקומען ד
+ עם ZOOM־לינק דורך אימעיל.\nפּרטים: https://curs.asf
+ an.online/yi/#s13
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (14/14)
+DESCRIPTION:מסקנות\, פֿראַגעס און פֿינאַלע דיס
+ קוסיע\n\nמסקנות\, פֿראַגעס און פֿינאַלע די
+ סקוסיע.\n\nאיין שעה פֿאָרלעזונג\, איין שעה 
+ דיסקוסיע. די אָנגענומענע באַקומען דעם ZOOM
+ ־לינק דורך אימעיל.\nפּרטים: https://curs.asfan.online
+ /yi/#s14
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

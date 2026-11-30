@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (9/14)
+DESCRIPTION:Starożytne cywilizacje\n\nStarożytne cywilizacje\, Silurianie
+ \, Atlantyda\, Nibiru\, Anunnaki\, Plejadianie\, reptilianie. Paleoastrona
+ utyka\, OOPArty\, budowle cyklopowe\, mumie.\n\nGodzina wykładu\, godzina
+  dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: ht
+ tps://curs.asfan.online/pl/#s9
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

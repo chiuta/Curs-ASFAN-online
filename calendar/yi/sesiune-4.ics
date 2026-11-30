@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//YI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN־קורס – אַן אײַנפֿירונג אין או
+ פֿאָלאָגיע
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-yi@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN־קורס – אַן אײַנפֿירונג אין אופֿא
+ ָלאָגיע (4/14)
+DESCRIPTION:נאָענטע באַגעגענישן פֿון דער 3טער
+ –4טער סאָרט\n\nנאָענטע באַגעגענישן פֿון ד
+ ער 3טער–4טער סאָרט. קאָנטאַקטן\, קאָנטאַק
+ טירטע\, אַנטפֿירונגען\, סצענאַר\, גענעטיש
+ ע עקספּערימענטן\, אינדאָקטרינאַציע\, באַ
+ זונדערע אײגנקײטן\, באַװײַזן\, אַנטפֿירונ
+ גען אָן אומקער. האָפּקינס\, מעק א״א װ. פֿא
+ ַרשטימלונגען\, קריפּטאָזאָאָלאָגיע\, רעז
+ ערװאַציעס?\n\nאיין שעה פֿאָרלעזונג\, איין 
+ שעה דיסקוסיע. די אָנגענומענע באַקומען דע
+ ם ZOOM־לינק דורך אימעיל.\nפּרטים: https://curs.asfan
+ .online/yi/#s4
+LOCATION:אָנליין\, דורך ZOOM
+URL:https://curs.asfan.online/yi/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:דער ASFAN־קורס הייבט זיך אָן אין איין
+  שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR

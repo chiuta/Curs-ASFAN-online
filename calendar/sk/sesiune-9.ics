@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufológie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-sk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufológie (9/14)
+DESCRIPTION:Staroveké civilizácie\n\nStaroveké civilizácie\, Siluri\, A
+ tlantída\, Nibiru\, Anunnakovia\, Plejáďania\, reptiliáni. Paleoastron
+ autika\, OOPArts\, kyklopské stavby\, mumie.\n\nJedna hodina prednášky\
+ , jedna hodina diskusie. Prijatí účastníci dostanú odkaz na ZOOM e-ma
+ ilom.\nPodrobnosti: https://curs.asfan.online/sk/#s9
+LOCATION:Online\, cez ZOOM
+URL:https://curs.asfan.online/sk/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN sa začína o hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

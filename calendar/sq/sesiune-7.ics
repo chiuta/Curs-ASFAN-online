@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SQ
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kursi i ASFAN – Hyrje në ufologji
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-sq@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Kursi i ASFAN – Hyrje në ufologji (7/14)
+DESCRIPTION:Raste të shquara rumune\n\nRaste të shquara rumune. Historia\
+ , ufologët\, shoqatat\, revistat.\n\nNjë orë prezantim\, një orë disk
+ utim. Të pranuarit marrin lidhjen ZOOM me e-mail.\nDetaje: https://curs.a
+ sfan.online/sq/#s7
+LOCATION:Në internet\, përmes ZOOM
+URL:https://curs.asfan.online/sq/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kursi i ASFAN fillon pas një ore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

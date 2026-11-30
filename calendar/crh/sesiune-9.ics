@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (9/14)
+DESCRIPTION:Qadim medeniyetler\n\nQadim medeniyetler\, Silur\, Atlantida\, 
+ Nibiru\, Anunnakiler\, Pleyadalılar\, reptiloidler. Paleoastronavtika\, O
+ OPArt’lar\, kiklopik inşaatlar\, mumiyalar.\n\nBir saat maruza\, bir sa
+ at muzakere. Qabul etilgenler ZOOM bağlantısını e-poçta ile alırlar.
+ \nTafsilât: https://curs.asfan.online/crh/#s9
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR
