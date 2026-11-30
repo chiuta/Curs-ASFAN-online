@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//BG
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Въведение в уфология
+ та
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-bg@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс на ASFAN – Въведение в уфологията 
+ (4/14)
+DESCRIPTION:Близки срещи от 3-ти–4-ти вид\n\nБлиз
+ ки срещи от 3-ти–4-ти вид. Контакти\, конта
+ ктьори\, отвличания\, сценарий\, генетичн
+ и експерименти\, внушение\, особени харак
+ теристики\, доказателства\, отвличания б
+ ез връщане. Хопкинс\, Мак и др. Осакатяван
+ ия\, криптозоология\, резервации?\n\nЕдин ч
+ ас изложение\, един час дискусия. Приетит
+ е получават връзката към ZOOM по имейл.\nПо
+ дробности: https://curs.asfan.online/bg/#s4
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/bg/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсът на ASFAN започва след един час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

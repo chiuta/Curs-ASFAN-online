@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (8/14)
+DESCRIPTION:Релігійні зв’язки\n\nРелігійні зв
+ ’язки\, секти\, священні зʼявлення\, НЛО в
+  Біблії? Небесні викрадення\, генетичні е
+ ксперименти\, сатанинське? Ватикан\, Валл
+ е.\n\nОдна година викладу\, одна година обг
+ оворення. Прийняті учасники отримують п
+ осилання ZOOM електронною поштою.\nПодроби
+ ці: https://curs.asfan.online/uk/#s8
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

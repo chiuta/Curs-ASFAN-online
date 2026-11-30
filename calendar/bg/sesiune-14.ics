@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//BG
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Въведение в уфология
+ та
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-bg@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Курс на ASFAN – Въведение в уфологията 
+ (14/14)
+DESCRIPTION:Заключения\, въпроси и заключителн
+ а дискусия\n\nЗаключения\, въпроси и заклю
+ чителна дискусия.\n\nЕдин час изложение\, 
+ един час дискусия. Приетите получават вр
+ ъзката към ZOOM по имейл.\nПодробности: https:/
+ /curs.asfan.online/bg/#s14
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/bg/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсът на ASFAN започва след един час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

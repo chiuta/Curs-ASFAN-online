@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (3/1
+ 4)
+DESCRIPTION:По 2017 година: Конгрес\, Пентагон\, Н
+ АСА\, AARO\n\nПо 2017 година: Конгресот\, Пентаг
+ онот\, НАСА\, AARO итн. Приватни иницијативи
+ . Дали американската воена индустрија ко
+ ристела остатоци од НЛО? Русија\, Кина и IC
+ ER\, други асоцијации. Официјални НЛО-стру
+ ктури. Најновите расекретувања.\n\nЕден ч
+ ас излагање\, еден час дискусија. Примени
+ те ја добиваат врската за ZOOM по е-пошта.\n
+ Детали: https://curs.asfan.online/mk/#s3
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

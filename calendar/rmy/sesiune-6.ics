@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RMY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso le ASFAN-eskoro – Introdukcia ando ufologia
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-rmy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Kurso le ASFAN-eskoro – Introdukcia ando ufologia (6/14)
+DESCRIPTION:O phandipe le paranormalesa\n\nO phandipe le paranormalesa. I C
+ RV tehnika (Controlled Remote Viewing)\, channeling\, Akasha\, boldipa and
+ o dživdipe? Duhovnikane aspekti\, droma le duhoskere\, šamani\, tehnike\
+ , Mack.\n\nJek ora prezentacia\, jek ora vorba. Ola save lelas len o ZOOM 
+ link e-mailosa.\nDetali: https://curs.asfan.online/rmy/#s6
+LOCATION:Online\, ko ZOOM
+URL:https://curs.asfan.online/rmy/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:O kurso le ASFAN-eskoro lel peskoro dilibe ando jek ora
+END:VALARM
+END:VEVENT
+END:VCALENDAR

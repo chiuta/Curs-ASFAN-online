@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (1/14)
+DESCRIPTION:Temeller: kimliği belirsiz hava-uzay/anomali olayları (UAP/UF
+ O)\n\nKimliği belirsiz hava-uzay/anomali olayları (UAP/UFO)\, temeller: 
+ havada\, su altında\, uzayda\, ortamlar arası. Gündüz\, gece ve radar 
+ gözlemleri. Özellikler\, inişler. Saldırgan UFO’lar.\n\nBir saat sun
+ um\, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta il
+ e alır.\nAyrıntılar: https://curs.asfan.online/tr/#s1
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

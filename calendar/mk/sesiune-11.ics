@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (11/
+ 14)
+DESCRIPTION:Обиди за откривање на вистината\n\n
+ Обиди за откривање на вистината. Расекре
+ тувања. Дали ќе има контакт? Како ќе изгл
+ еда? Под кои услови? Сегашниот став кон о
+ ткривањето: воени лица\, истражувачи\, ве
+ рници\, широка јавност.\n\nЕден час излага
+ ње\, еден час дискусија. Примените ја доб
+ иваат врската за ZOOM по е-пошта.\nДетали: htt
+ ps://curs.asfan.online/mk/#s11
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

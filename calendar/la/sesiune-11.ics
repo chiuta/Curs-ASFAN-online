@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (11/14)
+DESCRIPTION:Conatus revelationis\n\nConatus revelationis. Declassificatione
+ s. Eritne contactus? Qualis erit? Quibus condicionibus? Habitus praesens e
+ rga revelationem: milites\, investigatores\, religiosi\, publicum generale
+ .\n\nUna hora expositionis\, una hora disputationis. Admissi nexum ZOOM pe
+ r epistulam electronicam accipiunt.\nSingula: https://curs.asfan.online/la
+ /#s11
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (13/14)
+DESCRIPTION:Հետաքննության մեթոդաբանություն և 
+ կեղծ ՈՒՕՕ-ներ\n\nՄեթոդաբանություն\, ինչպե
+ ս ենք հետաքննում ՉՕԵ դեպքերը\, ASFAN-ի ռեսու
+ րսներ (տվյալների բազա\, տվյալների արխիվ և
+  այլն): Ինչպես ճանաչել/տարբերել ՈՒՕՕ-ն\, կ
+ եղծ ՈՒՕՕ-ներ\, օդանավեր\, արբանյակներ\, լո
+ ւսանկարներ և ֆիլմեր\, կեղծիքներ:\n\nՄեկ ժա
+ մ զեկուցում\, մեկ ժամ քննարկում: Ընդունվա
+ ծները ZOOM հղումը ստանում են էլ. փոստով:\nՄա
+ նրամասներ՝ https://curs.asfan.online/hy/#s13
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

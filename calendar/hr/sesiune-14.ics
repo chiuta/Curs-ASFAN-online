@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (14/14)
+DESCRIPTION:Zaključci\, pitanja i završna rasprava\n\nZaključci\, pitanj
+ a i završna rasprava.\n\nJedan sat izlaganja\, jedan sat rasprave. Primlj
+ eni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.on
+ line/hr/#s14
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

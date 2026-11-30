@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "eo",
+    "name": "Esperanto",
+    "html_lang": "eo",
+    "locale": "eo_EO"
+  },
+  "dates": {
+    "months": [
+      "",
+      "januaro",
+      "februaro",
+      "marto",
+      "aprilo",
+      "majo",
+      "junio",
+      "julio",
+      "aŭgusto",
+      "septembro",
+      "oktobro",
+      "novembro",
+      "decembro"
+    ],
+    "mon3": [
+      "",
+      "jan",
+      "feb",
+      "mar",
+      "apr",
+      "maj",
+      "jun",
+      "jul",
+      "aŭg",
+      "sep",
+      "okt",
+      "nov",
+      "dec"
+    ],
+    "wd": [
+      "lundo",
+      "mardo",
+      "merkredo",
+      "ĵaŭdo",
+      "vendredo",
+      "sabato",
+      "dimanĉo"
+    ],
+    "fmt_long": "{wd}, la {d}-a de {month} {y}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Hejmo",
+    "nav_program": "Programo",
+    "nav_about": "Pri la kurso",
+    "nav_enroll": "Aliĝo",
+    "nav_qr": "QR-kodo",
+    "nav_afise": "Afiŝoj",
+    "afis_h": "Afiŝoj de la kurso",
+    "afis_lead": "La du versioj de la afiŝo por la kurso “Enkonduko en ufologion”. Vi povas elŝuti ilin kaj uzi ilin por inviti aliajn homojn.",
+    "afis_a": "Versio 1 – “Sama ĉielo. Pli da respondoj.”",
+    "afis_b": "Versio 2 – “Realaj demandoj. Eblaj mondoj.”",
+    "afis_a_alt": "Afiŝo de la kurso, versio 1: Maĉu Pikĉu, ufo supre kaj la portreto de la kunordiganto Dan D. Farcaș",
+    "afis_b_alt": "Afiŝo de la kurso, versio 2: moai-statuo, ufo super la Tero kaj la portreto de la kunordiganto Dan D. Farcaș",
+    "afis_dl": "Elŝuti la afiŝon (JPG)",
+    "afis_open": "Malfermi en plena grandeco",
+    "brand_small": "Kurso: Enkonduko en ufologion",
+    "brand_aria": "ASFAN – Kurso: Enkonduko en ufologion, hejma paĝo",
+    "menu_btn": "Menuo ☰",
+    "nav_aria": "Ĉefa navigado",
+    "theme_aria": "Elekti etoson",
+    "skip": "Salti al la enhavo",
+    "lang_aria": "Elekti lingvon",
+    "crumb_home": "Hejmo",
+    "title_index": "Enkonduko en ufologion – kurso de ASFAN, kvara serio",
+    "desc_index": "Senpaga reta kurso per ZOOM, 18 nov 2026 – 26 maj 2027, merkredoj 19:00–21:00 (rumania horo). 14 temoj pri neidentigitaj aerospacaj fenomenoj. Kunordiganto: Dan D. Farcaș. Okazas en la rumana.",
+    "ld_name": "Enkonduko en ufologion (kvara serio)",
+    "ld_desc": "Senpaga reta kurso pri neidentigitaj aerospacaj fenomenoj.",
+    "title_program": "Programo de la kurso – Enkonduko en ufologion · ASFAN",
+    "desc_program": "La 14 sesioj de la kurso de ASFAN “Enkonduko en ufologion” (kvara serio), 18 novembro 2026 – 26 majo 2027, merkredoj 19:00–21:00 per ZOOM.",
+    "title_about": "Pri la kurso – Enkonduko en ufologion (kvara serio) · ASFAN",
+    "desc_about": "Kiel funkcias la kurso, kiu ĝin kunordigas, postuloj por la diplomo, limigita nombro da lokoj kaj oftaj demandoj.",
+    "title_enroll": "Aliĝo al la kurso – Enkonduko en ufologion · ASFAN",
+    "desc_enroll": "Aliĝu per retpoŝto al {MAIL} ĝis la 17-a de novembro 2026. Senpaga partopreno, limigita nombro da lokoj.",
+    "title_qr": "QR-kodo – curs.asfan.online · ASFAN",
+    "desc_qr": "QR-kodoj por la retejo de la kurso (curs.asfan.online) kaj por www.asfanufo.ro, pretaj por presado.",
+    "title_session": "Sesio {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, rete per ZOOM. {text}",
+    "hero_sub": "Enkonduko en",
+    "hero_main": "UFOLOGION",
+    "hero_h1_pre": "Enkonduko en ",
+    "hero_h1_post": " – kurso de ASFAN, kvara serio",
+    "hero_curs": "Kurso de ASFAN",
+    "hero_serie": "(kvara serio)",
+    "hero_date": "novembro 2026 – majo 2027",
+    "hero_line": "Vojaĝo tra la misteroj de la mondo, preter la horizonto.",
+    "hero_tags": "UFO/UAP|HOMOJ|IDEOJ|PROVOJ|EKSPLIKOJ",
+    "cta_enroll": "Aliĝi senpage",
+    "cta_program": "Vidi la programon",
+    "mini_tags": "SCIENCO|HISTORIO|KULTURO|HOMOJ|DEMANDOJ|FUTURO",
+    "hand_l": "Scienco<br>Historio<br>Kulturo<br>Homoj<br>Demandoj<br>Futuro",
+    "hand_r": "Misteroj.<br>Homoj.<br>Ideoj.<br>Preter la horizonto.",
+    "logo_alt": "ASFAN Romania",
+    "motto": "Ni esploras<br>Ni lernas<br>Ni kunhavigas",
+    "about_assoc": "Asocio por la Studado de Neidentigitaj Aerospacaj Fenomenoj",
+    "coord_role1": "Kunordiganto de la kurso",
+    "coord_role2": "Prezidanto de ASFAN",
+    "cd_start": "La kurso komenciĝas – {label}, 19:00 (rumania horo)",
+    "cd_done": "La sesio komenciĝis!",
+    "card_when": "Kiam?",
+    "card_when_v": "18 novembro 2026 –<br>26 majo 2027",
+    "card_when_n": "Ĝenerale ĉiun duan semajnon,<br>merkredoj<br>(evitante ŝtatajn feriojn<br>kaj studentajn ekzamenajn periodojn)",
+    "card_time": "Kiam dumtage?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(unu horo da prezentado,<br>unu horo da diskuto)",
+    "card_where": "Kie?",
+    "card_where_v": "Rete<br>per ZOOM",
+    "card_who": "Por kiu?",
+    "card_who_v": "Por ĉiu, kiu interesiĝas pri nekutimaj fenomenoj, scienco, historio, kulturo kaj la misteroj de la mondo.",
+    "h_study": "Kion ni studos?",
+    "h_study_sub": "De <span class=\"oval\">UFO/UAP</span> ĝis la grandaj demandoj de la homaro.",
+    "box_free_t": "Senpaga partopreno",
+    "box_free_p": "La partopreno estas senpaga, kaj fine de la kurso partoprenantoj kun ne pli ol tri foresoj povas peti diplomon.",
+    "box_seats_t": "Limigita nombro da lokoj",
+    "box_seats_p": "La nombro da lokoj estas limigita. La akceptitoj ricevos per retpoŝto la ZOOM-ligilon por ĉiu prelego.",
+    "box_enroll_t": "Aliĝo",
+    "box_enroll_p": "Aliĝu sendante retpoŝton<br>al: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>ĝis la <b>17-a de novembro 2026</b>.<br>La akceptitoj estos informitaj<br>ĝenerale laŭ la ordo de la petoj.",
+    "foot_tag_b": "ASFAN – Kune al scio.",
+    "foot_tag_s": "CERTEMO · SCIO · KOMUNUMO · PLI BRILA FUTURO",
+    "foot_hand": "Realaj demandoj.<br>Eblaj mondoj.",
+    "foot_hand2": "Sama ĉielo.<br>Pli da respondoj.",
+    "foot_qr_aria": "QR-kodoj – curs.asfan.online",
+    "foot_qr_alt": "QR-kodo curs.asfan.online",
+    "lb_aria": "Pligrandigita afiŝo",
+    "lb_dl": "Elŝuti la afiŝon",
+    "lb_close": "Fermi ✕",
+    "lb_alt": "Afiŝo de la kurso",
+    "prog_h1": "<em>Programo</em> de la kurso",
+    "prog_lead": "14 sesioj, merkredoj, 19:00–21:00 (rumania horo), per ZOOM: unu horo da prezentado kaj unu horo da diskuto. La strukturo estas tiu proponita por la kurso.",
+    "prog_expand": "Malfaldi ĉiujn",
+    "prog_cal_all": "📅 Aldoni la tutan kurson al via kalendaro",
+    "prog_filter_ph": "Serĉi temon (ekz. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Serĉi en la programo",
+    "prog_session_page": "Paĝo de la sesio →",
+    "prog_cal": "📅 Kalendaro",
+    "prog_note": "La horoj estas laŭ rumania horo (EET/EEST). La ZOOM-ligilo por ĉiu prelego estas sendata per retpoŝto al la akceptitoj.",
+    "s_crumb": "Sesio {n}",
+    "s_lead": "{label}, 19:00–21:00 · rete per ZOOM",
+    "fact_date": "Dato",
+    "fact_time": "Horo (Rumanio)",
+    "fact_format": "Formato",
+    "fact_place": "Loko",
+    "s_format_v": "1 h prezentado + 1 h diskuto",
+    "s_place_v": "Rete, ZOOM",
+    "s_cd_label": "Ĝis ĉi tiu sesio",
+    "s_cd_done": "La sesio komenciĝis aŭ finiĝis",
+    "s_about": "Pri kio ni parolos",
+    "s_topics": "El la temoj de la afiŝo",
+    "s_add_cal": "📅 Aldoni al kalendaro",
+    "s_enroll": "Aliĝi al la kurso",
+    "s_note": "La ZOOM-ligilo de la sesio estas sendata per retpoŝto al la akceptitaj partoprenantoj. La partopreno estas senpaga; la diplomo povas esti petata kun ne pli ol tri foresoj.",
+    "s_all": "Ĉiuj sesioj",
+    "about_h1": "Pri la <em>kurso</em>",
+    "about_lead": "ASFAN – la Asocio por la Studado de Neidentigitaj Aerospacaj Fenomenoj – invitas vin al la kurso “Enkonduko en ufologion” (kvara serio).",
+    "about_invite": "Invito",
+    "about_p1": "La kurso traktas la bazojn de neidentigitaj aerospacaj fenomenoj: la plej novajn politikajn kaj militajn evoluojn, misinformadon, forrabojn, folklorajn, religiajn kaj paranormalajn ligojn, ŝamanojn, provojn de klarigo, esplormetodologion, falsajn ufojn, internaciajn organizaĵojn en la fako kaj pli.",
+    "about_p2": "La kurso okazas per ZOOM, ĝenerale ĉiun duan semajnon merkrede de 19:00 ĝis 21:00, kun unu horo da prezentado kaj unu horo da diskuto, inter la 18-a de novembro 2026 kaj la 26-a de majo 2027, evitante ŝtatajn feriojn kaj studentajn ekzamenajn periodojn.",
+    "about_p3": "La partopreno estas senpaga, kaj fine de la kurso partoprenantoj kun ne pli ol tri foresoj povas peti diplomon.",
+    "about_p4": "La nombro da lokoj estas limigita. Aliĝu sendante retpoŝton al <a href=\"mailto:{MAIL}\">{MAIL}</a> ĝis la 17-a de novembro 2026. La akceptitoj (ĝenerale laŭ la ordo de la petoj) ricevos per retpoŝto la ZOOM-ligilon por ĉiu prelego.",
+    "about_btn_enroll": "Aliĝi",
+    "about_btn_program": "Programo",
+    "posters_h": "Afiŝoj de la kurso",
+    "posters_sub": "klaku por pligrandigi",
+    "posters_note": "La originalaj afiŝoj estas en la rumana.",
+    "poster_moai_alt": "Afiŝo – versio Moai",
+    "poster_anzi_alt": "Afiŝo – versio Anzi",
+    "poster_moai": "Versio Moai",
+    "poster_anzi": "Versio Anzi",
+    "brief_h": "Mallonge",
+    "f_period": "Periodo",
+    "f_period_v": "18 nov 2026 – 26 maj 2027",
+    "f_day": "Tago kaj horo",
+    "f_day_v": "Merkredoj, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 h + 1 h diskuto",
+    "f_cost": "Kosto",
+    "f_cost_v": "Senpaga",
+    "f_diploma": "Diplomo",
+    "f_diploma_v": "Maks. 3 foresoj",
+    "f_seats": "Lokoj",
+    "f_seats_v": "Limigitaj",
+    "f_deadline": "Limdato de aliĝo",
+    "f_deadline_v": "17 novembro 2026",
+    "f_sessions": "Sesioj",
+    "faq_h": "Oftaj demandoj",
+    "enr_h1": "<em>Aliĝo</em> al la kurso",
+    "enr_lead": "Senpaga partopreno · limigita nombro da lokoj · limdato: <b>17 novembro 2026</b>. La akceptitoj (ĝenerale laŭ la ordo de la petoj) ricevas la ZOOM-ligilon per retpoŝto.",
+    "enr_cd_label": "Ĝis la fermo de la aliĝoj",
+    "enr_cd_done": "La limdato de aliĝo (17 novembro 2026) pasis. Vi ankoraŭ povas skribi al la organizantoj.",
+    "enr_form_h": "Formularo",
+    "enr_note1": "Plenigo de la formularo pretigas retpoŝton al la organizantoj en via retpoŝta programo; vi ankoraŭ devas sendi ĝin. Viaj datumoj ne estas konservataj en ĉi tiu retejo.",
+    "enr_name": "Plena nomo *",
+    "enr_email": "Retpoŝto por la ZOOM-ligiloj *",
+    "enr_loc": "Urbo (nedeviga)",
+    "enr_motiv": "Kelkaj vortoj pri via intereso (nedeviga)",
+    "enr_send": "✉️ Sendi",
+    "enr_copy": "Kopii la retpoŝtan tekston",
+    "enr_note2": "Premu “Sendi”: via retpoŝta programo malfermiĝas kun jam plenigitaj ricevanto, temo kaj teksto. Restas nur sendi la mesaĝon. La retpoŝto estas verkita en la rumana, por la organizantoj.",
+    "enr_ok": "Se via retpoŝta programo ne malfermiĝis, premu “Kopii la retpoŝtan tekston” kaj sendu ĝin al {MAIL}.",
+    "enr_direct_h": "Rekte per retpoŝto",
+    "enr_write": "Skribu al",
+    "enr_copy_addr": "Kopii la adreson",
+    "enr_cond_h": "Kondiĉoj",
+    "enr_cond": "Senpaga partopreno|Limigita nombro da lokoj|Diplomo laŭ peto, kun ne pli ol tri foresoj|Sesioj merkrede, 19:00–21:00, per ZOOM",
+    "qr_h1": "<em>QR</em>-kodoj",
+    "qr_lead": "Por afiŝoj, afiŝoj en sociaj retoj kaj presitaj materialoj. La kodoj elŝuteblas kiel PNG (granda) aŭ SVG (vektora, por presado).",
+    "qr_print": "🖨️ Presi la paĝon",
+    "qr_note": "La unua kodo kondukas al {SITE}/, la dua al {ASFAN}.",
+    "qr_course_h": "Retejo de la kurso",
+    "qr_course_p": "Skanu por la programo, detaloj kaj aliĝo.",
+    "qr_asfan_h": "Retejo de ASFAN",
+    "qr_asfan_p": "Asocio por la Studado de Neidentigitaj Aerospacaj Fenomenoj.",
+    "qr_copy": "Kopii la ligilon",
+    "qr_alt": "QR-kodo por {url}",
+    "ics_summary": "Kurso de ASFAN – Enkonduko en ufologion ({n}/14)",
+    "ics_desc": "Unu horo da prezentado, unu horo da diskuto. La akceptitoj ricevas la ZOOM-ligilon per retpoŝto.\nDetaloj: {url}",
+    "ics_loc": "Rete, per ZOOM",
+    "ics_alarm": "La kurso de ASFAN komenciĝas post unu horo",
+    "ics_cal": "Kurso de ASFAN – Enkonduko en ufologion",
+    "lang_notice": "Atentu: la kurso okazas en la rumana. Ĉi tiu retejo estas tradukita nur por informado.",
+    "faq_lang_q": "En kiu lingvo okazas la kurso?",
+    "faq_lang_a": "La kurso okazas en la rumana (prezentoj kaj diskutoj). Ĉi tiu retejo estas tradukita en 27 lingvojn nur por informado.",
+    "f_lang": "Lingvo de la kurso",
+    "f_lang_v": "Rumana",
+    "share_h": "Kunhavigu la kurson",
+    "share_native": "Kunhavigi…",
+    "share_copy": "Kopii ligilon",
+    "share_via": "Kunhavigi per {net}",
+    "share_text": "Senpaga reta kurso “Enkonduko en ufologion” (ASFAN), 18 nov 2026 – 26 maj 2027, per ZOOM (en la rumana)",
+    "inv_h": "INVITO",
+    "inv_lead": "ASFAN invitas vin partopreni kurson titolitan",
+    "inv_title": "ENKONDUKO EN UFOLOGION",
+    "inv_sign": "Kunordiganto de la kurso, prezidanto de ASFAN",
+    "plan_h": "Enkonduko en ufologion",
+    "plan_sub": "Kurso de ASFAN, nov 2026 – maj 2027",
+    "plan_kind": "proponita strukturo",
+    "plan_cal": "📅 Aldoni la tutan kurson al via kalendaro",
+    "enr_btn": "✉️ Aliĝi per retpoŝto",
+    "enr_hint": "Via retpoŝta programo malfermiĝas kun jam plenigitaj ricevanto, temo kaj mesaĝo; aldonu vian nomon kaj sendu. La retpoŝto estas en la rumana, por la organizantoj.",
+    "nav_top": "Supren",
+    "nav_inv": "Invito",
+    "plan_ics": "Kalendaro",
+    "tz_note": "La horoj estas laŭ rumania horo. En Londono: 17:00–19:00; en Parizo/Berlino: 18:00–20:00.",
+    "enr_gmail": "Malfermi en Gmail",
+    "enr_copy_msg": "Kopii la mesaĝon",
+    "enr_alt": "Ne havas retpoŝtan programon?",
+    "og_alt": "Afiŝo de la kurso “Enkonduko en ufologion” – ufo, moai-statuo kaj portreto de Dan D. Farcaș",
+    "prog_none": "Neniu temo kongruas kun via serĉo.",
+    "over_note": "La kurso finiĝis. Dankon al ĉiuj partoprenintoj! Novaĵoj kaj la venonta serio: www.asfanufo.ro",
+    "foot_priv": "Privateco: ĉi tiu retejo uzas neniujn kuketojn, analizilojn aŭ spurilojn kaj kolektas neniujn datumojn. La aliĝo okazas per via propra retpoŝto, sendita rekte al la organizantoj."
+  },
+  "js": {
+    "copied": "Kopiite ✓",
+    "copy_manual": "Kopiu mane",
+    "copy_fail": "Ne eblis kopii",
+    "expand": "Malfaldi ĉiujn",
+    "collapse": "Faldi ĉiujn",
+    "course_over": "La kurso finiĝis. Dankon al ĉiuj partoprenintoj!",
+    "course_starts": "La kurso komenciĝas – {label}",
+    "next_session": "Venonta sesio ({n}/14) – {label}",
+    "started": "La sesio komenciĝis!",
+    "u_d": "tagoj",
+    "u_h": "horoj",
+    "u_m": "min",
+    "u_s": "sek",
+    "copy_to": "Al",
+    "copy_subject": "Temo",
+    "copy_label": "Kopii la retpoŝtan tekston",
+    "mail_ok": "Farite"
+  },
+  "faq": [
+    [
+      "Kiom kostas la partopreno?",
+      "La partopreno estas senpaga."
+    ],
+    [
+      "Kiel mi ricevas la ZOOM-ligilon?",
+      "La akceptitoj ricevas per retpoŝto la ZOOM-ligilon por ĉiu prelego."
+    ],
+    [
+      "Kiel mi aliĝas?",
+      "Sendante retpoŝton al {MAIL} ĝis la 17-a de novembro 2026. Vi povas ankaŭ uzi la formularon en la aliĝa paĝo, kiu preparas la retpoŝton por vi."
+    ],
+    [
+      "En kiu ordo la partoprenantoj estas akceptataj?",
+      "La nombro da lokoj estas limigita; la akceptitoj estas ĝenerale elektataj laŭ la ordo de la petoj."
+    ],
+    [
+      "Ĉu mi povas ricevi diplomon?",
+      "Jes. Fine de la kurso partoprenantoj kun ne pli ol tri foresoj povas peti diplomon."
+    ],
+    [
+      "Kiom longas sesio kaj kiam ĝi okazas?",
+      "Merkrede, inter 19:00 kaj 21:00: unu horo da prezentado kaj unu horo da diskuto. La sesioj okazas ĝenerale ĉiun duan semajnon, evitante ŝtatajn feriojn kaj studentajn ekzamenajn periodojn."
+    ],
+    [
+      "Kiuj temoj estas traktataj?",
+      "La plej novaj politikaj kaj militaj evoluoj, misinformado, forraboj, folkloraj, religiaj kaj paranormalaj ligoj, ŝamanoj, provoj de klarigo, esplormetodologio, falsaj ufoj, internaciaj organizaĵoj en la fako kaj pli."
+    ]
+  ],
+  "topics": [
+    [
+      "Neidentigitaj aerospacaj fenomenoj (UFO/UAP)",
+      "Kion ni scias, kaj kio restas mistero?"
+    ],
+    [
+      "Plej novaj politikaj kaj militaj evoluoj",
+      "Nuna kunteksto, sekretaj projektoj, dokumentoj."
+    ],
+    [
+      "Misinformado kaj falsaj ufoj",
+      "Kiel ni rekonas ilin?"
+    ],
+    [
+      "Forraboj kaj strangaj spertoj",
+      "Kazoj, atestoj, interpretoj."
+    ],
+    [
+      "Folkloraj kaj historiaj ligoj",
+      "De legendoj ĝis modernaj kazoj."
+    ],
+    [
+      "Religiaj, paranormalaj kaj ŝamanaj ligoj",
+      "Kredoj, tradicioj, spertoj."
+    ],
+    [
+      "Provoj de klarigo",
+      "Sciencaj hipotezoj, alternativaj teorioj."
+    ],
+    [
+      "Esplormetodologio",
+      "Kiel ni analizas kazon?"
+    ],
+    [
+      "Internaciaj organizaĵoj en la fako",
+      "Kiu okupiĝas pri la fenomeno tutmonde?"
+    ],
+    [
+      "Famaj kaj lastatempaj kazoj",
+      "Analizo kaj kritika diskuto."
+    ],
+    [
+      "Falsaj spuroj kaj manipulado",
+      "Distingi la realaĵon de misinformado."
+    ],
+    [
+      "Ufoj en la kulturo",
+      "En scienco, arto, filmo kaj socio."
+    ],
+    [
+      "Implicoj por la estonteco",
+      "Kion ni lernas el la fenomeno?"
+    ],
+    [
+      "Libera diskuto kaj konkludoj",
+      "Viaj demandoj gravas."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "La bazoj: neidentigitaj aerospacaj/anomaliaj fenomenoj (UAP/UFO)",
+      "text": "Neidentigitaj aerospacaj/anomaliaj fenomenoj (UAP/UFO), la bazoj: aeraj, subakvaj, kosmaj, transmedaj. Tagaj, noktaj kaj radaraj observoj. Karakterizaĵoj, surteriĝoj. Agresemaj ufoj.",
+      "chips": [
+        "Aeraj, subakvaj, kosmaj, transmedaj",
+        "Tagaj, noktaj, radaraj observoj",
+        "Karakterizaĵoj, surteriĝoj",
+        "Agresemaj ufoj"
+      ]
+    },
+    {
+      "title": "Politik-milita historio 1942–2017",
+      "text": "Politik-milita historio 1942–2017, nuklearaj ligoj, falegoj, konfliktoj, projektoj, Blue Book, Hynek, reguloj. Sekretemo, misinformado, tabuo, ridindigo, komplico de la amaskomunikiloj, ufa mitologio. Ankaŭ en Rusio, Britio, Francio, Suda Ameriko ktp.",
+      "chips": [
+        "Nuklearaj ligoj",
+        "Falegoj, konfliktoj, projektoj",
+        "Blue Book, Hynek, reguloj",
+        "Sekretemo, misinformado, tabuo, ridindigo",
+        "Komplico de la amaskomunikiloj, ufa mitologio",
+        "Rusio, Britio, Francio, Suda Ameriko"
+      ]
+    },
+    {
+      "title": "Post 2017: Kongreso, Pentagono, NASA, AARO",
+      "text": "Post 2017: Kongreso, Pentagono, NASA, AARO ktp. Privataj iniciatoj. Ĉu la usona milita industrio uzis restaĵojn de ufoj? Rusio, Ĉinio kaj ICER, aliaj asocioj. Oficialaj ufaj strukturoj. La plej novaj malsekretigoj.",
+      "chips": [
+        "Kongreso, Pentagono, NASA, AARO",
+        "Privataj iniciatoj",
+        "Restaĵoj de ufoj en la usona milita industrio?",
+        "Rusio, Ĉinio, ICER, aliaj asocioj",
+        "Oficialaj ufaj strukturoj",
+        "La plej novaj malsekretigoj"
+      ]
+    },
+    {
+      "title": "Proksimaj renkontoj de la 3-a–4-a speco",
+      "text": "Proksimaj renkontoj de la 3-a–4-a speco. Kontaktoj, kontaktitoj, forraboj, scenaro, genetikaj eksperimentoj, indoktrinado, apartaj karakterizaĵoj, pruvoj, forraboj sen reveno. Hopkins, Mack ktp. Mutiladoj, kriptozoologio, rezervoj?",
+      "chips": [
+        "Kontaktoj, kontaktitoj",
+        "Forraboj, scenaro, genetikaj eksperimentoj",
+        "Indoktrinado, apartaj karakterizaĵoj, pruvoj",
+        "Forraboj sen reveno",
+        "Hopkins, Mack",
+        "Mutiladoj, kriptozoologio, rezervoj?"
+      ]
+    },
+    {
+      "title": "La antikva historio de la fenomeno",
+      "text": "La antikva historio de la fenomeno, folkloraj ligoj, ielele (feosimilaj inaj estaĵoj de la rumana folkloro), nanoj, Magonio, magiaj cirkloj kaj grenaj cirkloj, Vallée.",
+      "chips": [
+        "Folkloraj ligoj",
+        "Ielele (feoj), nanoj",
+        "Magonio",
+        "Magiaj cirkloj kaj grenaj cirkloj",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "La ligo kun la paranormalaĵo",
+      "text": "La ligo kun la paranormalaĵo. La tekniko CRV (Controlled Remote Viewing, kontrolita fora vidado), kanaligo, Akaŝo, reenkarniĝoj? Spiritaj aspektoj, vojaĝoj de la spirito, ŝamanoj, teknikoj, Mack.",
+      "chips": [
+        "CRV fora vidado",
+        "Kanaligo, Akaŝo",
+        "Reenkarniĝoj?",
+        "Spiritaj aspektoj, vojaĝoj de la spirito",
+        "Ŝamanoj, teknikoj",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Rimarkindaj rumaniaj kazoj",
+      "text": "Rimarkindaj rumaniaj kazoj. Historio, ufologoj, asocioj, revuoj.",
+      "chips": [
+        "Historio",
+        "Ufologoj",
+        "Asocioj",
+        "Revuoj"
+      ]
+    },
+    {
+      "title": "Religiaj ligoj",
+      "text": "Religiaj ligoj, sektoj, sanktaj aperoj, ufoj en la Biblio? Ĉielaj forraboj, genetikaj eksperimentoj, satanaj? Vatikano, Vallée.",
+      "chips": [
+        "Sektoj, sanktaj aperoj",
+        "Ufoj en la Biblio?",
+        "Ĉielaj forraboj",
+        "Genetikaj eksperimentoj, satanaj?",
+        "Vatikano",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Antikvaj civilizacioj",
+      "text": "Antikvaj civilizacioj, Siluranoj, Atlantido, Nibiru, Anunakoj, Plejadanoj, reptilianoj. Paleoastronaŭtiko, OOPArt-oj, ciklopaj konstruaĵoj, mumioj.",
+      "chips": [
+        "Siluranoj, Atlantido",
+        "Nibiru, Anunakoj",
+        "Plejadanoj, reptilianoj",
+        "Paleoastronaŭtiko, OOPArt-oj",
+        "Ciklopaj konstruaĵoj, mumioj"
+      ]
+    },
+    {
+      "title": "Eblaj klarigoj",
+      "text": "Eblaj klarigoj: tempovojaĝantoj? Enterestoj? Ktp. Du eksterteraj hipotezoj, hipercivilizacioj, kondiĉoj, memdetruo, nenintervenado. Kultura hipnozo, limoj, eblaj sekvoj.",
+      "chips": [
+        "Tempovojaĝantoj? Enterestoj?",
+        "Du eksterteraj hipotezoj",
+        "Hipercivilizacioj, memdetruo, nenintervenado",
+        "Kultura hipnozo, limoj, sekvoj"
+      ]
+    },
+    {
+      "title": "Provoj de malkaŝo",
+      "text": "Provoj de malkaŝo. Malsekretigoj. Ĉu estos kontakto? Kiel ĝi aspektos? Sub kiaj kondiĉoj? La nuna sinteno al la malkaŝo: militistoj, esploristoj, religiuloj, la ĝenerala publiko.",
+      "chips": [
+        "Malsekretigoj",
+        "Ĉu estos kontakto? Kiel ĝi aspektos?",
+        "Sintenoj al la malkaŝo: militistoj, esploristoj, religiuloj, la ĝenerala publiko"
+      ]
+    },
+    {
+      "title": "Pliaj rumaniaj kazoj kaj liberaj prezentoj",
+      "text": "Pliaj rumaniaj kazoj. Liberaj prezentoj. Filmoj, fotoj ktp.",
+      "chips": [
+        "Pliaj rumaniaj kazoj",
+        "Liberaj prezentoj",
+        "Filmoj, fotoj"
+      ]
+    },
+    {
+      "title": "Esplormetodologio kaj falsaj ufoj",
+      "text": "Metodologio, kiel ni esploras kazojn de UAP, rimedoj de ASFAN (datumbazo, datuma arkivo ktp.). Kiel rekoni/distingi ufon, falsaj ufoj, aviadiloj, satelitoj, fotoj kaj filmoj, falsaĵoj.",
+      "chips": [
+        "Kiel ni esploras kazojn de UAP",
+        "Rimedoj de ASFAN (datumbazo, datuma arkivo)",
+        "Falsaj ufoj: aviadiloj, satelitoj",
+        "Fotoj, filmoj, falsaĵoj"
+      ]
+    },
+    {
+      "title": "Konkludoj, demandoj kaj fina diskuto",
+      "text": "Konkludoj, demandoj kaj fina diskuto.",
+      "chips": [
+        "Konkludoj",
+        "Demandoj",
+        "Fina diskuto"
+      ]
+    }
+  ]
+}

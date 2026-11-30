@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (8/14)
+DESCRIPTION:Կրոնական կապեր\n\nԿրոնական կապեր\, ա
+ ղանդներ\, սուրբ հայտնություններ\, ՈՒՕՕ-նե
+ ր Աստվածաշնչո՞ւմ: Երկնային առևանգումներ
+ \, գենետիկ փորձեր\, սատանայակա՞ն: Վատիկան\
+ , Վալե:\n\nՄեկ ժամ զեկուցում\, մեկ ժամ քննար
+ կում: Ընդունվածները ZOOM հղումը ստանում են
+  էլ. փոստով:\nՄանրամասներ՝ https://curs.asfan.online/h
+ y/#s8
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

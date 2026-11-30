@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (12/14)
+DESCRIPTION:Další rumunské případy a otevřené prezentace\n\nDalší 
+ rumunské případy. Otevřené prezentace. Filmy\, fotografie atd.\n\nHod
+ ina přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mail
+ em.\nPodrobnosti: https://curs.asfan.online/cs/#s12
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

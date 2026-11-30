@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (2/1
+ 4)
+DESCRIPTION:Политичко-воена историја 1942–2017\n\n
+ Политичко-воена историја 1942–2017\, нуклеа
+ рни врски\, падови\, конфликти\, проекти\, B
+ lue Book\, Хајнек\, регулативи. Тајност\, дези
+ нформации\, табу\, потсмев\, соучесништво 
+ на медиумите\, НЛО-митологија. Исто така 
+ во Русија\, Британија\, Франција\, Јужна А
+ мерика итн.\n\nЕден час излагање\, еден час
+  дискусија. Примените ја добиваат врскат
+ а за ZOOM по е-пошта.\nДетали: https://curs.asfan.online/
+ mk/#s2
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

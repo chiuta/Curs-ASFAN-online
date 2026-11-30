@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RMY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso le ASFAN-eskoro – Introdukcia ando ufologia
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-rmy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Kurso le ASFAN-eskoro – Introdukcia ando ufologia (1/14)
+DESCRIPTION:O bazi: na-pindžarde aerospațiale/anomalikane fenomena (UAP/U
+ FO)\n\nNa-pindžarde aerospațiale/anomalikane fenomena (UAP/UFO)\, o bazi
+ : ando vazduho\, tele ando paji\, ando kosmos\, trans-medium. Dikhimata an
+ do dive\, ando rat thaj ko radaro. Karakteristiki\, ačhipa pe phuv. Agres
+ ive UFO-ura.\n\nJek ora prezentacia\, jek ora vorba. Ola save lelas len o 
+ ZOOM link e-mailosa.\nDetali: https://curs.asfan.online/rmy/#s1
+LOCATION:Online\, ko ZOOM
+URL:https://curs.asfan.online/rmy/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:O kurso le ASFAN-eskoro lel peskoro dilibe ando jek ora
+END:VALARM
+END:VEVENT
+END:VCALENDAR

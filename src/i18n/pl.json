@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "pl",
+    "name": "Polski",
+    "html_lang": "pl",
+    "locale": "pl_PL"
+  },
+  "dates": {
+    "months": [
+      "",
+      "stycznia",
+      "lutego",
+      "marca",
+      "kwietnia",
+      "maja",
+      "czerwca",
+      "lipca",
+      "sierpnia",
+      "września",
+      "października",
+      "listopada",
+      "grudnia"
+    ],
+    "mon3": [
+      "",
+      "sty",
+      "lut",
+      "mar",
+      "kwi",
+      "maj",
+      "cze",
+      "lip",
+      "sie",
+      "wrz",
+      "paź",
+      "lis",
+      "gru"
+    ],
+    "wd": [
+      "poniedziałek",
+      "wtorek",
+      "środa",
+      "czwartek",
+      "piątek",
+      "sobota",
+      "niedziela"
+    ],
+    "fmt_long": "{wd}, {d} {month} {y}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Strona główna",
+    "nav_program": "Program",
+    "nav_about": "O kursie",
+    "nav_enroll": "Zapisy",
+    "nav_qr": "Kod QR",
+    "nav_afise": "Plakaty",
+    "afis_h": "Plakaty kursu",
+    "afis_lead": "Dwie wersje plakatu kursu „Wprowadzenie do ufologii”. Możesz je pobrać i użyć, by zaprosić innych.",
+    "afis_a": "Wersja 1 – „To samo niebo. Więcej odpowiedzi.”",
+    "afis_b": "Wersja 2 – „Prawdziwe pytania. Możliwe światy.”",
+    "afis_a_alt": "Plakat kursu, wersja 1: Machu Picchu, UFO nad nim i portret koordynatora Dana D. Farcașa",
+    "afis_b_alt": "Plakat kursu, wersja 2: posąg moai, UFO nad Ziemią i portret koordynatora Dana D. Farcașa",
+    "afis_dl": "Pobierz plakat (JPG)",
+    "afis_open": "Otwórz w pełnym rozmiarze",
+    "brand_small": "Kurs: Wprowadzenie do ufologii",
+    "brand_aria": "ASFAN – Kurs: Wprowadzenie do ufologii, strona główna",
+    "menu_btn": "Menu ☰",
+    "nav_aria": "Nawigacja główna",
+    "theme_aria": "Wybierz motyw",
+    "skip": "Przejdź do treści",
+    "lang_aria": "Wybierz język",
+    "crumb_home": "Strona główna",
+    "title_index": "Wprowadzenie do ufologii – kurs ASFAN, czwarta edycja",
+    "desc_index": "Bezpłatny kurs online przez ZOOM, 18 listopada 2026 – 26 maja 2027, środy 19:00–21:00 (czas rumuński). 14 tematów o niezidentyfikowanych zjawiskach lotniczo-kosmicznych. Koordynator: Dan D. Farcaș. Kurs prowadzony po rumuńsku.",
+    "ld_name": "Wprowadzenie do ufologii (czwarta edycja)",
+    "ld_desc": "Bezpłatny kurs online o niezidentyfikowanych zjawiskach lotniczo-kosmicznych.",
+    "title_program": "Program kursu – Wprowadzenie do ufologii · ASFAN",
+    "desc_program": "14 spotkań kursu ASFAN „Wprowadzenie do ufologii” (czwarta edycja), 18 listopada 2026 – 26 maja 2027, środy 19:00–21:00 przez ZOOM.",
+    "title_about": "O kursie – Wprowadzenie do ufologii (czwarta edycja) · ASFAN",
+    "desc_about": "Jak przebiega kurs, kto go koordynuje, wymagania do otrzymania dyplomu, ograniczona liczba miejsc i najczęściej zadawane pytania.",
+    "title_enroll": "Zapisy na kurs – Wprowadzenie do ufologii · ASFAN",
+    "desc_enroll": "Zapisz się, pisząc na adres {MAIL}, do 17 listopada 2026. Udział bezpłatny, liczba miejsc ograniczona.",
+    "title_qr": "Kod QR – curs.asfan.online · ASFAN",
+    "desc_qr": "Kody QR strony kursu (curs.asfan.online) i strony www.asfanufo.ro, gotowe do wydruku.",
+    "title_session": "Spotkanie {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, online przez ZOOM. {text}",
+    "hero_sub": "Wprowadzenie do",
+    "hero_main": "UFOLOGII",
+    "hero_h1_pre": "Wprowadzenie do ",
+    "hero_h1_post": " – kurs ASFAN, czwarta edycja",
+    "hero_curs": "Kurs ASFAN",
+    "hero_serie": "(czwarta edycja)",
+    "hero_date": "listopad 2026 – maj 2027",
+    "hero_line": "Podróż przez tajemnice świata, poza horyzont.",
+    "hero_tags": "UFO/UAP|LUDZIE|IDEE|DOWODY|WYJAŚNIENIA",
+    "cta_enroll": "Zapisz się bezpłatnie",
+    "cta_program": "Zobacz program",
+    "mini_tags": "NAUKA|HISTORIA|KULTURA|LUDZIE|PYTANIA|PRZYSZŁOŚĆ",
+    "hand_l": "Nauka<br>Historia<br>Kultura<br>Ludzie<br>Pytania<br>Przyszłość",
+    "hand_r": "Tajemnice.<br>Ludzie.<br>Idee.<br>Poza horyzont.",
+    "logo_alt": "ASFAN Romania",
+    "motto": "Badamy<br>Uczymy się<br>Dzielimy się",
+    "about_assoc": "Stowarzyszenie Badania Niezidentyfikowanych Zjawisk Lotniczo-Kosmicznych",
+    "coord_role1": "Koordynator kursu",
+    "coord_role2": "Prezes ASFAN",
+    "cd_start": "Kurs rozpoczyna się – {label}, 19:00 (czas rumuński)",
+    "cd_done": "Spotkanie się rozpoczęło!",
+    "card_when": "Kiedy?",
+    "card_when_v": "18 listopada 2026 –<br>26 maja 2027",
+    "card_when_n": "Zazwyczaj co dwa tygodnie,<br>w środy<br>(z pominięciem świąt państwowych<br>i sesji egzaminacyjnych)",
+    "card_time": "O której?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(godzina wykładu,<br>godzina dyskusji)",
+    "card_where": "Gdzie?",
+    "card_where_v": "Online<br>przez ZOOM",
+    "card_who": "Dla kogo?",
+    "card_who_v": "Dla każdego, kogo interesują niezwykłe zjawiska, nauka, historia, kultura i tajemnice świata.",
+    "h_study": "Czego będziemy się uczyć?",
+    "h_study_sub": "Od <span class=\"oval\">UFO/UAP</span> do wielkich pytań ludzkości.",
+    "box_free_t": "Udział bezpłatny",
+    "box_free_p": "Udział jest bezpłatny, a po zakończeniu kursu uczestnicy z nie więcej niż trzema nieobecnościami mogą poprosić o dyplom.",
+    "box_seats_t": "Ograniczona liczba miejsc",
+    "box_seats_p": "Liczba miejsc jest ograniczona. Przyjęte osoby otrzymają e-mailem link ZOOM do każdego wykładu.",
+    "box_enroll_t": "Zapisy",
+    "box_enroll_p": "Zapisz się, wysyłając e-mail<br>na adres: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>do <b>17 listopada 2026</b>.<br>Przyjęte osoby zostaną powiadomione<br>zazwyczaj według kolejności zgłoszeń.",
+    "foot_tag_b": "ASFAN – Razem ku wiedzy.",
+    "foot_tag_s": "CIEKAWOŚĆ · WIEDZA · WSPÓLNOTA · JAŚNIEJSZA PRZYSZŁOŚĆ",
+    "foot_hand": "Prawdziwe pytania.<br>Możliwe światy.",
+    "foot_hand2": "To samo niebo.<br>Więcej odpowiedzi.",
+    "foot_qr_aria": "Kody QR – curs.asfan.online",
+    "foot_qr_alt": "Kod QR curs.asfan.online",
+    "lb_aria": "Powiększony plakat",
+    "lb_dl": "Pobierz plakat",
+    "lb_close": "Zamknij ✕",
+    "lb_alt": "Plakat kursu",
+    "prog_h1": "<em>Program</em> kursu",
+    "prog_lead": "14 spotkań, środy, 19:00–21:00 (czas rumuński), przez ZOOM: godzina wykładu i godzina dyskusji. Struktura jest tą, którą zaproponowano dla kursu.",
+    "prog_expand": "Rozwiń wszystko",
+    "prog_cal_all": "📅 Dodaj cały kurs do kalendarza",
+    "prog_filter_ph": "Szukaj tematu (np. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Przeszukaj program",
+    "prog_session_page": "Strona spotkania →",
+    "prog_cal": "📅 Kalendarz",
+    "prog_note": "Godziny podano według czasu rumuńskiego (EET/EEST). Link ZOOM do każdego wykładu jest wysyłany e-mailem przyjętym osobom.",
+    "s_crumb": "Spotkanie {n}",
+    "s_lead": "{label}, 19:00–21:00 · online przez ZOOM",
+    "fact_date": "Data",
+    "fact_time": "Godzina (Rumunia)",
+    "fact_format": "Formuła",
+    "fact_place": "Miejsce",
+    "s_format_v": "1 godz. wykładu + 1 godz. dyskusji",
+    "s_place_v": "Online, ZOOM",
+    "s_cd_label": "Do tego spotkania",
+    "s_cd_done": "Spotkanie się rozpoczęło lub zakończyło",
+    "s_about": "O czym będziemy mówić",
+    "s_topics": "Z tematów plakatu",
+    "s_add_cal": "📅 Dodaj do kalendarza",
+    "s_enroll": "Zapisz się na kurs",
+    "s_note": "Link ZOOM do spotkania jest wysyłany e-mailem przyjętym uczestnikom. Udział jest bezpłatny; dyplom można otrzymać przy nie więcej niż trzech nieobecnościach.",
+    "s_all": "Wszystkie spotkania",
+    "about_h1": "O <em>kursie</em>",
+    "about_lead": "ASFAN – Stowarzyszenie Badania Niezidentyfikowanych Zjawisk Lotniczo-Kosmicznych – zaprasza na kurs „Wprowadzenie do ufologii” (czwarta edycja).",
+    "about_invite": "Zaproszenie",
+    "about_p1": "Kurs obejmuje podstawy dotyczące niezidentyfikowanych zjawisk lotniczo-kosmicznych: najnowsze wydarzenia polityczne i wojskowe, dezinformację, uprowadzenia, powiązania folklorystyczne, religijne i paranormalne, szamanów, próby wyjaśnienia, metodologię badań, fałszywe UFO, organizacje międzynarodowe w tej dziedzinie i inne zagadnienia.",
+    "about_p2": "Kurs odbywa się przez ZOOM, zazwyczaj co dwa tygodnie w środy od 19:00 do 21:00, z godziną wykładu i godziną dyskusji, w okresie od 18 listopada 2026 do 26 maja 2027, z pominięciem świąt państwowych i sesji egzaminacyjnych.",
+    "about_p3": "Udział jest bezpłatny, a po zakończeniu kursu uczestnicy z nie więcej niż trzema nieobecnościami mogą poprosić o dyplom.",
+    "about_p4": "Liczba miejsc jest ograniczona. Zapisz się, wysyłając e-mail na adres <a href=\"mailto:{MAIL}\">{MAIL}</a> do 17 listopada 2026. Przyjęte osoby (zazwyczaj według kolejności zgłoszeń) otrzymają e-mailem link ZOOM do każdego wykładu.",
+    "about_btn_enroll": "Zapisz się",
+    "about_btn_program": "Program",
+    "posters_h": "Plakaty kursu",
+    "posters_sub": "kliknij, aby powiększyć",
+    "posters_note": "Oryginalne plakaty są w języku rumuńskim.",
+    "poster_moai_alt": "Plakat – wersja Moai",
+    "poster_anzi_alt": "Plakat – wersja Anzi",
+    "poster_moai": "Wersja Moai",
+    "poster_anzi": "Wersja Anzi",
+    "brief_h": "W skrócie",
+    "f_period": "Okres",
+    "f_period_v": "18 lis 2026 – 26 maj 2027",
+    "f_day": "Dzień i godzina",
+    "f_day_v": "Środy, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 godz. + 1 godz. dyskusji",
+    "f_cost": "Koszt",
+    "f_cost_v": "Bezpłatnie",
+    "f_diploma": "Dyplom",
+    "f_diploma_v": "Maks. 3 nieobecności",
+    "f_seats": "Miejsca",
+    "f_seats_v": "Ograniczone",
+    "f_deadline": "Termin zapisów",
+    "f_deadline_v": "17 listopada 2026",
+    "f_sessions": "Spotkania",
+    "faq_h": "Najczęściej zadawane pytania",
+    "enr_h1": "<em>Zapisy</em> na kurs",
+    "enr_lead": "Udział bezpłatny · liczba miejsc ograniczona · termin: <b>17 listopada 2026</b>. Przyjęte osoby (zazwyczaj według kolejności zgłoszeń) otrzymają link ZOOM e-mailem.",
+    "enr_cd_label": "Do zakończenia zapisów",
+    "enr_cd_done": "Termin zapisów (17 listopada 2026) minął. Nadal możesz napisać do organizatorów.",
+    "enr_form_h": "Formularz",
+    "enr_note1": "Wypełnienie formularza przygotowuje w Twojej aplikacji pocztowej e-mail do organizatorów; nadal musisz go wysłać. Twoje dane nie są zapisywane na tej stronie.",
+    "enr_name": "Imię i nazwisko *",
+    "enr_email": "Adres e-mail do linków ZOOM *",
+    "enr_loc": "Miejscowość (opcjonalnie)",
+    "enr_motiv": "Kilka słów o Twoim zainteresowaniu (opcjonalnie)",
+    "enr_send": "✉️ Wyślij",
+    "enr_copy": "Skopiuj treść e-maila",
+    "enr_note2": "Naciśnij „Wyślij”: otworzy się Twoja aplikacja pocztowa z już wypełnionym adresatem, tematem i treścią. Pozostaje tylko wysłać wiadomość. E-mail jest napisany po rumuńsku, dla organizatorów.",
+    "enr_ok": "Jeśli aplikacja pocztowa się nie otworzyła, naciśnij „Skopiuj treść e-maila” i wyślij ją na adres {MAIL}.",
+    "enr_direct_h": "Bezpośrednio e-mailem",
+    "enr_write": "Napisz na",
+    "enr_copy_addr": "Skopiuj adres",
+    "enr_cond_h": "Warunki",
+    "enr_cond": "Udział bezpłatny|Ograniczona liczba miejsc|Dyplom na życzenie, przy nie więcej niż trzech nieobecnościach|Spotkania w środy, 19:00–21:00, przez ZOOM",
+    "qr_h1": "Kody <em>QR</em>",
+    "qr_lead": "Do plakatów, postów i materiałów drukowanych. Kody można pobrać jako PNG (duży) lub SVG (wektorowy, do druku).",
+    "qr_print": "🖨️ Drukuj stronę",
+    "qr_note": "Pierwszy kod prowadzi do {SITE}/, drugi do {ASFAN}.",
+    "qr_course_h": "Strona kursu",
+    "qr_course_p": "Zeskanuj, aby zobaczyć program, szczegóły i zapisy.",
+    "qr_asfan_h": "Strona ASFAN",
+    "qr_asfan_p": "Stowarzyszenie Badania Niezidentyfikowanych Zjawisk Lotniczo-Kosmicznych.",
+    "qr_copy": "Skopiuj link",
+    "qr_alt": "Kod QR dla {url}",
+    "ics_summary": "Kurs ASFAN – Wprowadzenie do ufologii ({n}/14)",
+    "ics_desc": "Godzina wykładu, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: {url}",
+    "ics_loc": "Online, przez ZOOM",
+    "ics_alarm": "Kurs ASFAN rozpoczyna się za godzinę",
+    "ics_cal": "Kurs ASFAN – Wprowadzenie do ufologii",
+    "lang_notice": "Uwaga: kurs jest prowadzony w języku rumuńskim. Ta strona jest przetłumaczona wyłącznie w celach informacyjnych.",
+    "faq_lang_q": "W jakim języku odbywa się kurs?",
+    "faq_lang_a": "Kurs odbywa się w języku rumuńskim (wykłady i dyskusje). Ta strona jest przetłumaczona na 27 języków wyłącznie w celach informacyjnych.",
+    "f_lang": "Język kursu",
+    "f_lang_v": "Rumuński",
+    "share_h": "Udostępnij kurs",
+    "share_native": "Udostępnij…",
+    "share_copy": "Skopiuj link",
+    "share_via": "Udostępnij na {net}",
+    "share_text": "Bezpłatny kurs online „Wprowadzenie do ufologii” (ASFAN), 18 listopada 2026 – 26 maja 2027, przez ZOOM (po rumuńsku)",
+    "inv_h": "ZAPROSZENIE",
+    "inv_lead": "ASFAN zaprasza do udziału w kursie zatytułowanym",
+    "inv_title": "WPROWADZENIE DO UFOLOGII",
+    "inv_sign": "Koordynator kursu, prezes ASFAN",
+    "plan_h": "Wprowadzenie do ufologii",
+    "plan_sub": "Kurs ASFAN, listopad 2026 – maj 2027",
+    "plan_kind": "proponowana struktura",
+    "plan_cal": "📅 Dodaj cały kurs do kalendarza",
+    "enr_btn": "✉️ Zapisz się e-mailem",
+    "enr_hint": "Otworzy się Twoja aplikacja pocztowa z już wypełnionym adresatem, tematem i wiadomością; dopisz swoje imię i nazwisko i wyślij. E-mail jest po rumuńsku, dla organizatorów.",
+    "nav_top": "Do góry",
+    "nav_inv": "Zaproszenie",
+    "plan_ics": "Kalendarz",
+    "tz_note": "Godziny podano według czasu rumuńskiego. W Londynie: 17:00–19:00; w Paryżu/Berlinie: 18:00–20:00.",
+    "enr_gmail": "Otwórz w Gmailu",
+    "enr_copy_msg": "Skopiuj wiadomość",
+    "enr_alt": "Nie masz aplikacji pocztowej?",
+    "og_alt": "Plakat kursu „Wprowadzenie do ufologii” – UFO, posąg moai i portret Dana D. Farcașa",
+    "prog_none": "Żaden temat nie odpowiada Twojemu wyszukiwaniu.",
+    "over_note": "Kurs się zakończył. Dziękujemy wszystkim uczestnikom! Wiadomości i kolejna edycja: www.asfanufo.ro",
+    "foot_priv": "Prywatność: ta strona nie używa plików cookie, analityki ani śledzenia i nie zbiera danych. Zapisy odbywają się za pomocą Twojego własnego e-maila, wysłanego bezpośrednio do organizatorów."
+  },
+  "js": {
+    "copied": "Skopiowano ✓",
+    "copy_manual": "Skopiuj ręcznie",
+    "copy_fail": "Nie udało się skopiować",
+    "expand": "Rozwiń wszystko",
+    "collapse": "Zwiń wszystko",
+    "course_over": "Kurs się zakończył. Dziękujemy wszystkim uczestnikom!",
+    "course_starts": "Kurs rozpoczyna się – {label}",
+    "next_session": "Następne spotkanie ({n}/14) – {label}",
+    "started": "Spotkanie się rozpoczęło!",
+    "u_d": "dni",
+    "u_h": "godz.",
+    "u_m": "min",
+    "u_s": "s",
+    "copy_to": "Do",
+    "copy_subject": "Temat",
+    "copy_label": "Skopiuj treść e-maila",
+    "mail_ok": "Gotowe"
+  },
+  "faq": [
+    [
+      "Ile kosztuje udział?",
+      "Udział jest bezpłatny."
+    ],
+    [
+      "Jak otrzymam link ZOOM?",
+      "Przyjęte osoby otrzymują e-mailem link ZOOM do każdego wykładu."
+    ],
+    [
+      "Jak się zapisać?",
+      "Wysyłając e-mail na adres {MAIL} do 17 listopada 2026. Możesz też skorzystać z formularza na stronie zapisów, który przygotuje e-mail za Ciebie."
+    ],
+    [
+      "W jakiej kolejności przyjmowani są uczestnicy?",
+      "Liczba miejsc jest ograniczona; przyjęte osoby są zazwyczaj wybierane według kolejności zgłoszeń."
+    ],
+    [
+      "Czy mogę otrzymać dyplom?",
+      "Tak. Po zakończeniu kursu uczestnicy z nie więcej niż trzema nieobecnościami mogą poprosić o dyplom."
+    ],
+    [
+      "Ile trwa spotkanie i kiedy się odbywa?",
+      "W środy, między 19:00 a 21:00: godzina wykładu i godzina dyskusji. Spotkania odbywają się zazwyczaj co dwa tygodnie, z pominięciem świąt państwowych i sesji egzaminacyjnych."
+    ],
+    [
+      "Jakie tematy są omawiane?",
+      "Najnowsze wydarzenia polityczne i wojskowe, dezinformacja, uprowadzenia, powiązania folklorystyczne, religijne i paranormalne, szamani, próby wyjaśnienia, metodologia badań, fałszywe UFO, organizacje międzynarodowe w tej dziedzinie i inne."
+    ]
+  ],
+  "topics": [
+    [
+      "Niezidentyfikowane zjawiska lotniczo-kosmiczne (UFO/UAP)",
+      "Co wiemy, a co pozostaje tajemnicą?"
+    ],
+    [
+      "Najnowsze wydarzenia polityczne i wojskowe",
+      "Obecny kontekst, tajne projekty, dokumenty."
+    ],
+    [
+      "Dezinformacja i fałszywe UFO",
+      "Jak je rozpoznawać?"
+    ],
+    [
+      "Uprowadzenia i dziwne doświadczenia",
+      "Przypadki, świadectwa, interpretacje."
+    ],
+    [
+      "Powiązania folklorystyczne i historyczne",
+      "Od legend do współczesnych przypadków."
+    ],
+    [
+      "Powiązania religijne, paranormalne i szamańskie",
+      "Wierzenia, tradycje, doświadczenia."
+    ],
+    [
+      "Próby wyjaśnienia",
+      "Hipotezy naukowe, teorie alternatywne."
+    ],
+    [
+      "Metodologia badań",
+      "Jak analizujemy przypadek?"
+    ],
+    [
+      "Organizacje międzynarodowe w tej dziedzinie",
+      "Kto zajmuje się tym zjawiskiem na świecie?"
+    ],
+    [
+      "Słynne i niedawne przypadki",
+      "Analiza i krytyczna dyskusja."
+    ],
+    [
+      "Fałszywe tropy i manipulacje",
+      "Odróżnianie rzeczywistości od dezinformacji."
+    ],
+    [
+      "UFO w kulturze",
+      "W nauce, sztuce, filmie i społeczeństwie."
+    ],
+    [
+      "Implikacje na przyszłość",
+      "Czego uczy nas to zjawisko?"
+    ],
+    [
+      "Otwarta dyskusja i wnioski",
+      "Twoje pytania są ważne."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Podstawy: niezidentyfikowane zjawiska lotniczo-kosmiczne/anomalne (UAP/UFO)",
+      "text": "Niezidentyfikowane zjawiska lotniczo-kosmiczne/anomalne (UAP/UFO), podstawy: powietrzne, podwodne, kosmiczne, transmedialne. Obserwacje dzienne, nocne i radarowe. Cechy, lądowania. Agresywne UFO.",
+      "chips": [
+        "Powietrzne, podwodne, kosmiczne, transmedialne",
+        "Obserwacje dzienne, nocne, radarowe",
+        "Cechy, lądowania",
+        "Agresywne UFO"
+      ]
+    },
+    {
+      "title": "Historia polityczno-wojskowa 1942–2017",
+      "text": "Historia polityczno-wojskowa 1942–2017, powiązania nuklearne, katastrofy, konflikty, projekty, Blue Book, Hynek, regulacje. Tajność, dezinformacja, tabu, wyśmiewanie, współudział mediów, mitologia UFO. Także w Rosji, Wielkiej Brytanii, Francji, Ameryce Południowej itd.",
+      "chips": [
+        "Powiązania nuklearne",
+        "Katastrofy, konflikty, projekty",
+        "Blue Book, Hynek, regulacje",
+        "Tajność, dezinformacja, tabu, wyśmiewanie",
+        "Współudział mediów, mitologia UFO",
+        "Rosja, Wielka Brytania, Francja, Ameryka Południowa"
+      ]
+    },
+    {
+      "title": "Po 2017 roku: Kongres, Pentagon, NASA, AARO",
+      "text": "Po 2017 roku: Kongres, Pentagon, NASA, AARO itd. Inicjatywy prywatne. Czy amerykański przemysł wojskowy wykorzystywał szczątki UFO? Rosja, Chiny i ICER, inne stowarzyszenia. Oficjalne struktury zajmujące się UFO. Najnowsze odtajnienia.",
+      "chips": [
+        "Kongres, Pentagon, NASA, AARO",
+        "Inicjatywy prywatne",
+        "Szczątki UFO w amerykańskim przemyśle wojskowym?",
+        "Rosja, Chiny, ICER, inne stowarzyszenia",
+        "Oficjalne struktury zajmujące się UFO",
+        "Najnowsze odtajnienia"
+      ]
+    },
+    {
+      "title": "Bliskie spotkania 3. i 4. stopnia",
+      "text": "Bliskie spotkania 3. i 4. stopnia. Kontakty, kontaktowcy, uprowadzenia, scenariusz, eksperymenty genetyczne, indoktrynacja, cechy szczególne, dowody, uprowadzenia bez powrotu. Hopkins, Mack itd. Okaleczenia, kryptozoologia, rezerwaty?",
+      "chips": [
+        "Kontakty, kontaktowcy",
+        "Uprowadzenia, scenariusz, eksperymenty genetyczne",
+        "Indoktrynacja, cechy szczególne, dowody",
+        "Uprowadzenia bez powrotu",
+        "Hopkins, Mack",
+        "Okaleczenia, kryptozoologia, rezerwaty?"
+      ]
+    },
+    {
+      "title": "Starożytna historia zjawiska",
+      "text": "Starożytna historia zjawiska, powiązania folklorystyczne, iele (wróżkopodobne istoty żeńskie z rumuńskiego folkloru), krasnoludy, Magonia, kręgi magiczne i kręgi zbożowe, Vallée.",
+      "chips": [
+        "Powiązania folklorystyczne",
+        "Iele (wróżki), krasnoludy",
+        "Magonia",
+        "Kręgi magiczne i kręgi zbożowe",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Związek z paranormalnością",
+      "text": "Związek z paranormalnością. Technika CRV (Controlled Remote Viewing, kontrolowane widzenie na odległość), channeling, Akasha, reinkarnacje? Aspekty duchowe, podróże ducha, szamani, techniki, Mack.",
+      "chips": [
+        "CRV, widzenie na odległość",
+        "Channeling, Akasha",
+        "Reinkarnacje?",
+        "Aspekty duchowe, podróże ducha",
+        "Szamani, techniki",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Wybitne przypadki rumuńskie",
+      "text": "Wybitne przypadki rumuńskie. Historia, ufolodzy, stowarzyszenia, czasopisma.",
+      "chips": [
+        "Historia",
+        "Ufolodzy",
+        "Stowarzyszenia",
+        "Czasopisma"
+      ]
+    },
+    {
+      "title": "Powiązania religijne",
+      "text": "Powiązania religijne, sekty, święte objawienia, UFO w Biblii? Niebiańskie uprowadzenia, eksperymenty genetyczne, satanistyczne? Watykan, Vallée.",
+      "chips": [
+        "Sekty, święte objawienia",
+        "UFO w Biblii?",
+        "Niebiańskie uprowadzenia",
+        "Eksperymenty genetyczne, satanistyczne?",
+        "Watykan",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Starożytne cywilizacje",
+      "text": "Starożytne cywilizacje, Silurianie, Atlantyda, Nibiru, Anunnaki, Plejadianie, reptilianie. Paleoastronautyka, OOPArty, budowle cyklopowe, mumie.",
+      "chips": [
+        "Silurianie, Atlantyda",
+        "Nibiru, Anunnaki",
+        "Plejadianie, reptilianie",
+        "Paleoastronautyka, OOPArty",
+        "Budowle cyklopowe, mumie"
+      ]
+    },
+    {
+      "title": "Możliwe wyjaśnienia",
+      "text": "Możliwe wyjaśnienia: podróżnicy w czasie? Intraterrestrianie? Itd. Dwie hipotezy pozaziemskie, hipercywilizacje, warunki, samozagłada, nieingerencja. Hipnoza kulturowa, ograniczenia, możliwe konsekwencje.",
+      "chips": [
+        "Podróżnicy w czasie? Intraterrestrianie?",
+        "Dwie hipotezy pozaziemskie",
+        "Hipercywilizacje, samozagłada, nieingerencja",
+        "Hipnoza kulturowa, ograniczenia, konsekwencje"
+      ]
+    },
+    {
+      "title": "Próby ujawnienia",
+      "text": "Próby ujawnienia. Odtajnienia. Czy dojdzie do kontaktu? Jak będzie wyglądał? Na jakich warunkach? Obecne podejście do ujawnienia: wojskowi, badacze, ludzie religijni, szeroka publiczność.",
+      "chips": [
+        "Odtajnienia",
+        "Czy dojdzie do kontaktu? Jak będzie wyglądał?",
+        "Postawy wobec ujawnienia: wojskowi, badacze, ludzie religijni, szeroka publiczność"
+      ]
+    },
+    {
+      "title": "Więcej przypadków rumuńskich i otwarte prezentacje",
+      "text": "Więcej przypadków rumuńskich. Otwarte prezentacje. Filmy, fotografie itd.",
+      "chips": [
+        "Więcej przypadków rumuńskich",
+        "Otwarte prezentacje",
+        "Filmy, fotografie"
+      ]
+    },
+    {
+      "title": "Metodologia badań i fałszywe UFO",
+      "text": "Metodologia, jak badamy przypadki UAP, zasoby ASFAN (baza danych, archiwum danych itd.). Jak rozpoznać/odróżnić UFO, fałszywe UFO, samoloty, satelity, fotografie i filmy, fałszerstwa.",
+      "chips": [
+        "Jak badamy przypadki UAP",
+        "Zasoby ASFAN (baza danych, archiwum danych)",
+        "Fałszywe UFO: samoloty, satelity",
+        "Fotografie, filmy, fałszerstwa"
+      ]
+    },
+    {
+      "title": "Wnioski, pytania i dyskusja końcowa",
+      "text": "Wnioski, pytania i dyskusja końcowa.",
+      "chips": [
+        "Wnioski",
+        "Pytania",
+        "Dyskusja końcowa"
+      ]
+    }
+  ]
+}

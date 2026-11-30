@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (4/14)
+DESCRIPTION:Blízká setkání 3. a 4. druhu\n\nBlízká setkání 3. a 4. 
+ druhu. Kontakty\, kontaktéři\, únosy\, scénář\, genetické pokusy\, 
+ indoktrinace\, zvláštní charakteristiky\, důkazy\, únosy bez návratu
+ . Hopkins\, Mack atd. Mutilace\, kryptozoologie\, výhrady?\n\nHodina pře
+ dnášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\nPod
+ robnosti: https://curs.asfan.online/cs/#s4
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

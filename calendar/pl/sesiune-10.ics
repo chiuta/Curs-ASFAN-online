@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (10/14)
+DESCRIPTION:Możliwe wyjaśnienia\n\nMożliwe wyjaśnienia: podróżnicy w 
+ czasie? Intraterrestrianie? Itd. Dwie hipotezy pozaziemskie\, hipercywiliz
+ acje\, warunki\, samozagłada\, nieingerencja. Hipnoza kulturowa\, ogranic
+ zenia\, możliwe konsekwencje.\n\nGodzina wykładu\, godzina dyskusji. Prz
+ yjęte osoby otrzymują link ZOOM e-mailem.\nSzczegóły: https://curs.asf
+ an.online/pl/#s10
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

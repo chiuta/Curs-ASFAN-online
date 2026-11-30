@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso de ASFAN – Enkonduko en ufologion
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-eo@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Kurso de ASFAN – Enkonduko en ufologion (6/14)
+DESCRIPTION:La ligo kun la paranormalaĵo\n\nLa ligo kun la paranormalaĵo.
+  La tekniko CRV (Controlled Remote Viewing\, kontrolita fora vidado)\, kan
+ aligo\, Akaŝo\, reenkarniĝoj? Spiritaj aspektoj\, vojaĝoj de la spirito
+ \, ŝamanoj\, teknikoj\, Mack.\n\nUnu horo da prezentado\, unu horo da dis
+ kuto. La akceptitoj ricevas la ZOOM-ligilon per retpoŝto.\nDetaloj: https
+ ://curs.asfan.online/eo/#s6
+LOCATION:Rete\, per ZOOM
+URL:https://curs.asfan.online/eo/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:La kurso de ASFAN komenciĝas post unu horo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

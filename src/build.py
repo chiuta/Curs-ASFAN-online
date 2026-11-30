@@ -13,7 +13,7 @@ SIMPLE = os.environ.get("SIMPLE") == "1"   # fără titluri/etichete derivate: d
 SITE = "https://curs.asfan.online"
 ASFAN = "https://www.asfanufo.ro"
 MAIL = "adrian.urzica@gmail.com"
-LANGS = ["ro", "en", "fr", "it", "es", "pt", "de", "hu"]
+LANGS = ["ro", "en", "fr", "it", "es", "pt", "de", "hu", "uk", "rmy", "tr", "crh", "ru", "sr", "sk", "bg", "hr", "el", "yi", "cs", "pl", "hy", "rue", "sq", "mk", "eo", "la"]
 DATA = {l: json.load(open(f"{ROOT}/i18n/{l}.json", encoding="utf-8")) for l in LANGS}
 os.makedirs(OUT + "/calendar", exist_ok=True)
 os.makedirs(OUT + "/assets", exist_ok=True)
@@ -120,7 +120,7 @@ def head(title, desc, page, path, extra=""):
     langlinks = "".join(f'<li><a lang="{l}" hreflang="{l}" data-lang-link="{l}" href="{lang_href(l, path)}"{" aria-current=\"true\"" if l == CODE else ""}>{E(DATA[l]["meta"]["name"])}</a></li>' for l in LANGS)
     navl = "".join(f'    <a class="lnk" data-sec="{h}" data-k="{k}" href="#{h}">{T(k)}</a>\n' for h, k in NAV)
     return f'''<!DOCTYPE html>
-<html lang="{LD["meta"]["html_lang"]}" data-theme="moai">
+<html lang="{LD["meta"]["html_lang"]}"{' dir="rtl"' if CODE=="yi" else ""} data-theme="moai">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -423,7 +423,7 @@ for CODE in LANGS:
     olds.update({f"sesiune-{i}.html": f"#s{i}" for i in range(1, 15)})
     for fn, anc in olds.items():
         write(fn, f'''<!DOCTYPE html>
-<html lang="{LD["meta"]["html_lang"]}"><head><meta charset="utf-8"><title>{E(UI["title_index"])}</title><meta name="robots" content="noindex">
+<html lang="{LD["meta"]["html_lang"]}"{' dir="rtl"' if CODE=="yi" else ""}><head><meta charset="utf-8"><title>{E(UI["title_index"])}</title><meta name="robots" content="noindex">
 <link rel="canonical" href="{base}"><meta http-equiv="refresh" content="0;url={base}{anc}">
 <script>location.replace("{base}{anc}")</script></head>
 <body><p><a href="{base}{anc}">{E(UI["title_index"])}</a></p></body></html>

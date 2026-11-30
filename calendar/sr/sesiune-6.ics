@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (6/14)
+DESCRIPTION:Веза са паранормалним\n\nВеза са па
+ ранормалним. Техника CRV (Controlled Remote Viewing – 
+ контролисано даљинско виђење)\, ченелинг
+ \, Акаша\, реинкарнације? Духовни аспекти\
+ , путовања духа\, шамани\, технике\, Мек.\n\n
+ Један сат излагања\, један сат дискусије.
+  Примљени полазници ZOOM везу добијају име
+ јлом.\nДетаљи: https://curs.asfan.online/sr/#s6
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

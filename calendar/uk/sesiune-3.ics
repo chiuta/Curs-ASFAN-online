@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (3/14)
+DESCRIPTION:Після 2017 року: Конгрес\, Пентагон\, N
+ ASA\, AARO\n\nПісля 2017 року: Конгрес\, Пентагон\
+ , NASA\, AARO тощо. Приватні ініціативи. Чи вик
+ ористовувала американська військова пр
+ омисловість уламки НЛО? Росія\, Китай та I
+ CER\, інші асоціації. Офіційні структури з 
+ вивчення НЛО. Найновіші розсекречення.\n\
+ nОдна година викладу\, одна година обгово
+ рення. Прийняті учасники отримують поси
+ лання ZOOM електронною поштою.\nПодробиці: 
+ https://curs.asfan.online/uk/#s3
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

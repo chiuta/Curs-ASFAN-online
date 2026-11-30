@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (1/14)
+DESCRIPTION:Elementa: phaenomena aerospatialia/anomala non identificata (UA
+ P/UFO)\n\nPhaenomena aerospatialia/anomala non identificata (UAP/UFO)\, el
+ ementa: aeria\, subaquanea\, e spatio exteriore\, transmedia. Visa diurna\
+ , nocturna et radar. Notae\, appulsus. UFO aggressiva.\n\nUna hora exposit
+ ionis\, una hora disputationis. Admissi nexum ZOOM per epistulam electroni
+ cam accipiunt.\nSingula: https://curs.asfan.online/la/#s1
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

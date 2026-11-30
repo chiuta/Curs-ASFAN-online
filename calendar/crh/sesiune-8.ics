@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (8/14)
+DESCRIPTION:Dinî bağlantılar\n\nDinî bağlantılar\, mezheplar\, mukadd
+ es körünişler\, Incilde UFO’lar? Semaviy qaçırmalar\, genetik tecri
+ beler\, şeytaniy? Vatikan\, Vallée.\n\nBir saat maruza\, bir saat muzake
+ re. Qabul etilgenler ZOOM bağlantısını e-poçta ile alırlar.\nTafsil
+ ât: https://curs.asfan.online/crh/#s8
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

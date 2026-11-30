@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (11/14)
+DESCRIPTION:Açıklama girişimleri\n\nGerçeklerin açıklanması girişim
+ leri. Gizliliğin kaldırılması. Temas olacak mı? Nasıl görünecek? H
+ angi koşullarda? Açıklamaya yönelik güncel tutum: askerler\, araştı
+ rmacılar\, dindarlar\, geniş kamuoyu.\n\nBir saat sunum\, bir saat tart
+ ışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyrınt
+ ılar: https://curs.asfan.online/tr/#s11
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Введение в уфологию
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-ru@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс ASFAN – Введение в уфологию (4/14)
+DESCRIPTION:Контакты третьего–четвёртого род
+ а\n\nКонтакты третьего–четвёртого рода. 
+ Контакты\, контактёры\, похищения\, сцена
+ рий\, генетические эксперименты\, внушен
+ ие\, особые характеристики\, доказательс
+ тва\, похищения без возвращения. Хопкинс\
+ , Мак и др. Мутиляции\, криптозоология\, ре
+ зервации?\n\nОдин час доклада\, один час об
+ суждения. Принятые участники получают с
+ сылку ZOOM по электронной почте.\nПодробно
+ сти: https://curs.asfan.online/ru/#s4
+LOCATION:Онлайн\, в ZOOM
+URL:https://curs.asfan.online/ru/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN начнётся через один час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

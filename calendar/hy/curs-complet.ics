@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN դասընթաց – Ներածություն ուֆոլ
+ ոգիայի
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (1/14)
+DESCRIPTION:Հիմունքներ. չբացահայտված օդատիեզե
+ րական/անոմալ երևույթներ (ՉՕԵ/ՈՒՕՕ)\n\nՉբաց
+ ահայտված օդատիեզերական/անոմալ երևույթն
+ եր (ՉՕԵ/ՈՒՕՕ)\, հիմունքներ. օդային\, ստորջր
+ յա\, արտաքին տիեզերքի\, տրանսմիջավայրայի
+ ն: Ցերեկային\, գիշերային և ռադարային դիտա
+ րկումներ: Բնութագրեր\, վայրէջքներ: Ագրես
+ իվ ՈՒՕՕ-ներ:\n\nՄեկ ժամ զեկուցում\, մեկ ժամ 
+ քննարկում: Ընդունվածները ZOOM հղումը ստան
+ ում են էլ. փոստով:\nՄանրամասներ՝ https://curs.asf
+ an.online/hy/#s1
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (2/14)
+DESCRIPTION:Քաղաքական-ռազմական պատմություն 1942
+ –2017\n\nՔաղաքական-ռազմական պատմություն 1942
+ –2017\, միջուկային կապեր\, կործանումներ\, հ
+ ակամարտություններ\, ծրագրեր\, «Կապույտ գ
+ իրք»\, Հայնեկ\, կանոնակարգեր: Գաղտնիությո
+ ւն\, ապատեղեկատվություն\, տաբու\, ծաղր\, լր
+ ատվամիջոցների մեղսակցություն\, ՈՒՕՕ-ներ
+ ի առասպելաբանություն: Նաև Ռուսաստանում\,
+  Բրիտանիայում\, Ֆրանսիայում\, Հարավային Ա
+ մերիկայում և այլուր:\n\nՄեկ ժամ զեկուցում\
+ , մեկ ժամ քննարկում: Ընդունվածները ZOOM հղո
+ ւմը ստանում են էլ. փոստով:\nՄանրամասներ՝ h
+ ttps://curs.asfan.online/hy/#s2
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (3/14)
+DESCRIPTION:2017-ից հետո. Կոնգրես\, Պենտագոն\, NASA\, 
+ AARO\n\n2017-ից հետո. Կոնգրես\, Պենտագոն\, NASA\, AAR
+ O և այլն: Մասնավոր նախաձեռնություններ: Ար
+ դյո՞ք ամերիկյան ռազմական արդյունաբերու
+ թյունն օգտագործել է ՈՒՕՕ-ների բեկորներ: 
+ Ռուսաստան\, Չինաստան և ICER\, այլ ասոցիացիա
+ ներ: Պաշտոնական ՈՒՕՕ կառույցներ: Վերջին 
+ գաղտնազերծումները:\n\nՄեկ ժամ զեկուցում\, 
+ մեկ ժամ քննարկում: Ընդունվածները ZOOM հղու
+ մը ստանում են էլ. փոստով:\nՄանրամասներ՝ htt
+ ps://curs.asfan.online/hy/#s3
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (4/14)
+DESCRIPTION:3-րդ–4-րդ տեսակի մերձեցումներ\n\n3-րդ
+ –4-րդ տեսակի մերձեցումներ: Շփումներ\, կոն
+ տակտյորներ\, առևանգումներ\, սցենար\, գենե
+ տիկ փորձեր\, ուղեղի մշակում\, առանձնահատո
+ ւկ բնութագրեր\, ապացույցներ\, առևանգումն
+ եր առանց վերադարձի: Հոփկինս\, Մակ և այլք: 
+ Մարմնի խեղումներ\, կրիպտոզոլոգիա\, վերապ
+ ահումնե՞ր:\n\nՄեկ ժամ զեկուցում\, մեկ ժամ ք
+ ննարկում: Ընդունվածները ZOOM հղումը ստանո
+ ւմ են էլ. փոստով:\nՄանրամասներ՝ https://curs.asfan
+ .online/hy/#s4
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (5/14)
+DESCRIPTION:Երևույթի հնագույն պատմությունը\n\n
+ Երևույթի հնագույն պատմությունը\, բանահյ
+ ուսական կապեր\, իելեները (ռումինական բան
+ ահյուսության փերիանման կանացի էակներ)\, 
+ թզուկները\, Մագոնիա\, կախարդական շրջանակ
+ ներ և հասկերի շրջանակներ\, Վալե:\n\nՄեկ ժամ
+  զեկուցում\, մեկ ժամ քննարկում: Ընդունված
+ ները ZOOM հղումը ստանում են էլ. փոստով:\nՄան
+ րամասներ՝ https://curs.asfan.online/hy/#s5
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (6/14)
+DESCRIPTION:Կապը պարագիտականի հետ\n\nԿապը պարագ
+ իտականի հետ: CRV (վերահսկվող հեռակա դիտարկ
+ ում) տեխնիկան\, չենելինգ\, Ակաշա\, ռեինկառ
+ նացիաննե՞ր: Հոգևոր կողմեր\, հոգու ճամփոր
+ դություններ\, շամաններ\, տեխնիկաներ\, Մակ:
+ \n\nՄեկ ժամ զեկուցում\, մեկ ժամ քննարկում: 
+ Ընդունվածները ZOOM հղումը ստանում են էլ. փ
+ ոստով:\nՄանրամասներ՝ https://curs.asfan.online/hy/#s6
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (7/14)
+DESCRIPTION:Ռումինական ուշագրավ դեպքեր\n\nՌում
+ ինական ուշագրավ դեպքեր: Պատմություն\, ու
+ ֆոլոգներ\, ասոցիացիաներ\, ամսագրեր:\n\nՄեկ 
+ ժամ զեկուցում\, մեկ ժամ քննարկում: Ընդուն
+ վածները ZOOM հղումը ստանում են էլ. փոստով:\n
+ Մանրամասներ՝ https://curs.asfan.online/hy/#s7
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (8/14)
+DESCRIPTION:Կրոնական կապեր\n\nԿրոնական կապեր\, ա
+ ղանդներ\, սուրբ հայտնություններ\, ՈՒՕՕ-նե
+ ր Աստվածաշնչո՞ւմ: Երկնային առևանգումներ
+ \, գենետիկ փորձեր\, սատանայակա՞ն: Վատիկան\
+ , Վալե:\n\nՄեկ ժամ զեկուցում\, մեկ ժամ քննար
+ կում: Ընդունվածները ZOOM հղումը ստանում են
+  էլ. փոստով:\nՄանրամասներ՝ https://curs.asfan.online/h
+ y/#s8
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (9/14)
+DESCRIPTION:Հին քաղաքակրթություններ\n\nՀին քաղ
+ աքակրթություններ\, սիլուրյաններ\, Ատլանտ
+ իդա\, Նիբիրու\, Անունակիներ\, պլեադացիներ\
+ , սողուններ: Պալեոաստրոնավտիկա\, OOPArts\, կի
+ կլոպյան կառույցներ\, մումիաներ:\n\nՄեկ ժամ
+  զեկուցում\, մեկ ժամ քննարկում: Ընդունված
+ ները ZOOM հղումը ստանում են էլ. փոստով:\nՄան
+ րամասներ՝ https://curs.asfan.online/hy/#s9
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (10/14)
+DESCRIPTION:Հնարավոր բացատրություններ\n\nՀնարա
+ վոր բացատրություններ. ժամանակի ճամփորդն
+ ե՞ր: Ներերկրայիննե՞ր: Եվ այլն: Երկու արտա
+ երկրային վարկած\, գերքաղաքակրթություննե
+ ր\, պայմաններ\, ինքնաոչնչացում\, չմիջամտո
+ ւթյուն: Մշակութային հիպնոս\, սահմաններ\, 
+ հնարավոր հետևանքներ:\n\nՄեկ ժամ զեկուցում
+ \, մեկ ժամ քննարկում: Ընդունվածները ZOOM հղ
+ ումը ստանում են էլ. փոստով:\nՄանրամասներ՝
+  https://curs.asfan.online/hy/#s10
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (11/14)
+DESCRIPTION:Բացահայտման փորձեր\n\nԲացահայտման 
+ փորձեր: Գաղտնազերծումներ: Կլինի՞ շփում: 
+ Ինչպիսի՞ն կլինի այն: Ի՞նչ պայմաններում: 
+ Բացահայտման նկատմամբ ներկայիս վերաբերմ
+ ունքը՝ զինվորականներ\, հետազոտողներ\, հա
+ վատացյալներ\, լայն հանրություն:\n\nՄեկ ժամ
+  զեկուցում\, մեկ ժամ քննարկում: Ընդունված
+ ները ZOOM հղումը ստանում են էլ. փոստով:\nՄան
+ րամասներ՝ https://curs.asfan.online/hy/#s11
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (12/14)
+DESCRIPTION:Ավելի շատ ռումինական դեպքեր և բաց 
+ ելույթներ\n\nԱվելի շատ ռումինական դեպքեր:
+  Բաց ելույթներ: Ֆիլմեր\, լուսանկարներ և ա
+ յլն:\n\nՄեկ ժամ զեկուցում\, մեկ ժամ քննարկո
+ ւմ: Ընդունվածները ZOOM հղումը ստանում են է
+ լ. փոստով:\nՄանրամասներ՝ https://curs.asfan.online/hy/#
+ s12
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (13/14)
+DESCRIPTION:Հետաքննության մեթոդաբանություն և 
+ կեղծ ՈՒՕՕ-ներ\n\nՄեթոդաբանություն\, ինչպե
+ ս ենք հետաքննում ՉՕԵ դեպքերը\, ASFAN-ի ռեսու
+ րսներ (տվյալների բազա\, տվյալների արխիվ և
+  այլն): Ինչպես ճանաչել/տարբերել ՈՒՕՕ-ն\, կ
+ եղծ ՈՒՕՕ-ներ\, օդանավեր\, արբանյակներ\, լո
+ ւսանկարներ և ֆիլմեր\, կեղծիքներ:\n\nՄեկ ժա
+ մ զեկուցում\, մեկ ժամ քննարկում: Ընդունվա
+ ծները ZOOM հղումը ստանում են էլ. փոստով:\nՄա
+ նրամասներ՝ https://curs.asfan.online/hy/#s13
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-hy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:ASFAN դասընթաց – Ներածություն ուֆոլոգ
+ իայի (14/14)
+DESCRIPTION:Եզրակացություններ\, հարցեր և եզրափ
+ ակիչ քննարկում\n\nԵզրակացություններ\, հար
+ ցեր և եզրափակիչ քննարկում:\n\nՄեկ ժամ զեկո
+ ւցում\, մեկ ժամ քննարկում: Ընդունվածները 
+ ZOOM հղումը ստանում են էլ. փոստով:\nՄանրամա
+ սներ՝ https://curs.asfan.online/hy/#s14
+LOCATION:Առցանց\, ZOOM-ով
+URL:https://curs.asfan.online/hy/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN դասընթացը սկսվում է մեկ ժամից
+END:VALARM
+END:VEVENT
+END:VCALENDAR

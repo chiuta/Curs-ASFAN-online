@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Введение в уфологию
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-ru@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Курс ASFAN – Введение в уфологию (5/14)
+DESCRIPTION:Древняя история явления\n\nДревняя 
+ история явления\, фольклорные связи\, «iele
+ » (сказочные женские существа румынског
+ о фольклора)\, карлики\, Магония\, магичес
+ кие круги и круги на полях\, Валле.\n\nОдин 
+ час доклада\, один час обсуждения. Принят
+ ые участники получают ссылку ZOOM по элект
+ ронной почте.\nПодробности: https://curs.asfan.onlin
+ e/ru/#s5
+LOCATION:Онлайн\, в ZOOM
+URL:https://curs.asfan.online/ru/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN начнётся через один час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

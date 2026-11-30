@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (11/14)
+DESCRIPTION:Aqiqatnı açmağa cehtler\n\nAqiqatnı açmağa cehtler. Gizli
+ likten çıqarmalar. Temas olacaqmı? Nasıl körüngey? Qaysı şartlarda
+ ? Aqiqatnı açuvğa bugünki munasebet: areketliler\, teşkerüvciler\, d
+ inî insanlar\, keniş cemiyet.\n\nBir saat maruza\, bir saat muzakere. Qa
+ bul etilgenler ZOOM bağlantısını e-poçta ile alırlar.\nTafsilât: ht
+ tps://curs.asfan.online/crh/#s11
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

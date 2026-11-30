@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (12/14)
+DESCRIPTION:Daha fazla Rumen vakası ve açık sunumlar\n\nDaha fazla Rumen
+  vakası. Açık sunumlar. Filmler\, fotoğraflar vb.\n\nBir saat sunum\, 
+ bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile al
+ ır.\nAyrıntılar: https://curs.asfan.online/tr/#s12
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

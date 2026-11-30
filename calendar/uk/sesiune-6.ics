@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфології
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-uk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Курс ASFAN – Вступ до уфології (6/14)
+DESCRIPTION:Звʼязок з паранормальним\n\nЗвʼязо
+ к з паранормальним. Техніка CRV (Controlled Remote 
+ Viewing – контрольоване віддалене бачення)\
+ , ченнелінг\, Акаша\, реінкарнації? Духовн
+ і аспекти\, подорожі духу\, шамани\, техні
+ ки\, Мак.\n\nОдна година викладу\, одна годи
+ на обговорення. Прийняті учасники отрим
+ ують посилання ZOOM електронною поштою.\nП
+ одробиці: https://curs.asfan.online/uk/#s6
+LOCATION:Онлайн\, через ZOOM
+URL:https://curs.asfan.online/uk/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN починається через годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

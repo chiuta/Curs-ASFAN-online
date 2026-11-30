@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SQ
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kursi i ASFAN – Hyrje në ufologji
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-sq@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Kursi i ASFAN – Hyrje në ufologji (6/14)
+DESCRIPTION:Lidhja me paranormalen\n\nLidhja me paranormalen. Teknika CRV (
+ Controlled Remote Viewing\, shikim në distancë i kontrolluar)\, kanalizi
+ mi\, Akasha\, rishpirtëzimet? Aspektet shpirtërore\, udhëtimet e shpirt
+ it\, shamanët\, teknikat\, Mack.\n\nNjë orë prezantim\, një orë disku
+ tim. Të pranuarit marrin lidhjen ZOOM me e-mail.\nDetaje: https://curs.as
+ fan.online/sq/#s6
+LOCATION:Në internet\, përmes ZOOM
+URL:https://curs.asfan.online/sq/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kursi i ASFAN fillon pas një ore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

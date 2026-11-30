@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (11/14)
+DESCRIPTION:Próby ujawnienia\n\nPróby ujawnienia. Odtajnienia. Czy dojdzi
+ e do kontaktu? Jak będzie wyglądał? Na jakich warunkach? Obecne podejś
+ cie do ujawnienia: wojskowi\, badacze\, ludzie religijni\, szeroka publicz
+ ność.\n\nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują
+  link ZOOM e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s11
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

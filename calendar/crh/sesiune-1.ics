@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (1/14)
+DESCRIPTION:Esaslar: añlaşılmağan aerokosmik/anomal hadiseler (UAP/UFO)
+ \n\nAñlaşılmağan aerokosmik/anomal hadiseler (UAP/UFO)\, esaslar: ava\
+ , suv altı\, kosmos\, trans-ortam. Künlik\, gecelik ve radar körünüş
+ leri. Hasiyetler\, qonuşlar. Taarruzcı UFO’lar.\n\nBir saat maruza\, b
+ ir saat muzakere. Qabul etilgenler ZOOM bağlantısını e-poçta ile alı
+ rlar.\nTafsilât: https://curs.asfan.online/crh/#s1
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

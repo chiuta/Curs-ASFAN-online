@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (1/14)
+DESCRIPTION:Základy: neidentifikované aerokosmické/anomální jevy (UAP/
+ UFO)\n\nNeidentifikované aerokosmické/anomální jevy (UAP/UFO)\, zákla
+ dy: vzdušné\, podmořské\, kosmické\, transmediální. Pozorování ve
+  dne\, v noci a na radaru. Charakteristiky\, přistání. Agresivní UFO.\
+ n\nHodina přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM 
+ e-mailem.\nPodrobnosti: https://curs.asfan.online/cs/#s1
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (2/14)
+DESCRIPTION:Politicko-vojenské dějiny 1942–2017\n\nPoliticko-vojenské 
+ dějiny 1942–2017\, jaderné souvislosti\, havárie\, konflikty\, projek
+ ty\, Blue Book\, Hynek\, předpisy. Utajování\, dezinformace\, tabu\, ze
+ směšňování\, spoluúčast médií\, mytologie UFO. Také v Rusku\, Br
+ itánii\, Francii\, Jižní Americe atd.\n\nHodina přednášky\, hodina d
+ iskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://c
+ urs.asfan.online/cs/#s2
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (3/14)
+DESCRIPTION:Po roce 2017: Kongres\, Pentagon\, NASA\, AARO\n\nPo roce 2017:
+  Kongres\, Pentagon\, NASA\, AARO atd. Soukromé iniciativy. Využil ameri
+ cký vojenský průmysl trosky UFO? Rusko\, Čína a ICER\, další asocia
+ ce. Oficiální struktury pro UFO. Nejnovější odtajnění.\n\nHodina p
+ řednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\n
+ Podrobnosti: https://curs.asfan.online/cs/#s3
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (4/14)
+DESCRIPTION:Blízká setkání 3. a 4. druhu\n\nBlízká setkání 3. a 4. 
+ druhu. Kontakty\, kontaktéři\, únosy\, scénář\, genetické pokusy\, 
+ indoktrinace\, zvláštní charakteristiky\, důkazy\, únosy bez návratu
+ . Hopkins\, Mack atd. Mutilace\, kryptozoologie\, výhrady?\n\nHodina pře
+ dnášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\nPod
+ robnosti: https://curs.asfan.online/cs/#s4
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (5/14)
+DESCRIPTION:Dávná historie jevu\n\nDávná historie jevu\, folklorní sou
+ vislosti\, iele (vílám podobné ženské bytosti rumunského folklóru)\
+ , trpaslíci\, Magonie\, magické kruhy a obilné kruhy\, Vallée.\n\nHodi
+ na přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-maile
+ m.\nPodrobnosti: https://curs.asfan.online/cs/#s5
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (6/14)
+DESCRIPTION:Souvislost s paranormálním\n\nSouvislost s paranormálním. T
+ echnika CRV (řízené dálkové vidění)\, channeling\, akáša\, reinka
+ rnace? Duchovní aspekty\, cesty ducha\, šamani\, techniky\, Mack.\n\nHod
+ ina přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mail
+ em.\nPodrobnosti: https://curs.asfan.online/cs/#s6
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (7/14)
+DESCRIPTION:Pozoruhodné rumunské případy\n\nPozoruhodné rumunské př
+ ípady. Historie\, ufologové\, asociace\, časopisy.\n\nHodina přednáš
+ ky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\nPodrobnos
+ ti: https://curs.asfan.online/cs/#s7
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (8/14)
+DESCRIPTION:Náboženské souvislosti\n\nNáboženské souvislosti\, sekty\
+ , svatá zjevení\, UFO v Bibli? Nebeské únosy\, genetické pokusy\, sat
+ anské? Vatikán\, Vallée.\n\nHodina přednášky\, hodina diskuse. Přij
+ atí obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.onl
+ ine/cs/#s8
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (9/14)
+DESCRIPTION:Dávné civilizace\n\nDávné civilizace\, Siluriáni\, Atlanti
+ da\, Nibiru\, Anunnaki\, Plejáďané\, reptiliáni. Paleoastronautika\, O
+ OPArty\, kyklopské stavby\, mumie.\n\nHodina přednášky\, hodina diskus
+ e. Přijatí obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.a
+ sfan.online/cs/#s9
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (10/14)
+DESCRIPTION:Možná vysvětlení\n\nMožná vysvětlení: cestovatelé v č
+ ase? Intraterestrové? Atd. Dvě mimozemské hypotézy\, hypercivilizace\,
+  podmínky\, sebezničení\, nezasahování. Kulturní hypnóza\, meze\, m
+ ožné důsledky.\n\nHodina přednášky\, hodina diskuse. Přijatí obdr
+ ží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.online/cs/#s
+ 10
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (11/14)
+DESCRIPTION:Pokusy o odhalení pravdy\n\nPokusy o odhalení pravdy (disclos
+ ure). Odtajnění. Dojde ke kontaktu? Jak bude vypadat? Za jakých podmín
+ ek? Současný postoj k odhalení: vojáci\, výzkumníci\, věřící\, 
+ široká veřejnost.\n\nHodina přednášky\, hodina diskuse. Přijatí ob
+ drží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.online/cs/
+ #s11
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (12/14)
+DESCRIPTION:Další rumunské případy a otevřené prezentace\n\nDalší 
+ rumunské případy. Otevřené prezentace. Filmy\, fotografie atd.\n\nHod
+ ina přednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mail
+ em.\nPodrobnosti: https://curs.asfan.online/cs/#s12
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (13/14)
+DESCRIPTION:Metodologie šetření a falešná UFO\n\nMetodologie\, jak še
+ tříme případy UAP\, zdroje ASFAN (databáze\, datový archiv atd.). Ja
+ k rozpoznat/odlišit UFO\, falešná UFO\, letadla\, satelity\, fotografie
+  a filmy\, falzifikáty.\n\nHodina přednášky\, hodina diskuse. Přijat
+ í obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.onlin
+ e/cs/#s13
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (14/14)
+DESCRIPTION:Závěry\, otázky a závěrečná diskuse\n\nZávěry\, otázk
+ y a závěrečná diskuse.\n\nHodina přednášky\, hodina diskuse. Přija
+ tí obdrží odkaz na ZOOM e-mailem.\nPodrobnosti: https://curs.asfan.onli
+ ne/cs/#s14
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

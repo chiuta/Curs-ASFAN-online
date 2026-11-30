@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (14/14)
+DESCRIPTION:Закључци\, питања и завршна дискус
+ ија\n\nЗакључци\, питања и завршна дискуси
+ ја.\n\nЈедан сат излагања\, један сат диску
+ сије. Примљени полазници ZOOM везу добијај
+ у имејлом.\nДетаљи: https://curs.asfan.online/sr/#s14
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (3/14)
+DESCRIPTION:Nakon 2017.: Kongres\, Pentagon\, NASA\, AARO\n\nNakon 2017.: K
+ ongres\, Pentagon\, NASA\, AARO itd. Privatne inicijative. Je li američka
+  vojna industrija koristila krhotine NLO-a? Rusija\, Kina i ICER\, druge u
+ druge. Službene NLO strukture. Najnovije deklasifikacije.\n\nJedan sat iz
+ laganja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.
+ \nPojedinosti: https://curs.asfan.online/hr/#s3
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "tr",
+    "name": "Türkçe",
+    "html_lang": "tr",
+    "locale": "tr_TR"
+  },
+  "dates": {
+    "months": [
+      "",
+      "Ocak",
+      "Şubat",
+      "Mart",
+      "Nisan",
+      "Mayıs",
+      "Haziran",
+      "Temmuz",
+      "Ağustos",
+      "Eylül",
+      "Ekim",
+      "Kasım",
+      "Aralık"
+    ],
+    "mon3": [
+      "",
+      "Oca",
+      "Şub",
+      "Mar",
+      "Nis",
+      "May",
+      "Haz",
+      "Tem",
+      "Ağu",
+      "Eyl",
+      "Eki",
+      "Kas",
+      "Ara"
+    ],
+    "wd": [
+      "Pazartesi",
+      "Salı",
+      "Çarşamba",
+      "Perşembe",
+      "Cuma",
+      "Cumartesi",
+      "Pazar"
+    ],
+    "fmt_long": "{d} {month} {y} {wd}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Ana sayfa",
+    "nav_program": "Program",
+    "nav_about": "Kurs hakkında",
+    "nav_enroll": "Kayıt",
+    "nav_qr": "QR kodu",
+    "nav_afise": "Afişler",
+    "afis_h": "Kurs afişleri",
+    "afis_lead": "“Ufolojiye Giriş” kursunun afişinin iki versiyonu. Bunları indirebilir ve başkalarını davet etmek için kullanabilirsiniz.",
+    "afis_a": "Versiyon 1 – “Aynı gökyüzü. Daha çok yanıt.”",
+    "afis_b": "Versiyon 2 – “Gerçek sorular. Olası dünyalar.”",
+    "afis_a_alt": "Kurs afişi, versiyon 1: Machu Picchu, yukarıda bir UFO ve koordinatör Dan D. Farcaș’ın portresi",
+    "afis_b_alt": "Kurs afişi, versiyon 2: bir moai heykeli, Dünya’nın üzerinde bir UFO ve koordinatör Dan D. Farcaș’ın portresi",
+    "afis_dl": "Afişi indir (JPG)",
+    "afis_open": "Tam boyutta aç",
+    "brand_small": "Kurs: Ufolojiye Giriş",
+    "brand_aria": "ASFAN – Kurs: Ufolojiye Giriş, ana sayfa",
+    "menu_btn": "Menü ☰",
+    "nav_aria": "Ana gezinme",
+    "theme_aria": "Bir tema seçin",
+    "skip": "İçeriğe geç",
+    "lang_aria": "Dil seçin",
+    "crumb_home": "Ana sayfa",
+    "title_index": "Ufolojiye Giriş – ASFAN kursu, dördüncü dönem",
+    "desc_index": "ZOOM üzerinden ücretsiz çevrimiçi kurs, 18 Kasım 2026 – 26 Mayıs 2027, çarşambaları 19:00–21:00 (Romanya saati). Kimliği belirsiz hava-uzay olayları üzerine 14 konu. Koordinatör: Dan D. Farcaș. Kurs Rumence verilir.",
+    "ld_name": "Ufolojiye Giriş (dördüncü dönem)",
+    "ld_desc": "Kimliği belirsiz hava-uzay olayları üzerine ücretsiz çevrimiçi kurs.",
+    "title_program": "Kurs programı – Ufolojiye Giriş · ASFAN",
+    "desc_program": "ASFAN’ın “Ufolojiye Giriş” kursunun (dördüncü dönem) 14 oturumu, 18 Kasım 2026 – 26 Mayıs 2027, çarşambaları 19:00–21:00, ZOOM üzerinden.",
+    "title_about": "Kurs hakkında – Ufolojiye Giriş (dördüncü dönem) · ASFAN",
+    "desc_about": "Kursun nasıl işlediği, kimin koordine ettiği, diploma koşulları, sınırlı kontenjan ve sık sorulan sorular.",
+    "title_enroll": "Kurs kaydı – Ufolojiye Giriş · ASFAN",
+    "desc_enroll": "{MAIL} adresine e-posta göndererek 17 Kasım 2026’ya kadar kaydolun. Katılım ücretsiz, kontenjan sınırlı.",
+    "title_qr": "QR kodu – curs.asfan.online · ASFAN",
+    "desc_qr": "Kurs sitesi (curs.asfan.online) ve www.asfanufo.ro için yazdırmaya hazır QR kodları.",
+    "title_session": "{n}. oturum: {title}",
+    "desc_session": "{label}, 19:00–21:00, ZOOM üzerinden çevrimiçi. {text}",
+    "hero_sub": "Giriş:",
+    "hero_main": "UFOLOJİ",
+    "hero_h1_pre": "Giriş: ",
+    "hero_h1_post": " – ASFAN kursu, dördüncü dönem",
+    "hero_curs": "ASFAN kursu",
+    "hero_serie": "(dördüncü dönem)",
+    "hero_date": "Kasım 2026 – Mayıs 2027",
+    "hero_line": "Dünyanın gizemlerinde, ufkun ötesine bir yolculuk.",
+    "hero_tags": "UFO/UAP|İNSANLAR|FİKİRLER|KANITLAR|AÇIKLAMALAR",
+    "cta_enroll": "Ücretsiz kaydol",
+    "cta_program": "Programı gör",
+    "mini_tags": "BİLİM|TARİH|KÜLTÜR|İNSANLAR|SORULAR|GELECEK",
+    "hand_l": "Bilim<br>Tarih<br>Kültür<br>İnsanlar<br>Sorular<br>Gelecek",
+    "hand_r": "Gizemler.<br>İnsanlar.<br>Fikirler.<br>Ufkun ötesi.",
+    "logo_alt": "ASFAN Romanya",
+    "motto": "Keşfediyoruz<br>Öğreniyoruz<br>Paylaşıyoruz",
+    "about_assoc": "Kimliği Belirsiz Hava-Uzay Olaylarını İnceleme Derneği",
+    "coord_role1": "Kurs koordinatörü",
+    "coord_role2": "ASFAN Başkanı",
+    "cd_start": "Kurs başlıyor – {label}, 19:00 (Romanya saati)",
+    "cd_done": "Oturum başladı!",
+    "card_when": "Ne zaman?",
+    "card_when_v": "18 Kasım 2026 –<br>26 Mayıs 2027",
+    "card_when_n": "Genellikle iki haftada bir,<br>çarşamba günleri<br>(resmi tatiller<br>ve öğrenci sınav dönemleri hariç)",
+    "card_time": "Saat?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(bir saat sunum,<br>bir saat tartışma)",
+    "card_where": "Nerede?",
+    "card_where_v": "Çevrimiçi<br>ZOOM üzerinden",
+    "card_who": "Kimler için?",
+    "card_who_v": "Olağandışı olaylara, bilime, tarihe, kültüre ve dünyanın gizemlerine ilgi duyan herkes.",
+    "h_study": "Neler çalışacağız?",
+    "h_study_sub": "<span class=\"oval\">UFO/UAP</span>’tan insanlığın büyük sorularına.",
+    "box_free_t": "Ücretsiz katılım",
+    "box_free_p": "Katılım ücretsizdir; kurs sonunda en fazla üç devamsızlığı olan katılımcılar diploma talep edebilir.",
+    "box_seats_t": "Sınırlı kontenjan",
+    "box_seats_p": "Kontenjan sınırlıdır. Kabul edilenlere her konuşmanın ZOOM bağlantısı e-posta ile gönderilecektir.",
+    "box_enroll_t": "Kayıt",
+    "box_enroll_p": "Şu adrese e-posta göndererek kaydolun:<br><a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>son tarih: <b>17 Kasım 2026</b>.<br>Kabul edilenlere,<br>genellikle başvuru sırasına göre, haber verilecektir.",
+    "foot_tag_b": "ASFAN – Birlikte bilgiye doğru.",
+    "foot_tag_s": "MERAK · BİLGİ · TOPLULUK · DAHA PARLAK BİR GELECEK",
+    "foot_hand": "Gerçek sorular.<br>Olası dünyalar.",
+    "foot_hand2": "Aynı gökyüzü.<br>Daha çok yanıt.",
+    "foot_qr_aria": "QR kodları – curs.asfan.online",
+    "foot_qr_alt": "curs.asfan.online QR kodu",
+    "lb_aria": "Büyütülmüş afiş",
+    "lb_dl": "Afişi indir",
+    "lb_close": "Kapat ✕",
+    "lb_alt": "Kurs afişi",
+    "prog_h1": "Kurs <em>programı</em>",
+    "prog_lead": "14 oturum, çarşambaları, 19:00–21:00 (Romanya saati), ZOOM üzerinden: bir saat sunum ve bir saat tartışma. Yapı, kurs için önerilen yapıdır.",
+    "prog_expand": "Tümünü aç",
+    "prog_cal_all": "📅 Tüm kursu takviminize ekleyin",
+    "prog_filter_ph": "Bir konu arayın (ör. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Programda ara",
+    "prog_session_page": "Oturum sayfası →",
+    "prog_cal": "📅 Takvim",
+    "prog_note": "Saatler Romanya saatiyle verilmiştir (EET/EEST). Her konuşmanın ZOOM bağlantısı kabul edilenlere e-posta ile gönderilir.",
+    "s_crumb": "{n}. oturum",
+    "s_lead": "{label}, 19:00–21:00 · ZOOM üzerinden çevrimiçi",
+    "fact_date": "Tarih",
+    "fact_time": "Saat (Romanya)",
+    "fact_format": "Biçim",
+    "fact_place": "Yer",
+    "s_format_v": "1 saat sunum + 1 saat tartışma",
+    "s_place_v": "Çevrimiçi, ZOOM",
+    "s_cd_label": "Bu oturuma kalan süre",
+    "s_cd_done": "Oturum başladı ya da sona erdi",
+    "s_about": "Neleri konuşacağız",
+    "s_topics": "Afişteki konulardan",
+    "s_add_cal": "📅 Takvime ekle",
+    "s_enroll": "Kursa kaydol",
+    "s_note": "Oturumun ZOOM bağlantısı kabul edilen katılımcılara e-posta ile gönderilir. Katılım ücretsizdir; en fazla üç devamsızlıkla diploma talep edilebilir.",
+    "s_all": "Tüm oturumlar",
+    "about_h1": "<em>Kurs</em> hakkında",
+    "about_lead": "ASFAN – Kimliği Belirsiz Hava-Uzay Olaylarını İnceleme Derneği – sizi “Ufolojiye Giriş” kursuna (dördüncü dönem) davet ediyor.",
+    "about_invite": "Davet",
+    "about_p1": "Kurs, kimliği belirsiz hava-uzay olaylarının temellerini kapsar: en son siyasi ve askeri gelişmeler, dezenformasyon, kaçırılmalar, folklorik, dinsel ve paranormal bağlantılar, şamanlar, açıklama girişimleri, araştırma yöntemi, sahte UFO’lar, alandaki uluslararası kuruluşlar ve daha fazlası.",
+    "about_p2": "Kurs ZOOM üzerinden, 18 Kasım 2026 ile 26 Mayıs 2027 arasında, resmi tatiller ve öğrenci sınav dönemleri hariç, genellikle iki haftada bir çarşamba günleri 19:00–21:00 saatleri arasında yapılır; bir saat sunum ve bir saat tartışma içerir.",
+    "about_p3": "Katılım ücretsizdir; kurs sonunda en fazla üç devamsızlığı olan katılımcılar diploma talep edebilir.",
+    "about_p4": "Kontenjan sınırlıdır. 17 Kasım 2026’ya kadar <a href=\"mailto:{MAIL}\">{MAIL}</a> adresine e-posta göndererek kaydolun. Kabul edilenler (genellikle başvuru sırasına göre) her konuşmanın ZOOM bağlantısını e-posta ile alacaktır.",
+    "about_btn_enroll": "Kaydol",
+    "about_btn_program": "Program",
+    "posters_h": "Kurs afişleri",
+    "posters_sub": "büyütmek için tıklayın",
+    "posters_note": "Orijinal afişler Rumcadır.",
+    "poster_moai_alt": "Afiş – Moai versiyonu",
+    "poster_anzi_alt": "Afiş – Anzi versiyonu",
+    "poster_moai": "Moai versiyonu",
+    "poster_anzi": "Anzi versiyonu",
+    "brief_h": "Kısaca",
+    "f_period": "Dönem",
+    "f_period_v": "18 Kas 2026 – 26 May 2027",
+    "f_day": "Gün ve saat",
+    "f_day_v": "Çarşambaları, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 saat + 1 saat tartışma",
+    "f_cost": "Ücret",
+    "f_cost_v": "Ücretsiz",
+    "f_diploma": "Diploma",
+    "f_diploma_v": "En fazla 3 devamsızlık",
+    "f_seats": "Kontenjan",
+    "f_seats_v": "Sınırlı",
+    "f_deadline": "Kayıt son tarihi",
+    "f_deadline_v": "17 Kasım 2026",
+    "f_sessions": "Oturumlar",
+    "faq_h": "Sık sorulan sorular",
+    "enr_h1": "Kurs <em>kaydı</em>",
+    "enr_lead": "Ücretsiz katılım · sınırlı kontenjan · son tarih: <b>17 Kasım 2026</b>. Kabul edilenler (genellikle başvuru sırasına göre) ZOOM bağlantısını e-posta ile alır.",
+    "enr_cd_label": "Kaydın kapanmasına kalan süre",
+    "enr_cd_done": "Kayıt son tarihi (17 Kasım 2026) geçti. Yine de organizatörlere yazabilirsiniz.",
+    "enr_form_h": "Form",
+    "enr_note1": "Formu doldurmak, e-posta uygulamanızda organizatörlere gidecek bir e-posta hazırlar; yine de göndermeniz gerekir. Verileriniz bu sitede saklanmaz.",
+    "enr_name": "Ad soyad *",
+    "enr_email": "ZOOM bağlantıları için e-posta *",
+    "enr_loc": "Kasaba veya şehir (isteğe bağlı)",
+    "enr_motiv": "İlginiz hakkında birkaç söz (isteğe bağlı)",
+    "enr_send": "✉️ Gönder",
+    "enr_copy": "E-posta metnini kopyala",
+    "enr_note2": "“Gönder”e basın: e-posta uygulamanız alıcı, konu ve metin önceden doldurulmuş olarak açılır. Geriye yalnızca iletiyi göndermek kalır. E-posta, organizatörler için Rumca yazılmıştır.",
+    "enr_ok": "E-posta uygulamanız açılmadıysa “E-posta metnini kopyala”ya basın ve {MAIL} adresine gönderin.",
+    "enr_direct_h": "Doğrudan e-posta ile",
+    "enr_write": "Yazın:",
+    "enr_copy_addr": "Adresi kopyala",
+    "enr_cond_h": "Koşullar",
+    "enr_cond": "Ücretsiz katılım|Sınırlı sayıda kontenjan|Talep üzerine diploma, en fazla üç devamsızlıkla|Oturumlar çarşambaları, 19:00–21:00, ZOOM üzerinden",
+    "qr_h1": "<em>QR</em> kodları",
+    "qr_lead": "Afişler, paylaşımlar ve basılı malzemeler için. Kodlar PNG (büyük) veya SVG (vektör, baskı için) olarak indirilebilir.",
+    "qr_print": "🖨️ Sayfayı yazdır",
+    "qr_note": "İlk kod {SITE}/ adresine, ikincisi {ASFAN} adresine gider.",
+    "qr_course_h": "Kurs sitesi",
+    "qr_course_p": "Program, ayrıntılar ve kayıt için tarayın.",
+    "qr_asfan_h": "ASFAN sitesi",
+    "qr_asfan_p": "Kimliği Belirsiz Hava-Uzay Olaylarını İnceleme Derneği.",
+    "qr_copy": "Bağlantıyı kopyala",
+    "qr_alt": "{url} için QR kodu",
+    "ics_summary": "ASFAN kursu – Ufolojiye Giriş ({n}/14)",
+    "ics_desc": "Bir saat sunum, bir saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\nAyrıntılar: {url}",
+    "ics_loc": "Çevrimiçi, ZOOM üzerinden",
+    "ics_alarm": "ASFAN kursu bir saat sonra başlıyor",
+    "ics_cal": "ASFAN kursu – Ufolojiye Giriş",
+    "lang_notice": "Lütfen dikkat: kurs Rumca verilmektedir. Bu site yalnızca bilgilendirme amacıyla çevrilmiştir.",
+    "faq_lang_q": "Kurs hangi dilde yapılıyor?",
+    "faq_lang_a": "Kurs Rumca yapılır (sunumlar ve tartışmalar). Bu site yalnızca bilgilendirme amacıyla 27 dile çevrilmiştir.",
+    "f_lang": "Kurs dili",
+    "f_lang_v": "Rumca",
+    "share_h": "Kursu paylaşın",
+    "share_native": "Paylaş…",
+    "share_copy": "Bağlantıyı kopyala",
+    "share_via": "{net} üzerinde paylaş",
+    "share_text": "Ücretsiz çevrimiçi kurs “Ufolojiye Giriş” (ASFAN), 18 Kas 2026 – 26 May 2027, ZOOM üzerinden (Rumca verilir)",
+    "inv_h": "DAVET",
+    "inv_lead": "ASFAN sizi şu başlıklı bir kursa katılmaya davet ediyor:",
+    "inv_title": "UFOLOJİYE GİRİŞ",
+    "inv_sign": "Kurs koordinatörü, ASFAN başkanı",
+    "plan_h": "Ufolojiye Giriş",
+    "plan_sub": "ASFAN kursu, Kas 2026 – May 2027",
+    "plan_kind": "önerilen yapı",
+    "plan_cal": "📅 Tüm kursu takviminize ekleyin",
+    "enr_btn": "✉️ E-posta ile kaydol",
+    "enr_hint": "E-posta uygulamanız alıcı, konu ve ileti önceden doldurulmuş olarak açılır; adınızı ekleyip gönderin. E-posta, organizatörler için Rumcadır.",
+    "nav_top": "Yukarı",
+    "nav_inv": "Davet",
+    "plan_ics": "Takvim",
+    "tz_note": "Saatler Romanya saatiyle verilmiştir. Londra’da: 17:00–19:00; Paris/Berlin’de: 18:00–20:00.",
+    "enr_gmail": "Gmail’de aç",
+    "enr_copy_msg": "İletiyi kopyala",
+    "enr_alt": "E-posta uygulaması yok mu?",
+    "og_alt": "“Ufolojiye Giriş” kursunun afişi – UFO, Moai heykeli ve Dan D. Farcaș’ın portresi",
+    "prog_none": "Aramanızla eşleşen konu yok.",
+    "over_note": "Kurs sona erdi. Tüm katılımcılara teşekkürler! Haberler ve sonraki dönem: www.asfanufo.ro",
+    "foot_priv": "Gizlilik: bu site çerez, analiz ya da izleme kullanmaz ve veri toplamaz. Kayıt, doğrudan organizatörlere gönderilen kendi e-postanızla yapılır."
+  },
+  "js": {
+    "copied": "Kopyalandı ✓",
+    "copy_manual": "Elle kopyalayın",
+    "copy_fail": "Kopyalanamadı",
+    "expand": "Tümünü aç",
+    "collapse": "Tümünü kapat",
+    "course_over": "Kurs sona erdi. Tüm katılımcılara teşekkürler!",
+    "course_starts": "Kurs başlıyor – {label}",
+    "next_session": "Sonraki oturum ({n}/14) – {label}",
+    "started": "Oturum başladı!",
+    "u_d": "gün",
+    "u_h": "saat",
+    "u_m": "dk",
+    "u_s": "sn",
+    "copy_to": "Kime",
+    "copy_subject": "Konu",
+    "copy_label": "E-posta metnini kopyala",
+    "mail_ok": "Tamam"
+  },
+  "faq": [
+    [
+      "Katılmak ne kadar tutuyor?",
+      "Katılım ücretsizdir."
+    ],
+    [
+      "ZOOM bağlantısını nasıl alırım?",
+      "Kabul edilenler her konuşmanın ZOOM bağlantısını e-posta ile alır."
+    ],
+    [
+      "Nasıl kaydolurum?",
+      "17 Kasım 2026’ya kadar {MAIL} adresine e-posta göndererek. E-postayı sizin için hazırlayan kayıt sayfasındaki formu da kullanabilirsiniz."
+    ],
+    [
+      "Katılımcılar hangi sırayla kabul edilir?",
+      "Kontenjan sınırlıdır; kabul edilenler genellikle başvuru sırasına göre seçilir."
+    ],
+    [
+      "Diploma alabilir miyim?",
+      "Evet. Kurs sonunda en fazla üç devamsızlığı olan katılımcılar diploma talep edebilir."
+    ],
+    [
+      "Bir oturum ne kadar sürer ve ne zaman yapılır?",
+      "Çarşambaları, 19:00 ile 21:00 arasında: bir saat sunum ve bir saat tartışma. Oturumlar genellikle iki haftada bir yapılır; resmi tatiller ve öğrenci sınav dönemleri hariç tutulur."
+    ],
+    [
+      "Hangi konular işleniyor?",
+      "En son siyasi ve askeri gelişmeler, dezenformasyon, kaçırılmalar, folklorik, dinsel ve paranormal bağlantılar, şamanlar, açıklama girişimleri, araştırma yöntemi, sahte UFO’lar, alandaki uluslararası kuruluşlar ve daha fazlası."
+    ]
+  ],
+  "topics": [
+    [
+      "Kimliği belirsiz hava-uzay olayları (UFO/UAP)",
+      "Ne biliyoruz, neyin gizemi sürüyor?"
+    ],
+    [
+      "En son siyasi ve askeri gelişmeler",
+      "Güncel bağlam, gizli projeler, belgeler."
+    ],
+    [
+      "Dezenformasyon ve sahte UFO’lar",
+      "Onları nasıl fark ederiz?"
+    ],
+    [
+      "Kaçırılmalar ve tuhaf deneyimler",
+      "Vakalar, tanıklıklar, yorumlar."
+    ],
+    [
+      "Folklorik ve tarihsel bağlantılar",
+      "Efsanelerden modern vakalara."
+    ],
+    [
+      "Dinsel, paranormal ve şamanik bağlantılar",
+      "İnançlar, gelenekler, deneyimler."
+    ],
+    [
+      "Açıklama girişimleri",
+      "Bilimsel hipotezler, alternatif kuramlar."
+    ],
+    [
+      "Araştırma yöntemi",
+      "Bir vakayı nasıl analiz ederiz?"
+    ],
+    [
+      "Alandaki uluslararası kuruluşlar",
+      "Dünyada olguyla kimler ilgileniyor?"
+    ],
+    [
+      "Ünlü ve yakın tarihli vakalar",
+      "Analiz ve eleştirel tartışma."
+    ],
+    [
+      "Yanlış izler ve manipülasyon",
+      "Gerçeği dezenformasyondan ayırmak."
+    ],
+    [
+      "Kültürde UFO’lar",
+      "Bilimde, sanatta, sinemada ve toplumda."
+    ],
+    [
+      "Gelecek için çıkarımlar",
+      "Bu olgudan ne öğreniyoruz?"
+    ],
+    [
+      "Açık tartışma ve sonuçlar",
+      "Sorularınız önemli."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Temeller: kimliği belirsiz hava-uzay/anomali olayları (UAP/UFO)",
+      "text": "Kimliği belirsiz hava-uzay/anomali olayları (UAP/UFO), temeller: havada, su altında, uzayda, ortamlar arası. Gündüz, gece ve radar gözlemleri. Özellikler, inişler. Saldırgan UFO’lar.",
+      "chips": [
+        "Havada, su altında, uzayda, ortamlar arası",
+        "Gündüz, gece, radar gözlemleri",
+        "Özellikler, inişler",
+        "Saldırgan UFO’lar"
+      ]
+    },
+    {
+      "title": "Siyasi-askeri tarih 1942–2017",
+      "text": "Siyasi-askeri tarih 1942–2017, nükleer bağlantılar, düşmeler, çatışmalar, projeler, Blue Book, Hynek, düzenlemeler. Gizlilik, dezenformasyon, tabu, alay, medyanın suç ortaklığı, UFO mitolojisi. Rusya’da, Britanya’da, Fransa’da, Güney Amerika’da vb. da.",
+      "chips": [
+        "Nükleer bağlantılar",
+        "Düşmeler, çatışmalar, projeler",
+        "Blue Book, Hynek, düzenlemeler",
+        "Gizlilik, dezenformasyon, tabu, alay",
+        "Medyanın suç ortaklığı, UFO mitolojisi",
+        "Rusya, Britanya, Fransa, Güney Amerika"
+      ]
+    },
+    {
+      "title": "2017’den sonra: Kongre, Pentagon, NASA, AARO",
+      "text": "2017’den sonra: Kongre, Pentagon, NASA, AARO vb. Özel girişimler. Amerikan askeri sanayisi UFO enkazından yararlandı mı? Rusya, Çin ve ICER, diğer dernekler. Resmi UFO yapıları. En son gizlilik kaldırmaları.",
+      "chips": [
+        "Kongre, Pentagon, NASA, AARO",
+        "Özel girişimler",
+        "Amerikan askeri sanayisinde UFO enkazı mı?",
+        "Rusya, Çin, ICER, diğer dernekler",
+        "Resmi UFO yapıları",
+        "En son gizlilik kaldırmaları"
+      ]
+    },
+    {
+      "title": "3.–4. türden yakın karşılaşmalar",
+      "text": "3.–4. türden yakın karşılaşmalar. Temaslar, temaslılar, kaçırılmalar, senaryo, genetik deneyler, telkin, özel nitelikler, kanıtlar, dönüşü olmayan kaçırılmalar. Hopkins, Mack vb. Sakatlamalar, kriptozooloji, çekinceler?",
+      "chips": [
+        "Temaslar, temaslılar",
+        "Kaçırılmalar, senaryo, genetik deneyler",
+        "Telkin, özel nitelikler, kanıtlar",
+        "Dönüşü olmayan kaçırılmalar",
+        "Hopkins, Mack",
+        "Sakatlamalar, kriptozooloji, çekinceler?"
+      ]
+    },
+    {
+      "title": "Olgunun kadim tarihi",
+      "text": "Olgunun kadim tarihi, folklorik bağlantılar, iele (Rumen folklorunda peri benzeri dişi varlıklar), cüceler, Magonia, büyülü daireler ve ekin daireleri, Vallée.",
+      "chips": [
+        "Folklorik bağlantılar",
+        "Iele (periler), cüceler",
+        "Magonia",
+        "Büyülü daireler ve ekin daireleri",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Paranormalle bağlantı",
+      "text": "Paranormalle bağlantı. CRV (Kontrollü Uzaktan Görme) tekniği, kanal açma, Akaşa, reenkarnasyonlar? Ruhsal yönler, ruhun yolculukları, şamanlar, teknikler, Mack.",
+      "chips": [
+        "CRV uzaktan görme",
+        "Kanal açma, Akaşa",
+        "Reenkarnasyonlar?",
+        "Ruhsal yönler, ruhun yolculukları",
+        "Şamanlar, teknikler",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Dikkat çekici Rumen vakaları",
+      "text": "Dikkat çekici Rumen vakaları. Tarih, ufologlar, dernekler, dergiler.",
+      "chips": [
+        "Tarih",
+        "Ufologlar",
+        "Dernekler",
+        "Dergiler"
+      ]
+    },
+    {
+      "title": "Dinsel bağlantılar",
+      "text": "Dinsel bağlantılar, tarikatlar, kutsal görüntüler, İncil’de UFO’lar mı? Göksel kaçırılmalar, genetik deneyler, şeytani mi? Vatikan, Vallée.",
+      "chips": [
+        "Tarikatlar, kutsal görüntüler",
+        "İncil’de UFO’lar mı?",
+        "Göksel kaçırılmalar",
+        "Genetik deneyler, şeytani mi?",
+        "Vatikan",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Kadim uygarlıklar",
+      "text": "Kadim uygarlıklar, Silürler, Atlantis, Nibiru, Anunnakiler, Pleiadeliler, sürüngenimsiler. Paleoastronotik, OOPArt’lar, siklopik yapılar, mumyalar.",
+      "chips": [
+        "Silürler, Atlantis",
+        "Nibiru, Anunnakiler",
+        "Pleiadeliler, sürüngenimsiler",
+        "Paleoastronotik, OOPArt’lar",
+        "Siklopik yapılar, mumyalar"
+      ]
+    },
+    {
+      "title": "Olası açıklamalar",
+      "text": "Olası açıklamalar: zaman yolcuları mı? Dünya içi varlıklar mı? Vb. İki dünya dışı hipotezi, hiper-uygarlıklar, koşullar, kendi kendini yok etme, müdahale etmeme. Kültürel hipnoz, sınırlar, olası sonuçlar.",
+      "chips": [
+        "Zaman yolcuları mı? Dünya içi varlıklar mı?",
+        "İki dünya dışı hipotezi",
+        "Hiper-uygarlıklar, kendini yok etme, müdahale etmeme",
+        "Kültürel hipnoz, sınırlar, sonuçlar"
+      ]
+    },
+    {
+      "title": "Açıklama girişimleri",
+      "text": "Gerçeklerin açıklanması girişimleri. Gizliliğin kaldırılması. Temas olacak mı? Nasıl görünecek? Hangi koşullarda? Açıklamaya yönelik güncel tutum: askerler, araştırmacılar, dindarlar, geniş kamuoyu.",
+      "chips": [
+        "Gizliliğin kaldırılması",
+        "Temas olacak mı? Nasıl görünecek?",
+        "Açıklamaya yönelik tutumlar: askerler, araştırmacılar, dindarlar, geniş kamuoyu"
+      ]
+    },
+    {
+      "title": "Daha fazla Rumen vakası ve açık sunumlar",
+      "text": "Daha fazla Rumen vakası. Açık sunumlar. Filmler, fotoğraflar vb.",
+      "chips": [
+        "Daha fazla Rumen vakası",
+        "Açık sunumlar",
+        "Filmler, fotoğraflar"
+      ]
+    },
+    {
+      "title": "Araştırma yöntemi ve sahte UFO’lar",
+      "text": "Yöntem, UAP vakalarını nasıl araştırırız, ASFAN kaynakları (veri tabanı, veri arşivi vb.). Bir UFO’yu nasıl tanır/ayırt ederiz, sahte UFO’lar, uçaklar, uydular, fotoğraflar ve filmler, sahtekârlıklar.",
+      "chips": [
+        "UAP vakalarını nasıl araştırırız",
+        "ASFAN kaynakları (veri tabanı, veri arşivi)",
+        "Sahte UFO’lar: uçaklar, uydular",
+        "Fotoğraflar, filmler, sahtekârlıklar"
+      ]
+    },
+    {
+      "title": "Sonuçlar, sorular ve son tartışma",
+      "text": "Sonuçlar, sorular ve son tartışma.",
+      "chips": [
+        "Sonuçlar",
+        "Sorular",
+        "Son tartışma"
+      ]
+    }
+  ]
+}

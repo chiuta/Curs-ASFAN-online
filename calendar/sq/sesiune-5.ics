@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SQ
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kursi i ASFAN – Hyrje në ufologji
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-sq@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Kursi i ASFAN – Hyrje në ufologji (5/14)
+DESCRIPTION:Historia e lashtë e fenomenit\n\nHistoria e lashtë e fenomeni
+ t\, lidhjet folklorike\, ielet (qenie femërore si zana të folklorit rumu
+ n)\, xhuxhët\, Magonia\, rrathët magjikë dhe rrathët në të lashta\, 
+ Vallée.\n\nNjë orë prezantim\, një orë diskutim. Të pranuarit marrin
+  lidhjen ZOOM me e-mail.\nDetaje: https://curs.asfan.online/sq/#s5
+LOCATION:Në internet\, përmes ZOOM
+URL:https://curs.asfan.online/sq/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kursi i ASFAN fillon pas një ore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

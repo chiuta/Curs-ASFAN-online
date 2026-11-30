@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (4/14)
+DESCRIPTION:Bliskie spotkania 3. i 4. stopnia\n\nBliskie spotkania 3. i 4. 
+ stopnia. Kontakty\, kontaktowcy\, uprowadzenia\, scenariusz\, eksperymenty
+  genetyczne\, indoktrynacja\, cechy szczególne\, dowody\, uprowadzenia be
+ z powrotu. Hopkins\, Mack itd. Okaleczenia\, kryptozoologia\, rezerwaty?\n
+ \nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOO
+ M e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s4
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (5/14)
+DESCRIPTION:Древна историја појаве\n\nДревна ис
+ торија појаве\, фолклорне везе\, иеле (вил
+ овима сличана женска бића из румунског ф
+ олклора)\, патуљци\, Магонија\, магични кр
+ угови и кругови у житу\, Вале.\n\nЈедан сат 
+ излагања\, један сат дискусије. Примљени 
+ полазници ZOOM везу добијају имејлом.\nДет
+ аљи: https://curs.asfan.online/sr/#s5
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

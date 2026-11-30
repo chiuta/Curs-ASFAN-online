@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufológie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-sk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufológie (4/14)
+DESCRIPTION:Blízke stretnutia 3. a 4. stupňa\n\nBlízke stretnutia 3. a 4
+ . stupňa. Kontakty\, kontaktéri\, únosy\, scenár\, genetické pokusy\,
+  indoktrinácia\, osobitné charakteristiky\, dôkazy\, únosy bez návrat
+ u. Hopkins\, Mack atď. Mutilácie\, kryptozoológia\, rezervácie?\n\nJed
+ na hodina prednášky\, jedna hodina diskusie. Prijatí účastníci dosta
+ nú odkaz na ZOOM e-mailom.\nPodrobnosti: https://curs.asfan.online/sk/#s4
+LOCATION:Online\, cez ZOOM
+URL:https://curs.asfan.online/sk/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN sa začína o hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

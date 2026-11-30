@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (7/14)
+DESCRIPTION:Romaniyanıñ dikqatqa layıq vaqiaları\n\nRomaniyanıñ dikqa
+ tqa layıq vaqiaları. Tarih\, ufologlar\, cemiyetler\, mecmualar.\n\nBir 
+ saat maruza\, bir saat muzakere. Qabul etilgenler ZOOM bağlantısını e-
+ poçta ile alırlar.\nTafsilât: https://curs.asfan.online/crh/#s7
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

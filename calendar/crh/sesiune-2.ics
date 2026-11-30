@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (2/14)
+DESCRIPTION:Siyasiy-areketli tarih 1942–2017\n\nSiyasiy-areketli tarih 19
+ 42–2017\, yadro bağlantıları\, qazalar\, çatışmalar\, proyektler\,
+  Blue Book\, Hynek\, nizamlar. Gizlilik\, dezinformatsiya\, tabu\, mesqere
+ \, matbuat sherikligi\, UFO mifologiyası. Rusiyede\, Büyük Britaniyada\
+ , Fransiyada\, Cenübiy Amerikada ve ilâh.\n\nBir saat maruza\, bir saat 
+ muzakere. Qabul etilgenler ZOOM bağlantısını e-poçta ile alırlar.\nT
+ afsilât: https://curs.asfan.online/crh/#s2
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

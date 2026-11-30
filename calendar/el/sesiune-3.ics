@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (3/14)
+DESCRIPTION:Μετά το 2017: Κογκρέσο\, Πεντάγωνο\, NAS
+ A\, AARO\n\nΜετά το 2017: Κογκρέσο\, Πεντάγωνο\, NA
+ SA\, AARO κ.ά. Ιδιωτικές πρωτοβουλίες. Έχει χ
+ ρησιμοποιήσει η αμερικανική στρατιωτικ
+ ή βιομηχανία συντρίμμια UFO\; Ρωσία\, Κίνα 
+ και ICER\, άλλες ενώσεις. Επίσημες δομές γι
+ α τα UFO. Οι τελευταίες αποχαρακτηρίσεις.\n
+ \nΜία ώρα παρουσίαση\, μία ώρα συζήτηση. Ό
+ σοι γίνουν δεκτοί λαμβάνουν τον σύνδεσμ
+ ο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.asfan.online/
+ el/#s3
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (9/1
+ 4)
+DESCRIPTION:Античките цивилизации\n\nАнтичките
+  цивилизации\, силурци\, Атлантида\, Нибир
+ у\, Анунаки\, Плејадијци\, рептилијанци. П
+ алеоастронаутика\, OOPArt-артефакти\, кикло
+ пски градби\, мумии.\n\nЕден час излагање\, 
+ еден час дискусија. Примените ја добиваа
+ т врската за ZOOM по е-пошта.\nДетали: https://cur
+ s.asfan.online/mk/#s9
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

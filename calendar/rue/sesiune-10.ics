@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (10/14)
+DESCRIPTION:Можливи обяшнєня\n\nМожливи обяшнє
+ ня: путнїки през час? Интратеристри? Итд. 
+ Дві екстратерестрицки гипотези\, гиперц
+ ивілизації\, условія\, самознїщованє\, нє
+ мешанє. Културна гипноза\, границі\, можл
+ иви послїдки.\n\nЄдна година предавания\, 
+ єдна година розгварки. Приявени достану
+ ц ZOOM линк з е-пошту.\nДетайли: https://curs.asfan.onl
+ ine/rue/#s10
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

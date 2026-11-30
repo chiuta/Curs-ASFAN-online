@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (3/14)
+DESCRIPTION:Post annum 2017: Congressus\, Pentagonum\, NASA\, AARO\n\nPost 
+ annum 2017: Congressus\, Pentagonum\, NASA\, AARO etc. Inceptiones privata
+ e. Num industria militaris Americana reliquiis UFO usa est? Russia\, Sina 
+ et ICER\, aliae societates. Structurae UFO officiales. Novissimae declassi
+ ficationes.\n\nUna hora expositionis\, una hora disputationis. Admissi nex
+ um ZOOM per epistulam electronicam accipiunt.\nSingula: https://curs.asfan
+ .online/la/#s3
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

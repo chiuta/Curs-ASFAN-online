@@ -1,0 +1,308 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (1/14)
+DESCRIPTION:Elementa: phaenomena aerospatialia/anomala non identificata (UA
+ P/UFO)\n\nPhaenomena aerospatialia/anomala non identificata (UAP/UFO)\, el
+ ementa: aeria\, subaquanea\, e spatio exteriore\, transmedia. Visa diurna\
+ , nocturna et radar. Notae\, appulsus. UFO aggressiva.\n\nUna hora exposit
+ ionis\, una hora disputationis. Admissi nexum ZOOM per epistulam electroni
+ cam accipiunt.\nSingula: https://curs.asfan.online/la/#s1
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (2/14)
+DESCRIPTION:Historia politico-militaris 1942–2017\n\nHistoria politico-mi
+ litaris 1942–2017\, nexus nucleares\, casus\, conflictus\, consilia\, Bl
+ ue Book\, Hynek\, praescripta. Secretum\, disinformatio\, tabu\, irrisio\,
+  complicitas instrumentorum communicationis\, mythologia UFO. Etiam in Rus
+ sia\, Britannia\, Gallia\, America Meridiana etc.\n\nUna hora expositionis
+ \, una hora disputationis. Admissi nexum ZOOM per epistulam electronicam a
+ ccipiunt.\nSingula: https://curs.asfan.online/la/#s2
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (3/14)
+DESCRIPTION:Post annum 2017: Congressus\, Pentagonum\, NASA\, AARO\n\nPost 
+ annum 2017: Congressus\, Pentagonum\, NASA\, AARO etc. Inceptiones privata
+ e. Num industria militaris Americana reliquiis UFO usa est? Russia\, Sina 
+ et ICER\, aliae societates. Structurae UFO officiales. Novissimae declassi
+ ficationes.\n\nUna hora expositionis\, una hora disputationis. Admissi nex
+ um ZOOM per epistulam electronicam accipiunt.\nSingula: https://curs.asfan
+ .online/la/#s3
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (4/14)
+DESCRIPTION:Congressus propinqui gradus 3–4\n\nCongressus propinqui gradu
+ s 3–4. Contactus\, contactarii\, abductiones\, scaena\, experimenta gene
+ tica\, indoctrinatio\, notae speciales\, probationes\, abductiones sine re
+ ditu. Hopkins\, Mack etc. Mutilationes\, cryptozoologia\, reservationes?\n
+ \nUna hora expositionis\, una hora disputationis. Admissi nexum ZOOM per e
+ pistulam electronicam accipiunt.\nSingula: https://curs.asfan.online/la/#s
+ 4
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (5/14)
+DESCRIPTION:Historia antiqua phaenomeni\n\nHistoria antiqua phaenomeni\, ne
+ xus folklorici\, iele (entia feminea fatis similia e folklore Romanico)\, 
+ nani\, Magonia\, circuli magici et circuli in segetibus\, Vallée.\n\nUna 
+ hora expositionis\, una hora disputationis. Admissi nexum ZOOM per epistul
+ am electronicam accipiunt.\nSingula: https://curs.asfan.online/la/#s5
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (6/14)
+DESCRIPTION:Nexus cum paranormalibus\n\nNexus cum paranormalibus. Technica 
+ CRV (Controlled Remote Viewing\, visio remota moderata)\, channeling\, Aka
+ sha\, reincarnationes? Aspectus spirituales\, itinera spiritus\, shamani\,
+  technicae\, Mack.\n\nUna hora expositionis\, una hora disputationis. Admi
+ ssi nexum ZOOM per epistulam electronicam accipiunt.\nSingula: https://cur
+ s.asfan.online/la/#s6
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (7/14)
+DESCRIPTION:Casus Romanici notabiles\n\nCasus Romanici notabiles. Historia\
+ , ufologi\, societates\, ephemerides.\n\nUna hora expositionis\, una hora 
+ disputationis. Admissi nexum ZOOM per epistulam electronicam accipiunt.\nS
+ ingula: https://curs.asfan.online/la/#s7
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (8/14)
+DESCRIPTION:Nexus religiosi\n\nNexus religiosi\, sectae\, apparitiones sanc
+ tae\, UFO in Biblia? Abductiones caelestes\, experimenta genetica\, satani
+ ca? Vaticanum\, Vallée.\n\nUna hora expositionis\, una hora disputationis
+ . Admissi nexum ZOOM per epistulam electronicam accipiunt.\nSingula: https
+ ://curs.asfan.online/la/#s8
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (9/14)
+DESCRIPTION:Civilizationes antiquae\n\nCivilizationes antiquae\, Siluriani\
+ , Atlantis\, Nibiru\, Anunnaki\, Pleiadiani\, reptiliani. Paleoastronautic
+ a\, OOPArts\, aedificia cyclopea\, mumiae.\n\nUna hora expositionis\, una 
+ hora disputationis. Admissi nexum ZOOM per epistulam electronicam accipiun
+ t.\nSingula: https://curs.asfan.online/la/#s9
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (10/14)
+DESCRIPTION:Explicationes possibiles\n\nExplicationes possibiles: viatores 
+ temporis? Intraterrestres? Etc. Duae hypotheses extraterrestres\, hyperciv
+ ilizationes\, condiciones\, sui interitus\, non-interventio. Hypnosis cult
+ uralis\, limites\, consequentiae possibiles.\n\nUna hora expositionis\, un
+ a hora disputationis. Admissi nexum ZOOM per epistulam electronicam accipi
+ unt.\nSingula: https://curs.asfan.online/la/#s10
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (11/14)
+DESCRIPTION:Conatus revelationis\n\nConatus revelationis. Declassificatione
+ s. Eritne contactus? Qualis erit? Quibus condicionibus? Habitus praesens e
+ rga revelationem: milites\, investigatores\, religiosi\, publicum generale
+ .\n\nUna hora expositionis\, una hora disputationis. Admissi nexum ZOOM pe
+ r epistulam electronicam accipiunt.\nSingula: https://curs.asfan.online/la
+ /#s11
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (12/14)
+DESCRIPTION:Plures casus Romanici et expositiones apertae\n\nPlures casus R
+ omanici. Expositiones apertae. Pelliculae\, photographiae etc.\n\nUna hora
+  expositionis\, una hora disputationis. Admissi nexum ZOOM per epistulam e
+ lectronicam accipiunt.\nSingula: https://curs.asfan.online/la/#s12
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (13/14)
+DESCRIPTION:Methodologia investigationis et falsi UFO\n\nMethodologia\, quo
+ modo casus UAP investigamus\, subsidia ASFAN (basis datorum\, archivum dat
+ orum etc.). Quomodo UFO agnoscere/discernere\, falsi UFO\, aircraft\, sate
+ llites\, photographiae et pelliculae\, falsificationes.\n\nUna hora exposi
+ tionis\, una hora disputationis. Admissi nexum ZOOM per epistulam electron
+ icam accipiunt.\nSingula: https://curs.asfan.online/la/#s13
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (14/14)
+DESCRIPTION:Conclusiones\, quaestiones et disputatio finalis\n\nConclusione
+ s\, quaestiones et disputatio finalis.\n\nUna hora expositionis\, una hora
+  disputationis. Admissi nexum ZOOM per epistulam electronicam accipiunt.\n
+ Singula: https://curs.asfan.online/la/#s14
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

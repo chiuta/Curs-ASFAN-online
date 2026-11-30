@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (11/14)
+DESCRIPTION:Απόπειρες αποκάλυψης\n\nΑπόπειρες 
+ αποκάλυψης. Αποχαρακτηρίσεις. Θα υπάρξε
+ ι επαφή\; Πώς θα είναι\; Υπό ποιες προϋποθ
+ έσεις\; Η σημερινή στάση απέναντι στην απ
+ οκάλυψη: στρατιωτικοί\, ερευνητές\, θρησκ
+ ευόμενοι\, ευρύ κοινό.\n\nΜία ώρα παρουσία
+ ση\, μία ώρα συζήτηση. Όσοι γίνουν δεκτοί 
+ λαμβάνουν τον σύνδεσμο ZOOM με e-mail.\nΛεπτομ
+ έρειες: https://curs.asfan.online/el/#s11
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

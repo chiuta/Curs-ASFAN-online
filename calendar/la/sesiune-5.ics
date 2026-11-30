@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (5/14)
+DESCRIPTION:Historia antiqua phaenomeni\n\nHistoria antiqua phaenomeni\, ne
+ xus folklorici\, iele (entia feminea fatis similia e folklore Romanico)\, 
+ nani\, Magonia\, circuli magici et circuli in segetibus\, Vallée.\n\nUna 
+ hora expositionis\, una hora disputationis. Admissi nexum ZOOM per epistul
+ am electronicam accipiunt.\nSingula: https://curs.asfan.online/la/#s5
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

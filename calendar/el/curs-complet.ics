@@ -1,0 +1,371 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (1/14)
+DESCRIPTION:Τα βασικά: ανώνυμα αεροδιαστημικά/
+ ανώμαλα φαινόμενα (UAP/UFO)\n\nΑνώνυμα αεροδι
+ αστημικά/ανώμαλα φαινόμενα (UAP/UFO)\, τα βασ
+ ικά: εναέρια\, υποβρύχια\, διαστημικά\, δι
+ αμεσολαβητικά (trans-medium). Παρατηρήσεις την
+  ημέρα\, τη νύχτα και με ραντάρ. Χαρακτηρι
+ στικά\, προσγειώσεις. Επιθετικά UFO.\n\nΜία 
+ ώρα παρουσίαση\, μία ώρα συζήτηση. Όσοι γ
+ ίνουν δεκτοί λαμβάνουν τον σύνδεσμο ZOOM μ
+ ε e-mail.\nΛεπτομέρειες: https://curs.asfan.online/el/#s1
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (2/14)
+DESCRIPTION:Πολιτικοστρατιωτική ιστορία 1942–20
+ 17\n\nΠολιτικοστρατιωτική ιστορία 1942–2017\, 
+ πυρηνικές συνδέσεις\, συντριβές\, συγκρο
+ ύσεις\, προγράμματα\, Blue Book\, Hynek\, κανονισμ
+ οί. Μυστικότητα\, παραπληροφόρηση\, ταμπο
+ ύ\, γελοιοποίηση\, συνενοχή των μέσων ενη
+ μέρωσης\, μυθολογία των UFO. Επίσης στη Ρωσ
+ ία\, τη Βρετανία\, τη Γαλλία\, τη Νότια Αμε
+ ρική κ.ά.\n\nΜία ώρα παρουσίαση\, μία ώρα συ
+ ζήτηση. Όσοι γίνουν δεκτοί λαμβάνουν τον
+  σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://cur
+ s.asfan.online/el/#s2
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (3/14)
+DESCRIPTION:Μετά το 2017: Κογκρέσο\, Πεντάγωνο\, NAS
+ A\, AARO\n\nΜετά το 2017: Κογκρέσο\, Πεντάγωνο\, NA
+ SA\, AARO κ.ά. Ιδιωτικές πρωτοβουλίες. Έχει χ
+ ρησιμοποιήσει η αμερικανική στρατιωτικ
+ ή βιομηχανία συντρίμμια UFO\; Ρωσία\, Κίνα 
+ και ICER\, άλλες ενώσεις. Επίσημες δομές γι
+ α τα UFO. Οι τελευταίες αποχαρακτηρίσεις.\n
+ \nΜία ώρα παρουσίαση\, μία ώρα συζήτηση. Ό
+ σοι γίνουν δεκτοί λαμβάνουν τον σύνδεσμ
+ ο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.asfan.online/
+ el/#s3
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (4/14)
+DESCRIPTION:Στενές επαφές 3ου–4ου τύπου\n\nΣτεν
+ ές επαφές 3ου–4ου τύπου. Επαφές\, επαφικο
+ ί (contactees)\, απαγωγές\, σενάριο\, γενετικά π
+ ειράματα\, ιδεολογική καθοδήγηση\, ιδιαί
+ τερα χαρακτηριστικά\, τεκμήρια\, απαγωγέ
+ ς χωρίς επιστροφή. Hopkins\, Mack κ.ά. Ακρωτηρια
+ σμοί\, κρυπτοζωολογία\, επιφυλάξεις\;\n\nΜί
+ α ώρα παρουσίαση\, μία ώρα συζήτηση. Όσοι 
+ γίνουν δεκτοί λαμβάνουν τον σύνδεσμο ZOOM 
+ με e-mail.\nΛεπτομέρειες: https://curs.asfan.online/el/#s4
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (5/14)
+DESCRIPTION:Η αρχαία ιστορία του φαινομένου\n\n
+ Η αρχαία ιστορία του φαινομένου\, λαογρα
+ φικές συνδέσεις\, οι iele (νεραϊδοειδή θηλυ
+ κά όντα της ρουμανικής λαογραφίας)\, νάνο
+ ι\, Magonia\, μαγικοί κύκλοι και κύκλοι στα σι
+ τάρια\, Vallée.\n\nΜία ώρα παρουσίαση\, μία ώρ
+ α συζήτηση. Όσοι γίνουν δεκτοί λαμβάνουν
+  τον σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: http
+ s://curs.asfan.online/el/#s5
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (6/14)
+DESCRIPTION:Η σύνδεση με το παραφυσικό\n\nΗ σύνδ
+ εση με το παραφυσικό. Η τεχνική CRV (Controlled R
+ emote Viewing\, ελεγχόμενη τηλεόραση)\, channeling\, Α
+ κασικά αρχεία\, μετεμψυχώσεις\; Πνευματι
+ κές πτυχές\, ταξίδια του πνεύματος\, σαμά
+ νοι\, τεχνικές\, Mack.\n\nΜία ώρα παρουσίαση\, 
+ μία ώρα συζήτηση. Όσοι γίνουν δεκτοί λαμ
+ βάνουν τον σύνδεσμο ZOOM με e-mail.\nΛεπτομέρε
+ ιες: https://curs.asfan.online/el/#s6
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s7-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270310T170000Z
+DTEND:20270310T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (7/14)
+DESCRIPTION:Αξιοσημείωτες ρουμανικές περιπτώ
+ σεις\n\nΑξιοσημείωτες ρουμανικές περιπτώ
+ σεις. Ιστορία\, ουφολόγοι\, ενώσεις\, περι
+ οδικά.\n\nΜία ώρα παρουσίαση\, μία ώρα συζή
+ τηση. Όσοι γίνουν δεκτοί λαμβάνουν τον σ
+ ύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.a
+ sfan.online/el/#s7
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s7
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (8/14)
+DESCRIPTION:Θρησκευτικές συνδέσεις\n\nΘρησκευτ
+ ικές συνδέσεις\, αιρέσεις\, άγιες εμφανίσ
+ εις\, UFO στη Βίβλο\; Ουράνιες απαγωγές\, γε
+ νετικά πειράματα\, σατανικά\; Βατικανό\, Va
+ llée.\n\nΜία ώρα παρουσίαση\, μία ώρα συζήτη
+ ση. Όσοι γίνουν δεκτοί λαμβάνουν τον σύν
+ δεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.asfan
+ .online/el/#s8
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s9-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270331T160000Z
+DTEND:20270331T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (9/14)
+DESCRIPTION:Αρχαίοι πολιτισμοί\n\nΑρχαίοι πολι
+ τισμοί\, Σιλούριοι\, Ατλαντίδα\, Νιμπίρου\
+ , Ανουνάκι\, Πλειάδιοι\, ερπετοειδείς. Παλ
+ αιοαστροναυτική\, OOPArts\, κυκλώπειες κατασ
+ κευές\, μούμιες.\n\nΜία ώρα παρουσίαση\, μί
+ α ώρα συζήτηση. Όσοι γίνουν δεκτοί λαμβά
+ νουν τον σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειε
+ ς: https://curs.asfan.online/el/#s9
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s9
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s10-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270407T160000Z
+DTEND:20270407T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (10/14)
+DESCRIPTION:Πιθανές εξηγήσεις\n\nΠιθανές εξηγή
+ σεις: ταξιδιώτες του χρόνου\; Ενδοτερρέσ
+ τριοι\; Κ.λπ. Δύο εξωγήινες υποθέσεις\, υπ
+ ερπολιτισμοί\, προϋποθέσεις\, αυτοκαταστ
+ ροφή\, μη παρέμβαση. Πολιτισμική υπνωτικ
+ ή επήρεια\, όρια\, πιθανές συνέπειες.\n\nΜί
+ α ώρα παρουσίαση\, μία ώρα συζήτηση. Όσοι 
+ γίνουν δεκτοί λαμβάνουν τον σύνδεσμο ZOOM 
+ με e-mail.\nΛεπτομέρειες: https://curs.asfan.online/el/#s10
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s10
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s11-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270421T160000Z
+DTEND:20270421T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (11/14)
+DESCRIPTION:Απόπειρες αποκάλυψης\n\nΑπόπειρες 
+ αποκάλυψης. Αποχαρακτηρίσεις. Θα υπάρξε
+ ι επαφή\; Πώς θα είναι\; Υπό ποιες προϋποθ
+ έσεις\; Η σημερινή στάση απέναντι στην απ
+ οκάλυψη: στρατιωτικοί\, ερευνητές\, θρησκ
+ ευόμενοι\, ευρύ κοινό.\n\nΜία ώρα παρουσία
+ ση\, μία ώρα συζήτηση. Όσοι γίνουν δεκτοί 
+ λαμβάνουν τον σύνδεσμο ZOOM με e-mail.\nΛεπτομ
+ έρειες: https://curs.asfan.online/el/#s11
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s11
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (12/14)
+DESCRIPTION:Περισσότερες ρουμανικές περιπτώσ
+ εις και ανοιχτές παρουσιάσεις\n\nΠερισσό
+ τερες ρουμανικές περιπτώσεις. Ανοιχτές 
+ παρουσιάσεις. Ταινίες\, φωτογραφίες κ.ά.\n
+ \nΜία ώρα παρουσίαση\, μία ώρα συζήτηση. Ό
+ σοι γίνουν δεκτοί λαμβάνουν τον σύνδεσμ
+ ο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.asfan.online/
+ el/#s12
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (13/14)
+DESCRIPTION:Μεθοδολογία έρευνας και ψευδή UFO\n\n
+ Μεθοδολογία\, πώς ερευνούμε περιπτώσεις 
+ UAP\, πόροι της ASFAN (βάση δεδομένων\, αρχείο 
+ δεδομένων κ.ά.). Πώς αναγνωρίζουμε/ξεχωρί
+ ζουμε ένα UFO\, ψευδή UFO\, αεροσκάφη\, δορυφό
+ ροι\, φωτογραφίες και ταινίες\, πλαστογρα
+ φήματα.\n\nΜία ώρα παρουσίαση\, μία ώρα συζ
+ ήτηση. Όσοι γίνουν δεκτοί λαμβάνουν τον 
+ σύνδεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://curs
+ .asfan.online/el/#s13
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (14/14)
+DESCRIPTION:Συμπεράσματα\, ερωτήσεις και τελικ
+ ή συζήτηση\n\nΣυμπεράσματα\, ερωτήσεις κα
+ ι τελική συζήτηση.\n\nΜία ώρα παρουσίαση\, 
+ μία ώρα συζήτηση. Όσοι γίνουν δεκτοί λαμ
+ βάνουν τον σύνδεσμο ZOOM με e-mail.\nΛεπτομέρε
+ ιες: https://curs.asfan.online/el/#s14
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

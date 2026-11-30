@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Введение в уфологию
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-ru@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Курс ASFAN – Введение в уфологию (6/14)
+DESCRIPTION:Связь с паранормальным\n\nСвязь с п
+ аранормальным. Техника CRV (контролируемо
+ е дистанционное видение)\, ченнелинг\, Ак
+ аша\, реинкарнации? Духовные аспекты\, пу
+ тешествия духа\, шаманы\, техники\, Мак.\n\n
+ Один час доклада\, один час обсуждения. П
+ ринятые участники получают ссылку ZOOM по 
+ электронной почте.\nПодробности: https://curs.a
+ sfan.online/ru/#s6
+LOCATION:Онлайн\, в ZOOM
+URL:https://curs.asfan.online/ru/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN начнётся через один час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

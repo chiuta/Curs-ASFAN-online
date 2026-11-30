@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (1/14)
+DESCRIPTION:Основе: неидентификоване аерокосм
+ ичке/аномалне појаве (UAP/НЛО)\n\nНеидентиф
+ иковане аерокосмичке/аномалне појаве (UAP
+ /НЛО)\, основе: ваздушне\, подводне\, из све
+ мира\, транс-медијске. Дневна\, ноћна и ра
+ дарска осматрања. Карактеристике\, слета
+ ња. Агресивни НЛО.\n\nЈедан сат излагања\, 
+ један сат дискусије. Примљени полазници 
+ ZOOM везу добијају имејлом.\nДетаљи: https://curs
+ .asfan.online/sr/#s1
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

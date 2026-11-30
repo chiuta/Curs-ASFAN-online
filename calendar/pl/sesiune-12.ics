@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s12-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270428T160000Z
+DTEND:20270428T180000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (12/14)
+DESCRIPTION:Więcej przypadków rumuńskich i otwarte prezentacje\n\nWięce
+ j przypadków rumuńskich. Otwarte prezentacje. Filmy\, fotografie itd.\n\
+ nGodzina wykładu\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM
+  e-mailem.\nSzczegóły: https://curs.asfan.online/pl/#s12
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s12
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "sq",
+    "name": "Shqip",
+    "html_lang": "sq",
+    "locale": "sq_AL"
+  },
+  "dates": {
+    "months": [
+      "",
+      "janar",
+      "shkurt",
+      "mars",
+      "prill",
+      "maj",
+      "qershor",
+      "korrik",
+      "gusht",
+      "shtator",
+      "tetor",
+      "nëntor",
+      "dhjetor"
+    ],
+    "mon3": [
+      "",
+      "jan",
+      "shk",
+      "mar",
+      "pri",
+      "maj",
+      "qer",
+      "kor",
+      "gus",
+      "sht",
+      "tet",
+      "nën",
+      "dhj"
+    ],
+    "wd": [
+      "e hënë",
+      "e martë",
+      "e mërkurë",
+      "e enjte",
+      "e premte",
+      "e shtunë",
+      "e diel"
+    ],
+    "fmt_long": "{wd}, {d} {month} {y}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Ballina",
+    "nav_program": "Programi",
+    "nav_about": "Rreth kursit",
+    "nav_enroll": "Regjistrimi",
+    "nav_qr": "Kodi QR",
+    "nav_afise": "Posterat",
+    "afis_h": "Posterat e kursit",
+    "afis_lead": "Dy versionet e posterit për kursin “Hyrje në ufologji”. Mund t’i shkarkoni dhe t’i përdorni për të ftuar të tjerë.",
+    "afis_a": "Versioni 1 – “I njëjti qiell. Më shumë përgjigje.”",
+    "afis_b": "Versioni 2 – “Pyetje të vërteta. Botë të mundshme.”",
+    "afis_a_alt": "Posteri i kursit, versioni 1: Machu Picchu, një UFO sipër dhe portreti i koordinatorit Dan D. Farcaș",
+    "afis_b_alt": "Posteri i kursit, versioni 2: një statujë moai, një UFO mbi Tokë dhe portreti i koordinatorit Dan D. Farcaș",
+    "afis_dl": "Shkarko posterin (JPG)",
+    "afis_open": "Hape në përmasa të plota",
+    "brand_small": "Kursi: Hyrje në ufologji",
+    "brand_aria": "ASFAN – Kursi: Hyrje në ufologji, faqja kryesore",
+    "menu_btn": "Menyja ☰",
+    "nav_aria": "Navigimi kryesor",
+    "theme_aria": "Zgjidh një temë",
+    "skip": "Kalo te përmbajtja",
+    "lang_aria": "Zgjidh gjuhën",
+    "crumb_home": "Ballina",
+    "title_index": "Hyrje në ufologji – kursi i ASFAN, seria e katërt",
+    "desc_index": "Kurs falas në internet përmes ZOOM, 18 nëntor 2026 – 26 maj 2027, të mërkurave 19:00–21:00 (ora e Rumanisë). 14 tema mbi fenomenet ajrore-hapësinore të paidentifikuara. Koordinator: Dan D. Farcaș. Zhvillohet në rumanisht.",
+    "ld_name": "Hyrje në ufologji (seria e katërt)",
+    "ld_desc": "Kurs falas në internet mbi fenomenet ajrore-hapësinore të paidentifikuara.",
+    "title_program": "Programi i kursit – Hyrje në ufologji · ASFAN",
+    "desc_program": "14 seancat e kursit të ASFAN “Hyrje në ufologji” (seria e katërt), 18 nëntor 2026 – 26 maj 2027, të mërkurave 19:00–21:00 përmes ZOOM.",
+    "title_about": "Rreth kursit – Hyrje në ufologji (seria e katërt) · ASFAN",
+    "desc_about": "Si funksionon kursi, kush e koordinon, kushtet për diplomë, vendet e kufizuara dhe pyetjet më të shpeshta.",
+    "title_enroll": "Regjistrimi në kurs – Hyrje në ufologji · ASFAN",
+    "desc_enroll": "Regjistrohuni me e-mail te {MAIL} deri më 17 nëntor 2026. Pjesëmarrje falas, vende të kufizuara.",
+    "title_qr": "Kodi QR – curs.asfan.online · ASFAN",
+    "desc_qr": "Kodet QR për faqen e kursit (curs.asfan.online) dhe për www.asfanufo.ro, gati për printim.",
+    "title_session": "Seanca {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, në internet përmes ZOOM. {text}",
+    "hero_sub": "Hyrje në",
+    "hero_main": "UFOLOGJI",
+    "hero_h1_pre": "Hyrje në ",
+    "hero_h1_post": " – kursi i ASFAN, seria e katërt",
+    "hero_curs": "Kursi i ASFAN",
+    "hero_serie": "(seria e katërt)",
+    "hero_date": "nëntor 2026 – maj 2027",
+    "hero_line": "Një udhëtim nëpër misteret e botës, përtej horizontit.",
+    "hero_tags": "UFO/UAP|NJERËZ|IDE|PROVA|SHPJEGIME",
+    "cta_enroll": "Regjistrohu falas",
+    "cta_program": "Shiko programin",
+    "mini_tags": "SHKENCË|HISTORI|KULTURË|NJERËZ|PYETJE|E ARDHMJA",
+    "hand_l": "Shkencë<br>Histori<br>Kulturë<br>Njerëz<br>Pyetje<br>E ardhmja",
+    "hand_r": "Mistere.<br>Njerëz.<br>Ide.<br>Përtej horizontit.",
+    "logo_alt": "ASFAN Rumani",
+    "motto": "Eksplorojmë<br>Mësojmë<br>Ndajmë",
+    "about_assoc": "Shoqata për Studimin e Fenomeneve Ajrore-Hapësinore të Paidentifikuara",
+    "coord_role1": "Koordinatori i kursit",
+    "coord_role2": "Presidenti i ASFAN",
+    "cd_start": "Kursi fillon – {label}, 19:00 (ora e Rumanisë)",
+    "cd_done": "Seanca ka filluar!",
+    "card_when": "Kur?",
+    "card_when_v": "18 nëntor 2026 –<br>26 maj 2027",
+    "card_when_n": "Në përgjithësi çdo dy javë,<br>të mërkurave<br>(duke shmangur festat zyrtare<br>dhe periudhat e provimeve studentore)",
+    "card_time": "Ora?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(një orë prezantim,<br>një orë diskutim)",
+    "card_where": "Ku?",
+    "card_where_v": "Në internet<br>përmes ZOOM",
+    "card_who": "Për kë është?",
+    "card_who_v": "Për këdo që interesohet për fenomene të pazakonta, shkencën, historinë, kulturën dhe misteret e botës.",
+    "h_study": "Çfarë do të studiojmë?",
+    "h_study_sub": "Nga <span class=\"oval\">UFO/UAP</span> te pyetjet e mëdha të njerëzimit.",
+    "box_free_t": "Pjesëmarrje falas",
+    "box_free_p": "Pjesëmarrja është falas, dhe në fund të kursit pjesëmarrësit me jo më shumë se tri mungesa mund të kërkojnë një diplomë.",
+    "box_seats_t": "Vende të kufizuara",
+    "box_seats_p": "Vendet janë të kufizuara. Të pranuarit do të marrin me e-mail lidhjen ZOOM për çdo ligjëratë.",
+    "box_enroll_t": "Regjistrimi",
+    "box_enroll_p": "Regjistrohuni duke dërguar një e-mail<br>te: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>deri më <b>17 nëntor 2026</b>.<br>Të pranuarit do të njoftohen<br>në përgjithësi sipas radhës së aplikimit.",
+    "foot_tag_b": "ASFAN – Së bashku drejt njohjes.",
+    "foot_tag_s": "KURIOZITET · NJOHURI · KOMUNITET · NJË E ARDHME MË E NDRITSHME",
+    "foot_hand": "Pyetje të vërteta.<br>Botë të mundshme.",
+    "foot_hand2": "I njëjti qiell.<br>Më shumë përgjigje.",
+    "foot_qr_aria": "Kodet QR – curs.asfan.online",
+    "foot_qr_alt": "Kodi QR curs.asfan.online",
+    "lb_aria": "Posteri i zmadhuar",
+    "lb_dl": "Shkarko posterin",
+    "lb_close": "Mbyll ✕",
+    "lb_alt": "Posteri i kursit",
+    "prog_h1": "<em>Programi</em> i kursit",
+    "prog_lead": "14 seanca, të mërkurave, 19:00–21:00 (ora e Rumanisë), përmes ZOOM: një orë prezantim dhe një orë diskutim. Struktura është ajo e propozuar për kursin.",
+    "prog_expand": "Hap të gjitha",
+    "prog_cal_all": "📅 Shto të gjithë kursin në kalendarin tënd",
+    "prog_filter_ph": "Kërko një temë (p.sh. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "Kërko në program",
+    "prog_session_page": "Faqja e seancës →",
+    "prog_cal": "📅 Kalendar",
+    "prog_note": "Orët janë sipas orës së Rumanisë (EET/EEST). Lidhja ZOOM për çdo ligjëratë u dërgohet me e-mail të pranuarve.",
+    "s_crumb": "Seanca {n}",
+    "s_lead": "{label}, 19:00–21:00 · në internet përmes ZOOM",
+    "fact_date": "Data",
+    "fact_time": "Ora (Rumania)",
+    "fact_format": "Formati",
+    "fact_place": "Vendi",
+    "s_format_v": "1 orë prezantim + 1 orë diskutim",
+    "s_place_v": "Në internet, ZOOM",
+    "s_cd_label": "Deri në këtë seancë",
+    "s_cd_done": "Seanca ka filluar ose ka përfunduar",
+    "s_about": "Për çfarë do të flasim",
+    "s_topics": "Nga temat e posterit",
+    "s_add_cal": "📅 Shto në kalendar",
+    "s_enroll": "Regjistrohu në kurs",
+    "s_note": "Lidhja ZOOM e seancës u dërgohet me e-mail pjesëmarrësve të pranuar. Pjesëmarrja është falas; diploma mund të kërkohet me jo më shumë se tri mungesa.",
+    "s_all": "Të gjitha seancat",
+    "about_h1": "Rreth <em>kursit</em>",
+    "about_lead": "ASFAN – Shoqata për Studimin e Fenomeneve Ajrore-Hapësinore të Paidentifikuara – ju fton në kursin “Hyrje në ufologji” (seria e katërt).",
+    "about_invite": "Ftesë",
+    "about_p1": "Kursi trajton bazat e fenomeneve ajrore-hapësinore të paidentifikuara: zhvillimet më të fundit politike e ushtarake, dezinformimin, rrëmbimet, lidhjet folklorike, fetare e paranormale, shamanët, përpjekjet për shpjegim, metodologjinë e hetimit, UFO-t e rreme, organizatat ndërkombëtare në këtë fushë dhe të tjera.",
+    "about_p2": "Kursi zhvillohet përmes ZOOM, në përgjithësi çdo dy javë të mërkurave nga ora 19:00 deri në 21:00, me një orë prezantim dhe një orë diskutim, midis 18 nëntorit 2026 dhe 26 majit 2027, duke shmangur festat zyrtare dhe periudhat e provimeve studentore.",
+    "about_p3": "Pjesëmarrja është falas, dhe në fund të kursit pjesëmarrësit me jo më shumë se tri mungesa mund të kërkojnë një diplomë.",
+    "about_p4": "Vendet janë të kufizuara. Regjistrohuni duke dërguar një e-mail te <a href=\"mailto:{MAIL}\">{MAIL}</a> deri më 17 nëntor 2026. Të pranuarit (në përgjithësi sipas radhës së aplikimit) do të marrin me e-mail lidhjen ZOOM për çdo ligjëratë.",
+    "about_btn_enroll": "Regjistrohu",
+    "about_btn_program": "Programi",
+    "posters_h": "Posterat e kursit",
+    "posters_sub": "kliko për ta zmadhuar",
+    "posters_note": "Posterat origjinalë janë në rumanisht.",
+    "poster_moai_alt": "Posteri – versioni Moai",
+    "poster_anzi_alt": "Posteri – versioni Anzi",
+    "poster_moai": "Versioni Moai",
+    "poster_anzi": "Versioni Anzi",
+    "brief_h": "Shkurtimisht",
+    "f_period": "Periudha",
+    "f_period_v": "18 nën 2026 – 26 maj 2027",
+    "f_day": "Dita dhe ora",
+    "f_day_v": "Të mërkurave, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 orë + 1 orë diskutim",
+    "f_cost": "Kostoja",
+    "f_cost_v": "Falas",
+    "f_diploma": "Diploma",
+    "f_diploma_v": "Maks. 3 mungesa",
+    "f_seats": "Vendet",
+    "f_seats_v": "Të kufizuara",
+    "f_deadline": "Afati i regjistrimit",
+    "f_deadline_v": "17 nëntor 2026",
+    "f_sessions": "Seancat",
+    "faq_h": "Pyetje të shpeshta",
+    "enr_h1": "<em>Regjistrimi</em> në kurs",
+    "enr_lead": "Pjesëmarrje falas · vende të kufizuara · afati: <b>17 nëntor 2026</b>. Të pranuarit (në përgjithësi sipas radhës së aplikimit) marrin lidhjen ZOOM me e-mail.",
+    "enr_cd_label": "Deri në mbylljen e regjistrimit",
+    "enr_cd_done": "Afati i regjistrimit (17 nëntor 2026) ka kaluar. Mund t’u shkruani prapë organizatorëve.",
+    "enr_form_h": "Formulari",
+    "enr_note1": "Plotësimi i formularit përgatit në aplikacionin tuaj të e-mailit një mesazh për organizatorët; duhet ta dërgoni vetë. Të dhënat tuaja nuk ruhen në këtë faqe.",
+    "enr_name": "Emri i plotë *",
+    "enr_email": "E-mail për lidhjet ZOOM *",
+    "enr_loc": "Qyteti ose fshati (opsional)",
+    "enr_motiv": "Disa fjalë për interesin tuaj (opsional)",
+    "enr_send": "✉️ Dërgo",
+    "enr_copy": "Kopjo tekstin e e-mailit",
+    "enr_note2": "Shtypni “Dërgo”: aplikacioni juaj i e-mailit hapet me marrësin, subjektin dhe tekstin e plotësuar. Mbetet vetëm ta dërgoni mesazhin. E-maili është shkruar në rumanisht, për organizatorët.",
+    "enr_ok": "Nëse aplikacioni juaj i e-mailit nuk u hap, shtypni “Kopjo tekstin e e-mailit” dhe dërgojeni te {MAIL}.",
+    "enr_direct_h": "Drejtpërdrejt me e-mail",
+    "enr_write": "Shkruani te",
+    "enr_copy_addr": "Kopjo adresën",
+    "enr_cond_h": "Kushtet",
+    "enr_cond": "Pjesëmarrje falas|Numër i kufizuar vendesh|Diplomë me kërkesë, me jo më shumë se tri mungesa|Seanca të mërkurave, 19:00–21:00, përmes ZOOM",
+    "qr_h1": "Kodet <em>QR</em>",
+    "qr_lead": "Për postera, postime dhe materiale të printuara. Kodet mund të shkarkohen si PNG (i madh) ose SVG (vektorial, për printim).",
+    "qr_print": "🖨️ Printo faqen",
+    "qr_note": "Kodi i parë çon te {SITE}/, i dyti te {ASFAN}.",
+    "qr_course_h": "Faqja e kursit",
+    "qr_course_p": "Skanoni për programin, detajet dhe regjistrimin.",
+    "qr_asfan_h": "Faqja e ASFAN",
+    "qr_asfan_p": "Shoqata për Studimin e Fenomeneve Ajrore-Hapësinore të Paidentifikuara.",
+    "qr_copy": "Kopjo lidhjen",
+    "qr_alt": "Kodi QR për {url}",
+    "ics_summary": "Kursi i ASFAN – Hyrje në ufologji ({n}/14)",
+    "ics_desc": "Një orë prezantim, një orë diskutim. Të pranuarit marrin lidhjen ZOOM me e-mail.\nDetaje: {url}",
+    "ics_loc": "Në internet, përmes ZOOM",
+    "ics_alarm": "Kursi i ASFAN fillon pas një ore",
+    "ics_cal": "Kursi i ASFAN – Hyrje në ufologji",
+    "lang_notice": "Vini re: kursi zhvillohet në rumanisht. Kjo faqe është përkthyer vetëm për informim.",
+    "faq_lang_q": "Në cilën gjuhë zhvillohet kursi?",
+    "faq_lang_a": "Kursi zhvillohet në rumanisht (prezantimet dhe diskutimet). Kjo faqe është përkthyer në 27 gjuhë vetëm për informim.",
+    "f_lang": "Gjuha e kursit",
+    "f_lang_v": "Rumanisht",
+    "share_h": "Ndaje kursin",
+    "share_native": "Ndaj…",
+    "share_copy": "Kopjo lidhjen",
+    "share_via": "Ndaje në {net}",
+    "share_text": "Kurs falas në internet “Hyrje në ufologji” (ASFAN), 18 nën 2026 – 26 maj 2027, përmes ZOOM (zhvillohet në rumanisht)",
+    "inv_h": "FTESË",
+    "inv_lead": "ASFAN ju fton të merrni pjesë në një kurs me titull",
+    "inv_title": "HYRJE NË UFOLOGJI",
+    "inv_sign": "Koordinatori i kursit, presidenti i ASFAN",
+    "plan_h": "Hyrje në ufologji",
+    "plan_sub": "Kursi i ASFAN, nën 2026 – maj 2027",
+    "plan_kind": "strukturë e propozuar",
+    "plan_cal": "📅 Shto të gjithë kursin në kalendarin tënd",
+    "enr_btn": "✉️ Regjistrohu me e-mail",
+    "enr_hint": "Aplikacioni juaj i e-mailit hapet me marrësin, subjektin dhe mesazhin e plotësuar; shtoni emrin tuaj dhe dërgojeni. E-maili është në rumanisht, për organizatorët.",
+    "nav_top": "Lart",
+    "nav_inv": "Ftesa",
+    "plan_ics": "Kalendar",
+    "tz_note": "Orët janë sipas orës së Rumanisë. Në Londër: 17:00–19:00; në Paris/Berlin: 18:00–20:00.",
+    "enr_gmail": "Hape në Gmail",
+    "enr_copy_msg": "Kopjo mesazhin",
+    "enr_alt": "Nuk keni aplikacion e-maili?",
+    "og_alt": "Posteri i kursit “Hyrje në ufologji” – UFO, statuja Moai dhe portreti i Dan D. Farcaș",
+    "prog_none": "Asnjë temë nuk përputhet me kërkimin tuaj.",
+    "over_note": "Kursi ka përfunduar. Faleminderit të gjithë pjesëmarrësve! Lajme dhe seria e radhës: www.asfanufo.ro",
+    "foot_priv": "Privatësia: kjo faqe nuk përdor cookie, analitikë apo gjurmim dhe nuk mbledh të dhëna. Regjistrimi bëhet me e-mailin tuaj, të dërguar drejtpërdrejt te organizatorët."
+  },
+  "js": {
+    "copied": "U kopjua ✓",
+    "copy_manual": "Kopjoje manualisht",
+    "copy_fail": "Nuk u kopjua dot",
+    "expand": "Hap të gjitha",
+    "collapse": "Mbyll të gjitha",
+    "course_over": "Kursi ka përfunduar. Faleminderit të gjithë pjesëmarrësve!",
+    "course_starts": "Kursi fillon – {label}",
+    "next_session": "Seanca e radhës ({n}/14) – {label}",
+    "started": "Seanca ka filluar!",
+    "u_d": "ditë",
+    "u_h": "orë",
+    "u_m": "min",
+    "u_s": "sek",
+    "copy_to": "Marrësi",
+    "copy_subject": "Subjekti",
+    "copy_label": "Kopjo tekstin e e-mailit",
+    "mail_ok": "U krye"
+  },
+  "faq": [
+    [
+      "Sa kushton pjesëmarrja?",
+      "Pjesëmarrja është falas."
+    ],
+    [
+      "Si e marr lidhjen ZOOM?",
+      "Të pranuarit marrin me e-mail lidhjen ZOOM për çdo ligjëratë."
+    ],
+    [
+      "Si regjistrohem?",
+      "Duke dërguar një e-mail te {MAIL} deri më 17 nëntor 2026. Mund të përdorni edhe formularin në faqen e regjistrimit, i cili ua përgatit e-mailin."
+    ],
+    [
+      "Sipas çfarë radhe pranohen pjesëmarrësit?",
+      "Vendet janë të kufizuara; të pranuarit zgjidhen në përgjithësi sipas radhës së aplikimit."
+    ],
+    [
+      "A mund të marr diplomë?",
+      "Po. Në fund të kursit, pjesëmarrësit me jo më shumë se tri mungesa mund të kërkojnë një diplomë."
+    ],
+    [
+      "Sa zgjat një seancë dhe kur zhvillohet?",
+      "Të mërkurave, midis orës 19:00 dhe 21:00: një orë prezantim dhe një orë diskutim. Seancat zhvillohen në përgjithësi çdo dy javë, duke shmangur festat zyrtare dhe periudhat e provimeve studentore."
+    ],
+    [
+      "Çfarë temash trajtohen?",
+      "Zhvillimet më të fundit politike e ushtarake, dezinformimi, rrëmbimet, lidhjet folklorike, fetare e paranormale, shamanët, përpjekjet për shpjegim, metodologjia e hetimit, UFO-t e rreme, organizatat ndërkombëtare në këtë fushë dhe të tjera."
+    ]
+  ],
+  "topics": [
+    [
+      "Fenomenet ajrore-hapësinore të paidentifikuara (UFO/UAP)",
+      "Çfarë dimë dhe çfarë mbetet mister?"
+    ],
+    [
+      "Zhvillimet më të fundit politike e ushtarake",
+      "Konteksti aktual, projekte sekrete, dokumente."
+    ],
+    [
+      "Dezinformimi dhe UFO-t e rreme",
+      "Si t’i dallojmë?"
+    ],
+    [
+      "Rrëmbimet dhe përvojat e çuditshme",
+      "Raste, dëshmi, interpretime."
+    ],
+    [
+      "Lidhjet folklorike dhe historike",
+      "Nga legjendat te rastet moderne."
+    ],
+    [
+      "Lidhjet fetare, paranormale dhe shamanike",
+      "Besime, tradita, përvoja."
+    ],
+    [
+      "Përpjekjet për shpjegim",
+      "Hipoteza shkencore, teori alternative."
+    ],
+    [
+      "Metodologjia e hetimit",
+      "Si e analizojmë një rast?"
+    ],
+    [
+      "Organizatat ndërkombëtare në këtë fushë",
+      "Kush merret me fenomenin në mbarë botën?"
+    ],
+    [
+      "Raste të njohura dhe të fundit",
+      "Analizë dhe diskutim kritik."
+    ],
+    [
+      "Gjurmë të rreme dhe manipulim",
+      "Të dallojmë realitetin nga dezinformimi."
+    ],
+    [
+      "UFO-t në kulturë",
+      "Në shkencë, art, film dhe shoqëri."
+    ],
+    [
+      "Implikimet për të ardhmen",
+      "Çfarë mësojmë nga ky fenomen?"
+    ],
+    [
+      "Diskutim i hapur dhe përfundime",
+      "Pyetjet tuaja kanë rëndësi."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Bazat: fenomenet ajrore-hapësinore/anomale të paidentifikuara (UAP/UFO)",
+      "text": "Fenomenet ajrore-hapësinore/anomale të paidentifikuara (UAP/UFO), bazat: ajrore, nënujore, në hapësirën kozmike, transmedium. Vëzhgime ditore, natën dhe me radar. Karakteristikat, uljet. UFO-t agresive.",
+      "chips": [
+        "Ajrore, nënujore, në hapësirën kozmike, transmedium",
+        "Vëzhgime ditore, natën, me radar",
+        "Karakteristikat, uljet",
+        "UFO-t agresive"
+      ]
+    },
+    {
+      "title": "Historia politiko-ushtarake 1942–2017",
+      "text": "Historia politiko-ushtarake 1942–2017, lidhjet bërthamore, rrëzimet, konfliktet, projektet, Blue Book, Hynek, rregulloret. Fshehtësia, dezinformimi, tabuja, tallja, bashkëpunimi i medias, mitologjia e UFO-ve. Edhe në Rusi, Britani, Francë, Amerikën e Jugut etj.",
+      "chips": [
+        "Lidhjet bërthamore",
+        "Rrëzimet, konfliktet, projektet",
+        "Blue Book, Hynek, rregulloret",
+        "Fshehtësia, dezinformimi, tabuja, tallja",
+        "Bashkëpunimi i medias, mitologjia e UFO-ve",
+        "Rusia, Britania, Franca, Amerika e Jugut"
+      ]
+    },
+    {
+      "title": "Pas vitit 2017: Kongresi, Pentagoni, NASA, AARO",
+      "text": "Pas vitit 2017: Kongresi, Pentagoni, NASA, AARO etj. Iniciativat private. A ka përdorur industria ushtarake amerikane mbetje UFO-sh? Rusia, Kina dhe ICER, shoqata të tjera. Strukturat zyrtare për UFO-t. Çklasifikimet e fundit.",
+      "chips": [
+        "Kongresi, Pentagoni, NASA, AARO",
+        "Iniciativat private",
+        "Mbetje UFO-sh në industrinë ushtarake amerikane?",
+        "Rusia, Kina, ICER, shoqata të tjera",
+        "Strukturat zyrtare për UFO-t",
+        "Çklasifikimet e fundit"
+      ]
+    },
+    {
+      "title": "Takimet e ngushta të llojit të 3-të–4-t",
+      "text": "Takimet e ngushta të llojit të 3-të–4-t. Kontaktet, kontaktuesit, rrëmbimet, skenari, eksperimentet gjenetike, indoktrinimi, karakteristika të veçanta, prova, rrëmbime pa kthim. Hopkins, Mack etj. Gjymtimet, kriptozoologjia, rezervat?",
+      "chips": [
+        "Kontaktet, kontaktuesit",
+        "Rrëmbimet, skenari, eksperimentet gjenetike",
+        "Indoktrinimi, karakteristika të veçanta, prova",
+        "Rrëmbime pa kthim",
+        "Hopkins, Mack",
+        "Gjymtimet, kriptozoologjia, rezervat?"
+      ]
+    },
+    {
+      "title": "Historia e lashtë e fenomenit",
+      "text": "Historia e lashtë e fenomenit, lidhjet folklorike, ielet (qenie femërore si zana të folklorit rumun), xhuxhët, Magonia, rrathët magjikë dhe rrathët në të lashta, Vallée.",
+      "chips": [
+        "Lidhjet folklorike",
+        "Ielet (zanat), xhuxhët",
+        "Magonia",
+        "Rrathët magjikë dhe rrathët në të lashta",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Lidhja me paranormalen",
+      "text": "Lidhja me paranormalen. Teknika CRV (Controlled Remote Viewing, shikim në distancë i kontrolluar), kanalizimi, Akasha, rishpirtëzimet? Aspektet shpirtërore, udhëtimet e shpirtit, shamanët, teknikat, Mack.",
+      "chips": [
+        "Shikimi në distancë CRV",
+        "Kanalizimi, Akasha",
+        "Rishpirtëzimet?",
+        "Aspektet shpirtërore, udhëtimet e shpirtit",
+        "Shamanët, teknikat",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Raste të shquara rumune",
+      "text": "Raste të shquara rumune. Historia, ufologët, shoqatat, revistat.",
+      "chips": [
+        "Historia",
+        "Ufologët",
+        "Shoqatat",
+        "Revistat"
+      ]
+    },
+    {
+      "title": "Lidhjet fetare",
+      "text": "Lidhjet fetare, sektet, shfaqjet e shenjta, UFO-t në Bibël? Rrëmbimet qiellore, eksperimentet gjenetike, satanike? Vatikani, Vallée.",
+      "chips": [
+        "Sektet, shfaqjet e shenjta",
+        "UFO-t në Bibël?",
+        "Rrëmbimet qiellore",
+        "Eksperimentet gjenetike, satanike?",
+        "Vatikani",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Qytetërimet e lashta",
+      "text": "Qytetërimet e lashta, silurianët, Atlantida, Nibiru, anunakët, plejadianët, reptilianët. Paleoastronautika, OOPArts, ndërtimet ciklopike, mumjet.",
+      "chips": [
+        "Silurianët, Atlantida",
+        "Nibiru, anunakët",
+        "Plejadianët, reptilianët",
+        "Paleoastronautika, OOPArts",
+        "Ndërtimet ciklopike, mumjet"
+      ]
+    },
+    {
+      "title": "Shpjegime të mundshme",
+      "text": "Shpjegime të mundshme: udhëtarë në kohë? Intraterrestrë? Etj. Dy hipoteza jashtëtokësore, hiperqytetërime, kushte, vetëshkatërrim, mosndërhyrje. Hipnoza kulturore, kufijtë, pasojat e mundshme.",
+      "chips": [
+        "Udhëtarë në kohë? Intraterrestrë?",
+        "Dy hipoteza jashtëtokësore",
+        "Hiperqytetërime, vetëshkatërrim, mosndërhyrje",
+        "Hipnoza kulturore, kufijtë, pasojat"
+      ]
+    },
+    {
+      "title": "Përpjekjet për zbulim",
+      "text": "Përpjekjet për zbulim. Çklasifikimet. A do të ketë kontakt? Si do të duket? Në ç’kushte? Qëndrimi aktual ndaj zbulimit: ushtarakët, studiuesit, besimtarët, publiku i gjerë.",
+      "chips": [
+        "Çklasifikimet",
+        "A do të ketë kontakt? Si do të duket?",
+        "Qëndrimet ndaj zbulimit: ushtarakët, studiuesit, besimtarët, publiku i gjerë"
+      ]
+    },
+    {
+      "title": "Më shumë raste rumune dhe prezantime të hapura",
+      "text": "Më shumë raste rumune. Prezantime të hapura. Filma, fotografi etj.",
+      "chips": [
+        "Më shumë raste rumune",
+        "Prezantime të hapura",
+        "Filma, fotografi"
+      ]
+    },
+    {
+      "title": "Metodologjia e hetimit dhe UFO-t e rreme",
+      "text": "Metodologjia, si i hetojmë rastet UAP, burimet e ASFAN (baza e të dhënave, arkivi i të dhënave etj.). Si ta njohim/dallojmë një UFO, UFO-t e rreme, avionët, satelitët, fotografitë dhe filmat, falsifikimet.",
+      "chips": [
+        "Si i hetojmë rastet UAP",
+        "Burimet e ASFAN (baza e të dhënave, arkivi i të dhënave)",
+        "UFO-t e rreme: avionë, satelitë",
+        "Fotografi, filma, falsifikime"
+      ]
+    },
+    {
+      "title": "Përfundime, pyetje dhe diskutim përfundimtar",
+      "text": "Përfundime, pyetje dhe diskutim përfundimtar.",
+      "chips": [
+        "Përfundime",
+        "Pyetje",
+        "Diskutim përfundimtar"
+      ]
+    }
+  ]
+}

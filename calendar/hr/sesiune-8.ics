@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (8/14)
+DESCRIPTION:Religijske poveznice\n\nReligijske poveznice\, sekte\, sveta uk
+ azanja\, NLO-i u Bibliji? Nebeske otmice\, genetski pokusi\, sotonsko? Vat
+ ikan\, Vallée.\n\nJedan sat izlaganja\, jedan sat rasprave. Primljeni dob
+ ivaju ZOOM poveznicu e-poštom.\nPojedinosti: https://curs.asfan.online/hr
+ /#s8
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

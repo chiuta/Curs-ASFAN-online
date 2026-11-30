@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (1/14)
+DESCRIPTION:Osnove: neidentificirane zrakoplovne/anomalne pojave (UAP/NLO)\
+ n\nNeidentificirane zrakoplovne/anomalne pojave (UAP/NLO)\, osnove: zračn
+ e\, podvodne\, svemirske\, transmedijske. Dnevna\, noćna i radarska viđe
+ nja. Značajke\, slijetanja. Agresivni NLO-i.\n\nJedan sat izlaganja\, jed
+ an sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPojedinosti
+ : https://curs.asfan.online/hr/#s1
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

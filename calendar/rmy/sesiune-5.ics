@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RMY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso le ASFAN-eskoro – Introdukcia ando ufologia
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-rmy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Kurso le ASFAN-eskoro – Introdukcia ando ufologia (5/14)
+DESCRIPTION:I purani istoria le fenomenoski\n\nI purani istoria le fenomeno
+ ski\, folklorikane phandipa\, iele (e dzivine fatshe le romanyake folklore
+ skere)\, e kurcane\, Magonia\, e magikane kruguri thaj e crop circles\, Va
+ llée.\n\nJek ora prezentacia\, jek ora vorba. Ola save lelas len o ZOOM l
+ ink e-mailosa.\nDetali: https://curs.asfan.online/rmy/#s5
+LOCATION:Online\, ko ZOOM
+URL:https://curs.asfan.online/rmy/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:O kurso le ASFAN-eskoro lel peskoro dilibe ando jek ora
+END:VALARM
+END:VEVENT
+END:VCALENDAR

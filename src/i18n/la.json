@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "code": "la",
+    "name": "Latina",
+    "html_lang": "la",
+    "locale": "la_VA"
+  },
+  "dates": {
+    "months": [
+      "",
+      "Ianuarii",
+      "Februarii",
+      "Martii",
+      "Aprilis",
+      "Maii",
+      "Iunii",
+      "Iulii",
+      "Augusti",
+      "Septembris",
+      "Octobris",
+      "Novembris",
+      "Decembris"
+    ],
+    "mon3": [
+      "",
+      "Ian",
+      "Feb",
+      "Mar",
+      "Apr",
+      "Mai",
+      "Iun",
+      "Iul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "wd": [
+      "dies Lunae",
+      "dies Martis",
+      "dies Mercurii",
+      "dies Iovis",
+      "dies Veneris",
+      "dies Saturni",
+      "dies Solis"
+    ],
+    "fmt_long": "{wd}, {d} {month} {y}",
+    "fmt_short": "{d} {mon3} {y}"
+  },
+  "ui": {
+    "nav_home": "Domus",
+    "nav_program": "Ordo",
+    "nav_about": "De cursu",
+    "nav_enroll": "Nomen da",
+    "nav_qr": "Codex QR",
+    "nav_afise": "Tabulae",
+    "afis_h": "Tabulae cursus",
+    "afis_lead": "Duae formae tabulae cursus “Introductio in Ufologiam”. Eas deponere et ad alios invitandos adhibere potes.",
+    "afis_a": "Forma prima – “Idem caelum. Plura responsa.”",
+    "afis_b": "Forma secunda – “Quaestiones verae. Mundi possibiles.”",
+    "afis_a_alt": "Tabula cursus, forma prima: Machu Picchu, UFO supra et imago moderatoris Dan D. Farcaș",
+    "afis_b_alt": "Tabula cursus, forma secunda: statua moai, UFO supra Terram et imago moderatoris Dan D. Farcaș",
+    "afis_dl": "Tabulam deponere (JPG)",
+    "afis_open": "Magnitudine plena aperire",
+    "brand_small": "Cursus: Introductio in Ufologiam",
+    "brand_aria": "ASFAN – Cursus: Introductio in Ufologiam, pagina prima",
+    "menu_btn": "Index ☰",
+    "nav_aria": "Navigatio principalis",
+    "theme_aria": "Thema elige",
+    "skip": "Ad contentum transili",
+    "lang_aria": "Linguam elige",
+    "crumb_home": "Domus",
+    "title_index": "Introductio in Ufologiam – cursus ASFAN, series quarta",
+    "desc_index": "Cursus online gratuitus per ZOOM, a die 18 Nov 2026 ad diem 26 Mai 2027, diebus Mercurii hora 19:00–21:00 (tempus Romaniae). 14 argumenta de phaenomenis aerospatialibus non identificatis. Moderator: Dan D. Farcaș. Lingua Romanica traditur.",
+    "ld_name": "Introductio in Ufologiam (series quarta)",
+    "ld_desc": "Cursus online gratuitus de phaenomenis aerospatialibus non identificatis.",
+    "title_program": "Ordo cursus – Introductio in Ufologiam · ASFAN",
+    "desc_program": "Quattuordecim sessiones cursus ASFAN “Introductio in Ufologiam” (series quarta), a die 18 Novembris 2026 ad diem 26 Maii 2027, diebus Mercurii hora 19:00–21:00 per ZOOM.",
+    "title_about": "De cursu – Introductio in Ufologiam (series quarta) · ASFAN",
+    "desc_about": "Quomodo cursus procedat, quis eum moderetur, quae ad diploma requirantur, loca limitata et quaestiones frequentes.",
+    "title_enroll": "Nomen in cursum dare – Introductio in Ufologiam · ASFAN",
+    "desc_enroll": "Nomen da per epistulam electronicam ad {MAIL} usque ad diem 17 Novembris 2026. Participatio gratuita, loca limitata.",
+    "title_qr": "Codex QR – curs.asfan.online · ASFAN",
+    "desc_qr": "Codices QR pro situ cursus (curs.asfan.online) et pro www.asfanufo.ro, ad imprimendum parati.",
+    "title_session": "Sessio {n}: {title}",
+    "desc_session": "{label}, 19:00–21:00, online per ZOOM. {text}",
+    "hero_sub": "Introductio in",
+    "hero_main": "UFOLOGIAM",
+    "hero_h1_pre": "Introductio in ",
+    "hero_h1_post": " – cursus ASFAN, series quarta",
+    "hero_curs": "Cursus ASFAN",
+    "hero_serie": "(series quarta)",
+    "hero_date": "Novembris 2026 – Maii 2027",
+    "hero_line": "Iter per mundi mysteria, ultra horizontem.",
+    "hero_tags": "UFO/UAP|HOMINES|IDEAE|PROBATIONES|EXPLICATIONES",
+    "cta_enroll": "Gratis nomen da",
+    "cta_program": "Ordinem vide",
+    "mini_tags": "SCIENTIA|HISTORIA|CULTURA|HOMINES|QUAESTIONES|FUTURUM",
+    "hand_l": "Scientia<br>Historia<br>Cultura<br>Homines<br>Quaestiones<br>Futurum",
+    "hand_r": "Mysteria.<br>Homines.<br>Ideae.<br>Ultra horizontem.",
+    "logo_alt": "ASFAN Romania",
+    "motto": "Exploramus<br>Discimus<br>Communicamus",
+    "about_assoc": "Societas ad phaenomena aerospatialia non identificata studenda",
+    "coord_role1": "Moderator cursus",
+    "coord_role2": "Praeses ASFAN",
+    "cd_start": "Cursus incipit – {label}, hora 19:00 (tempus Romaniae)",
+    "cd_done": "Sessio incepit!",
+    "card_when": "Quando?",
+    "card_when_v": "A die 18 Novembris 2026<br>ad diem 26 Maii 2027",
+    "card_when_n": "Plerumque alternis hebdomadibus,<br>diebus Mercurii<br>(feriis publicis<br>et examinum studentium temporibus vitatis)",
+    "card_time": "Hora?",
+    "card_time_v": "19:00 – 21:00",
+    "card_time_n": "(una hora expositionis,<br>una hora disputationis)",
+    "card_where": "Ubi?",
+    "card_where_v": "Online<br>per ZOOM",
+    "card_who": "Cui est?",
+    "card_who_v": "Omnibus qui phaenomena insolita, scientiam, historiam, culturam et mundi mysteria cognoscere student.",
+    "h_study": "Quid studebimus?",
+    "h_study_sub": "Ab <span class=\"oval\">UFO/UAP</span> ad magnas humanitatis quaestiones.",
+    "box_free_t": "Participatio gratuita",
+    "box_free_p": "Participatio gratuita est, et sub finem cursus participes, qui non plus quam ter afuerint, diploma petere possunt.",
+    "box_seats_t": "Loca limitata",
+    "box_seats_p": "Loca limitata sunt. Qui admissi erunt, nexum ZOOM pro unaquaque expositione per epistulam electronicam accipient.",
+    "box_enroll_t": "Inscriptio",
+    "box_enroll_p": "Nomen da epistulam electronicam mittendo<br>ad: <a class=\"mail\" href=\"mailto:{MAIL}\">{MAIL}</a><br>usque ad diem <b>17 Novembris 2026</b>.<br>Admissi certiores fient<br>plerumque secundum ordinem petitionum.",
+    "foot_tag_b": "ASFAN – Una ad cognitionem.",
+    "foot_tag_s": "CURIOSITAS · COGNITIO · COMMUNITAS · FUTURUM CLARIUS",
+    "foot_hand": "Quaestiones verae.<br>Mundi possibiles.",
+    "foot_hand2": "Idem caelum.<br>Plura responsa.",
+    "foot_qr_aria": "Codices QR – curs.asfan.online",
+    "foot_qr_alt": "Codex QR curs.asfan.online",
+    "lb_aria": "Tabula aucta",
+    "lb_dl": "Tabulam deponere",
+    "lb_close": "Claude ✕",
+    "lb_alt": "Tabula cursus",
+    "prog_h1": "<em>Ordo</em> cursus",
+    "prog_lead": "14 sessiones, diebus Mercurii, hora 19:00–21:00 (tempus Romaniae), per ZOOM: una hora expositionis et una hora disputationis. Structura ea est quae pro cursu proposita est.",
+    "prog_expand": "Omnia expandere",
+    "prog_cal_all": "📅 Totum cursum calendario tuo adde",
+    "prog_filter_ph": "Argumentum quaere (e.g. Vallée, CRV, AARO)…",
+    "prog_filter_aria": "In ordine quaere",
+    "prog_session_page": "Pagina sessionis →",
+    "prog_cal": "📅 Calendarium",
+    "prog_note": "Horae secundum tempus Romaniae dantur (EET/EEST). Nexus ZOOM pro unaquaque expositione admissis per epistulam electronicam mittitur.",
+    "s_crumb": "Sessio {n}",
+    "s_lead": "{label}, 19:00–21:00 · online per ZOOM",
+    "fact_date": "Dies",
+    "fact_time": "Hora (Romania)",
+    "fact_format": "Forma",
+    "fact_place": "Locus",
+    "s_format_v": "1 h expositio + 1 h disputatio",
+    "s_place_v": "Online, ZOOM",
+    "s_cd_label": "Usque ad hanc sessionem",
+    "s_cd_done": "Sessio incepit vel finita est",
+    "s_about": "De quibus loquemur",
+    "s_topics": "Ex argumentis tabulae",
+    "s_add_cal": "📅 Calendario adde",
+    "s_enroll": "Nomen in cursum da",
+    "s_note": "Nexus ZOOM sessionis participibus admissis per epistulam electronicam mittitur. Participatio gratuita est; diploma peti potest si non plus quam ter afueris.",
+    "s_all": "Omnes sessiones",
+    "about_h1": "De <em>cursu</em>",
+    "about_lead": "ASFAN – Societas ad phaenomena aerospatialia non identificata studenda – te ad cursum “Introductio in Ufologiam” (series quarta) invitat.",
+    "about_invite": "Invitatio",
+    "about_p1": "Cursus elementa phaenomenorum aerospatialium non identificatorum tractat: res politicas et militares recentissimas, disinformationem, abductiones, nexus folkloricos, religiosos et paranormales, shamanos, conatus explicandi, methodologiam investigationis, falsos UFO, organizationes internationales in hoc campo, et alia.",
+    "about_p2": "Cursus per ZOOM peragitur, plerumque alternis hebdomadibus diebus Mercurii a hora 19:00 ad 21:00, una hora expositionis et una hora disputationis, inter diem 18 Novembris 2026 et diem 26 Maii 2027, feriis publicis et examinum studentium temporibus vitatis.",
+    "about_p3": "Participatio gratuita est, et sub finem cursus participes, qui non plus quam ter afuerint, diploma petere possunt.",
+    "about_p4": "Loca limitata sunt. Nomen da epistulam electronicam mittendo ad <a href=\"mailto:{MAIL}\">{MAIL}</a> usque ad diem 17 Novembris 2026. Admissi (plerumque secundum ordinem petitionum) nexum ZOOM pro unaquaque expositione per epistulam electronicam accipient.",
+    "about_btn_enroll": "Nomen da",
+    "about_btn_program": "Ordo",
+    "posters_h": "Tabulae cursus",
+    "posters_sub": "preme ad augendum",
+    "posters_note": "Tabulae originales Romanice scriptae sunt.",
+    "poster_moai_alt": "Tabula – forma Moai",
+    "poster_anzi_alt": "Tabula – forma Anzi",
+    "poster_moai": "Forma Moai",
+    "poster_anzi": "Forma Anzi",
+    "brief_h": "Summatim",
+    "f_period": "Tempus",
+    "f_period_v": "18 Nov 2026 – 26 Mai 2027",
+    "f_day": "Dies et hora",
+    "f_day_v": "Diebus Mercurii, 19:00–21:00",
+    "f_format_v": "ZOOM · 1 h + 1 h disputatio",
+    "f_cost": "Pretium",
+    "f_cost_v": "Gratis",
+    "f_diploma": "Diploma",
+    "f_diploma_v": "Max. 3 absentiae",
+    "f_seats": "Loca",
+    "f_seats_v": "Limitata",
+    "f_deadline": "Terminus inscriptionis",
+    "f_deadline_v": "17 Novembris 2026",
+    "f_sessions": "Sessiones",
+    "faq_h": "Quaestiones frequentes",
+    "enr_h1": "<em>Inscriptio</em> in cursum",
+    "enr_lead": "Participatio gratuita · loca limitata · terminus: <b>17 Novembris 2026</b>. Admissi (plerumque secundum ordinem petitionum) nexum ZOOM per epistulam electronicam accipiunt.",
+    "enr_cd_label": "Usque ad finem inscriptionis",
+    "enr_cd_done": "Terminus inscriptionis (17 Novembris 2026) praeteriit. Adhuc ad ordinatores scribere potes.",
+    "enr_form_h": "Formula",
+    "enr_note1": "Formula completa epistulam ad ordinatores in programmate epistularum tuo parat; tibi adhuc eam mittere oportet. Data tua in hoc situ non servantur.",
+    "enr_name": "Nomen plenum *",
+    "enr_email": "Epistula electronica pro nexibus ZOOM *",
+    "enr_loc": "Oppidum vel urbs (optionale)",
+    "enr_motiv": "Pauca verba de studio tuo (optionale)",
+    "enr_send": "✉️ Mitte",
+    "enr_copy": "Textum epistulae exscribe",
+    "enr_note2": "Preme “Mitte”: programma epistularum tuum aperitur cum destinatario, argumento et textu iam completis. Restat ut nuntium mittas. Epistula Romanice scripta est, pro ordinatoribus.",
+    "enr_ok": "Si programma epistularum non est apertum, preme “Textum epistulae exscribe” et eum ad {MAIL} mitte.",
+    "enr_direct_h": "Directe per epistulam electronicam",
+    "enr_write": "Scribe ad",
+    "enr_copy_addr": "Inscriptionem exscribe",
+    "enr_cond_h": "Condiciones",
+    "enr_cond": "Participatio gratuita|Numerus locorum limitatus|Diploma ex petitione, si non plus quam ter afueris|Sessiones diebus Mercurii, 19:00–21:00, per ZOOM",
+    "qr_h1": "Codices <em>QR</em>",
+    "qr_lead": "Pro tabulis, nuntiis et materiis impressis. Codices deponi possunt ut PNG (magni) vel SVG (vectoriales, ad imprimendum).",
+    "qr_print": "🖨️ Paginam imprime",
+    "qr_note": "Primus codex ad {SITE}/ ducit, secundus ad {ASFAN}.",
+    "qr_course_h": "Situs cursus",
+    "qr_course_p": "Scrutare ad ordinem, singula et inscriptionem.",
+    "qr_asfan_h": "Situs ASFAN",
+    "qr_asfan_p": "Societas ad phaenomena aerospatialia non identificata studenda.",
+    "qr_copy": "Nexum exscribe",
+    "qr_alt": "Codex QR pro {url}",
+    "ics_summary": "Cursus ASFAN – Introductio in Ufologiam ({n}/14)",
+    "ics_desc": "Una hora expositionis, una hora disputationis. Admissi nexum ZOOM per epistulam electronicam accipiunt.\nSingula: {url}",
+    "ics_loc": "Online, per ZOOM",
+    "ics_alarm": "Cursus ASFAN post unam horam incipit",
+    "ics_cal": "Cursus ASFAN – Introductio in Ufologiam",
+    "lang_notice": "Nota: cursus Romanice traditur. Hic situs ad informationem tantum translatus est.",
+    "faq_lang_q": "Qua lingua cursus habetur?",
+    "faq_lang_a": "Cursus Romanice habetur (expositiones et disputationes). Hic situs in 27 linguas ad informationem tantum translatus est.",
+    "f_lang": "Lingua cursus",
+    "f_lang_v": "Romanica",
+    "share_h": "Cursum communica",
+    "share_native": "Communica…",
+    "share_copy": "Nexum exscribe",
+    "share_via": "Communica per {net}",
+    "share_text": "Cursus online gratuitus “Introductio in Ufologiam” (ASFAN), a die 18 Nov 2026 ad diem 26 Mai 2027, per ZOOM (Romanice habitus)",
+    "inv_h": "INVITATIO",
+    "inv_lead": "ASFAN te invitat ut cursui participes qui inscribitur",
+    "inv_title": "INTRODUCTIO IN UFOLOGIAM",
+    "inv_sign": "Moderator cursus, praeses ASFAN",
+    "plan_h": "Introductio in Ufologiam",
+    "plan_sub": "Cursus ASFAN, Nov 2026 – Mai 2027",
+    "plan_kind": "structura proposita",
+    "plan_cal": "📅 Totum cursum calendario tuo adde",
+    "enr_btn": "✉️ Nomen da per epistulam",
+    "enr_hint": "Programma epistularum tuum aperitur cum destinatario, argumento et nuntio iam completis; nomen tuum adde et mitte. Epistula Romanice scripta est, pro ordinatoribus.",
+    "nav_top": "Summa",
+    "nav_inv": "Invitatio",
+    "plan_ics": "Calendarium",
+    "tz_note": "Horae secundum tempus Romaniae dantur. Londinii: 17:00–19:00; Lutetiae/Berolini: 18:00–20:00.",
+    "enr_gmail": "In Gmail aperi",
+    "enr_copy_msg": "Nuntium exscribe",
+    "enr_alt": "Nullum programma epistularum?",
+    "og_alt": "Tabula cursus “Introductio in Ufologiam” – UFO, statua Moai et imago Dan D. Farcaș",
+    "prog_none": "Nullum argumentum quaestioni tuae respondet.",
+    "over_note": "Cursus finitus est. Gratias omnibus participibus! Nuntii et series proxima: www.asfanufo.ro",
+    "foot_priv": "Secretum: hic situs nullis crustulis, analyticis, vestigiis utitur nec ulla data colligit. Inscriptio fit per epistulam electronicam tuam, directe ad ordinatores missam."
+  },
+  "js": {
+    "copied": "Exscriptum ✓",
+    "copy_manual": "Manu exscribe",
+    "copy_fail": "Exscribi non potuit",
+    "expand": "Omnia expandere",
+    "collapse": "Omnia contrahere",
+    "course_over": "Cursus finitus est. Gratias omnibus participibus!",
+    "course_starts": "Cursus incipit – {label}",
+    "next_session": "Sessio proxima ({n}/14) – {label}",
+    "started": "Sessio incepit!",
+    "u_d": "dies",
+    "u_h": "horae",
+    "u_m": "min",
+    "u_s": "sec",
+    "copy_to": "Ad",
+    "copy_subject": "Argumentum",
+    "copy_label": "Textum epistulae exscribe",
+    "mail_ok": "Factum"
+  },
+  "faq": [
+    [
+      "Quanti constat participare?",
+      "Participatio gratuita est."
+    ],
+    [
+      "Quomodo nexum ZOOM accipio?",
+      "Admissi nexum ZOOM pro unaquaque expositione per epistulam electronicam accipiunt."
+    ],
+    [
+      "Quomodo nomen do?",
+      "Epistulam electronicam ad {MAIL} usque ad diem 17 Novembris 2026 mittendo. Formula quoque in pagina inscriptionis uti potes, quae epistulam tibi parat."
+    ],
+    [
+      "Quo ordine participes admittuntur?",
+      "Loca limitata sunt; admissi plerumque secundum ordinem petitionum eliguntur."
+    ],
+    [
+      "Possumne diploma accipere?",
+      "Ita. Sub finem cursus participes, qui non plus quam ter afuerint, diploma petere possunt."
+    ],
+    [
+      "Quam diu sessio durat et quando habetur?",
+      "Diebus Mercurii, inter horam 19:00 et 21:00: una hora expositionis et una hora disputationis. Sessiones plerumque alternis hebdomadibus habentur, feriis publicis et examinum studentium temporibus vitatis."
+    ],
+    [
+      "Qua de re agitur?",
+      "De rebus politicis et militaribus recentissimis, disinformatione, abductionibus, nexibus folkloricis, religiosis et paranormalibus, shamanis, conatibus explicandi, methodologia investigationis, falsis UFO, organizationibus internationalibus in hoc campo, et aliis."
+    ]
+  ],
+  "topics": [
+    [
+      "Phaenomena aerospatialia non identificata (UFO/UAP)",
+      "Quid scimus, et quid mysterium manet?"
+    ],
+    [
+      "Res politicae et militares recentissimae",
+      "Contextus praesens, consilia arcana, documenta."
+    ],
+    [
+      "Disinformatio et falsi UFO",
+      "Quomodo eos dignoscimus?"
+    ],
+    [
+      "Abductiones et experientiae mirae",
+      "Casus, testimonia, interpretationes."
+    ],
+    [
+      "Nexus folkloricus et historici",
+      "A fabulis ad casus recentes."
+    ],
+    [
+      "Nexus religiosi, paranormales et shamanici",
+      "Opiniones, traditiones, experientiae."
+    ],
+    [
+      "Conatus explicandi",
+      "Hypotheses scientificae, theoriae alternativae."
+    ],
+    [
+      "Methodologia investigationis",
+      "Quomodo casum analysamus?"
+    ],
+    [
+      "Organizationes internationales in hoc campo",
+      "Quis phaenomenon per orbem terrarum tractat?"
+    ],
+    [
+      "Casus celebres et recentes",
+      "Analysis et disputatio critica."
+    ],
+    [
+      "Vestigia falsa et manipulatio",
+      "Verum a disinformatione discernere."
+    ],
+    [
+      "UFO in cultura",
+      "In scientia, arte, cinematographia et societate."
+    ],
+    [
+      "Implicationes pro futuro",
+      "Quid ex phaenomeno discimus?"
+    ],
+    [
+      "Disputatio libera et conclusiones",
+      "Quaestiones vestrae magni momenti sunt."
+    ]
+  ],
+  "sessions": [
+    {
+      "title": "Elementa: phaenomena aerospatialia/anomala non identificata (UAP/UFO)",
+      "text": "Phaenomena aerospatialia/anomala non identificata (UAP/UFO), elementa: aeria, subaquanea, e spatio exteriore, transmedia. Visa diurna, nocturna et radar. Notae, appulsus. UFO aggressiva.",
+      "chips": [
+        "Aeria, subaquanea, e spatio exteriore, transmedia",
+        "Visa diurna, nocturna, radar",
+        "Notae, appulsus",
+        "UFO aggressiva"
+      ]
+    },
+    {
+      "title": "Historia politico-militaris 1942–2017",
+      "text": "Historia politico-militaris 1942–2017, nexus nucleares, casus, conflictus, consilia, Blue Book, Hynek, praescripta. Secretum, disinformatio, tabu, irrisio, complicitas instrumentorum communicationis, mythologia UFO. Etiam in Russia, Britannia, Gallia, America Meridiana etc.",
+      "chips": [
+        "Nexus nucleares",
+        "Casus, conflictus, consilia",
+        "Blue Book, Hynek, praescripta",
+        "Secretum, disinformatio, tabu, irrisio",
+        "Complicitas instrumentorum communicationis, mythologia UFO",
+        "Russia, Britannia, Gallia, America Meridiana"
+      ]
+    },
+    {
+      "title": "Post annum 2017: Congressus, Pentagonum, NASA, AARO",
+      "text": "Post annum 2017: Congressus, Pentagonum, NASA, AARO etc. Inceptiones privatae. Num industria militaris Americana reliquiis UFO usa est? Russia, Sina et ICER, aliae societates. Structurae UFO officiales. Novissimae declassificationes.",
+      "chips": [
+        "Congressus, Pentagonum, NASA, AARO",
+        "Inceptiones privatae",
+        "Reliquiae UFO in industria militari Americana?",
+        "Russia, Sina, ICER, aliae societates",
+        "Structurae UFO officiales",
+        "Novissimae declassificationes"
+      ]
+    },
+    {
+      "title": "Congressus propinqui gradus 3–4",
+      "text": "Congressus propinqui gradus 3–4. Contactus, contactarii, abductiones, scaena, experimenta genetica, indoctrinatio, notae speciales, probationes, abductiones sine reditu. Hopkins, Mack etc. Mutilationes, cryptozoologia, reservationes?",
+      "chips": [
+        "Contactus, contactarii",
+        "Abductiones, scaena, experimenta genetica",
+        "Indoctrinatio, notae speciales, probationes",
+        "Abductiones sine reditu",
+        "Hopkins, Mack",
+        "Mutilationes, cryptozoologia, reservationes?"
+      ]
+    },
+    {
+      "title": "Historia antiqua phaenomeni",
+      "text": "Historia antiqua phaenomeni, nexus folklorici, iele (entia feminea fatis similia e folklore Romanico), nani, Magonia, circuli magici et circuli in segetibus, Vallée.",
+      "chips": [
+        "Nexus folklorici",
+        "Iele (fatae), nani",
+        "Magonia",
+        "Circuli magici et circuli in segetibus",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Nexus cum paranormalibus",
+      "text": "Nexus cum paranormalibus. Technica CRV (Controlled Remote Viewing, visio remota moderata), channeling, Akasha, reincarnationes? Aspectus spirituales, itinera spiritus, shamani, technicae, Mack.",
+      "chips": [
+        "CRV, visio remota",
+        "Channeling, Akasha",
+        "Reincarnationes?",
+        "Aspectus spirituales, itinera spiritus",
+        "Shamani, technicae",
+        "Mack"
+      ]
+    },
+    {
+      "title": "Casus Romanici notabiles",
+      "text": "Casus Romanici notabiles. Historia, ufologi, societates, ephemerides.",
+      "chips": [
+        "Historia",
+        "Ufologi",
+        "Societates",
+        "Ephemerides"
+      ]
+    },
+    {
+      "title": "Nexus religiosi",
+      "text": "Nexus religiosi, sectae, apparitiones sanctae, UFO in Biblia? Abductiones caelestes, experimenta genetica, satanica? Vaticanum, Vallée.",
+      "chips": [
+        "Sectae, apparitiones sanctae",
+        "UFO in Biblia?",
+        "Abductiones caelestes",
+        "Experimenta genetica, satanica?",
+        "Vaticanum",
+        "Vallée"
+      ]
+    },
+    {
+      "title": "Civilizationes antiquae",
+      "text": "Civilizationes antiquae, Siluriani, Atlantis, Nibiru, Anunnaki, Pleiadiani, reptiliani. Paleoastronautica, OOPArts, aedificia cyclopea, mumiae.",
+      "chips": [
+        "Siluriani, Atlantis",
+        "Nibiru, Anunnaki",
+        "Pleiadiani, reptiliani",
+        "Paleoastronautica, OOPArts",
+        "Aedificia cyclopea, mumiae"
+      ]
+    },
+    {
+      "title": "Explicationes possibiles",
+      "text": "Explicationes possibiles: viatores temporis? Intraterrestres? Etc. Duae hypotheses extraterrestres, hypercivilizationes, condiciones, sui interitus, non-interventio. Hypnosis culturalis, limites, consequentiae possibiles.",
+      "chips": [
+        "Viatores temporis? Intraterrestres?",
+        "Duae hypotheses extraterrestres",
+        "Hypercivilizationes, sui interitus, non-interventio",
+        "Hypnosis culturalis, limites, consequentiae"
+      ]
+    },
+    {
+      "title": "Conatus revelationis",
+      "text": "Conatus revelationis. Declassificationes. Eritne contactus? Qualis erit? Quibus condicionibus? Habitus praesens erga revelationem: milites, investigatores, religiosi, publicum generale.",
+      "chips": [
+        "Declassificationes",
+        "Eritne contactus? Qualis erit?",
+        "Habitus erga revelationem: milites, investigatores, religiosi, publicum generale"
+      ]
+    },
+    {
+      "title": "Plures casus Romanici et expositiones apertae",
+      "text": "Plures casus Romanici. Expositiones apertae. Pelliculae, photographiae etc.",
+      "chips": [
+        "Plures casus Romanici",
+        "Expositiones apertae",
+        "Pelliculae, photographiae"
+      ]
+    },
+    {
+      "title": "Methodologia investigationis et falsi UFO",
+      "text": "Methodologia, quomodo casus UAP investigamus, subsidia ASFAN (basis datorum, archivum datorum etc.). Quomodo UFO agnoscere/discernere, falsi UFO, aircraft, satellites, photographiae et pelliculae, falsificationes.",
+      "chips": [
+        "Quomodo casus UAP investigamus",
+        "Subsidia ASFAN (basis datorum, archivum datorum)",
+        "Falsi UFO: aircraft, satellites",
+        "Photographiae, pelliculae, falsificationes"
+      ]
+    },
+    {
+      "title": "Conclusiones, quaestiones et disputatio finalis",
+      "text": "Conclusiones, quaestiones et disputatio finalis.",
+      "chips": [
+        "Conclusiones",
+        "Quaestiones",
+        "Disputatio finalis"
+      ]
+    }
+  ]
+}

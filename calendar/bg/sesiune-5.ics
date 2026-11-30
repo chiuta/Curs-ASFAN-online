@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//BG
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Въведение в уфология
+ та
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s5-bg@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Курс на ASFAN – Въведение в уфологията 
+ (5/14)
+DESCRIPTION:Древната история на явлението\n\nДр
+ евната история на явлението\, фолклорни 
+ връзки\, иеле (феподобни женски същества 
+ от румънския фолклор)\, джуджета\, Магони
+ я\, магически кръгове и кръгове в посевит
+ е\, Вале.\n\nЕдин час изложение\, един час д
+ искусия. Приетите получават връзката къ
+ м ZOOM по имейл.\nПодробности: https://curs.asfan.onlin
+ e/bg/#s5
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/bg/#s5
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсът на ASFAN започва след един час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

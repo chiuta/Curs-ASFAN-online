@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (4/14)
+DESCRIPTION:3-4-nci derece yaqın temaslar\n\n3-4-nci derece yaqın temasla
+ r. Temaslar\, kontaktorlar\, qaçırmalar\, senariy\, genetik tecribeler\,
+  telqin\, hususiy hasiyetler\, deliller\, qaytmağan qaçırmalar. Hopkins
+ \, Mack ve ilâh. Mutilatsiyalar\, kriptozoologiya\, çekinmeler?\n\nBir s
+ aat maruza\, bir saat muzakere. Qabul etilgenler ZOOM bağlantısını e-p
+ oçta ile alırlar.\nTafsilât: https://curs.asfan.online/crh/#s4
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (8/14)
+DESCRIPTION:Θρησκευτικές συνδέσεις\n\nΘρησκευτ
+ ικές συνδέσεις\, αιρέσεις\, άγιες εμφανίσ
+ εις\, UFO στη Βίβλο\; Ουράνιες απαγωγές\, γε
+ νετικά πειράματα\, σατανικά\; Βατικανό\, Va
+ llée.\n\nΜία ώρα παρουσίαση\, μία ώρα συζήτη
+ ση. Όσοι γίνουν δεκτοί λαμβάνουν τον σύν
+ δεσμο ZOOM με e-mail.\nΛεπτομέρειες: https://curs.asfan
+ .online/el/#s8
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

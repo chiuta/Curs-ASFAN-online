@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CS
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurz ASFAN – Úvod do ufologie
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s3-cs@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Kurz ASFAN – Úvod do ufologie (3/14)
+DESCRIPTION:Po roce 2017: Kongres\, Pentagon\, NASA\, AARO\n\nPo roce 2017:
+  Kongres\, Pentagon\, NASA\, AARO atd. Soukromé iniciativy. Využil ameri
+ cký vojenský průmysl trosky UFO? Rusko\, Čína a ICER\, další asocia
+ ce. Oficiální struktury pro UFO. Nejnovější odtajnění.\n\nHodina p
+ řednášky\, hodina diskuse. Přijatí obdrží odkaz na ZOOM e-mailem.\n
+ Podrobnosti: https://curs.asfan.online/cs/#s3
+LOCATION:Online\, přes ZOOM
+URL:https://curs.asfan.online/cs/#s3
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurz ASFAN začíná za hodinu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

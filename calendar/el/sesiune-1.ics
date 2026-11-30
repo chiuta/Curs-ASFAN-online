@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Μάθημα ASFAN – Εισαγωγή στην Ουφολο
+ γία
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s1-el@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261118T170000Z
+DTEND:20261118T190000Z
+SUMMARY:Μάθημα ASFAN – Εισαγωγή στην Ουφολογία
+  (1/14)
+DESCRIPTION:Τα βασικά: ανώνυμα αεροδιαστημικά/
+ ανώμαλα φαινόμενα (UAP/UFO)\n\nΑνώνυμα αεροδι
+ αστημικά/ανώμαλα φαινόμενα (UAP/UFO)\, τα βασ
+ ικά: εναέρια\, υποβρύχια\, διαστημικά\, δι
+ αμεσολαβητικά (trans-medium). Παρατηρήσεις την
+  ημέρα\, τη νύχτα και με ραντάρ. Χαρακτηρι
+ στικά\, προσγειώσεις. Επιθετικά UFO.\n\nΜία 
+ ώρα παρουσίαση\, μία ώρα συζήτηση. Όσοι γ
+ ίνουν δεκτοί λαμβάνουν τον σύνδεσμο ZOOM μ
+ ε e-mail.\nΛεπτομέρειες: https://curs.asfan.online/el/#s1
+LOCATION:Διαδικτυακά\, μέσω ZOOM
+URL:https://curs.asfan.online/el/#s1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Το μάθημα ASFAN ξεκινά σε μία ώρα
+END:VALARM
+END:VEVENT
+END:VCALENDAR

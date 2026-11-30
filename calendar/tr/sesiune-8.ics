@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursu – Ufolojiye Giriş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-tr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:ASFAN kursu – Ufolojiye Giriş (8/14)
+DESCRIPTION:Dinsel bağlantılar\n\nDinsel bağlantılar\, tarikatlar\, kut
+ sal görüntüler\, İncil’de UFO’lar mı? Göksel kaçırılmalar\, g
+ enetik deneyler\, şeytani mi? Vatikan\, Vallée.\n\nBir saat sunum\, bir 
+ saat tartışma. Kabul edilenler ZOOM bağlantısını e-posta ile alır.\
+ nAyrıntılar: https://curs.asfan.online/tr/#s8
+LOCATION:Çevrimiçi\, ZOOM üzerinden
+URL:https://curs.asfan.online/tr/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursu bir saat sonra başlıyor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

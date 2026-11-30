@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//MK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс на ASFAN – Вовед во уфологијата
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s8-mk@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+SUMMARY:Курс на ASFAN – Вовед во уфологијата (8/1
+ 4)
+DESCRIPTION:Религиозни врски\n\nРелигиозни врс
+ ки\, секти\, света појавувања\, НЛО во Библ
+ ијата? Небесни киднапирања\, генетски ек
+ сперименти\, сатанистички? Ватикан\, Вале
+ .\n\nЕден час излагање\, еден час дискусија
+ . Примените ја добиваат врската за ZOOM по 
+ е-пошта.\nДетали: https://curs.asfan.online/mk/#s8
+LOCATION:Онлајн\, преку ZOOM
+URL:https://curs.asfan.online/mk/#s8
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курсот на ASFAN започнува за еден час
+END:VALARM
+END:VEVENT
+END:VCALENDAR

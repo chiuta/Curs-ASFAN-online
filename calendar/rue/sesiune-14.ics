@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RUE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс ASFAN – Вступ до уфолоґиї
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s14-rue@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270526T160000Z
+DTEND:20270526T180000Z
+SUMMARY:Курс ASFAN – Вступ до уфолоґиї (14/14)
+DESCRIPTION:Закончки\, питаня и закончна розгв
+ арка\n\nЗакончки\, питаня и закончна розгв
+ арка.\n\nЄдна година предавания\, єдна год
+ ина розгварки. Приявени достануц ZOOM линк
+  з е-пошту.\nДетайли: https://curs.asfan.online/rue/#s14
+LOCATION:Онлайн\, през ZOOM
+URL:https://curs.asfan.online/rue/#s14
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс ASFAN почина за єдну годину
+END:VALARM
+END:VEVENT
+END:VCALENDAR

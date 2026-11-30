@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//SR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Курс удружења ASFAN – Увод у уфологи
+ ју
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s4-sr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Курс удружења ASFAN – Увод у уфологију 
+ (4/14)
+DESCRIPTION:Блиски сусрети 3. и 4. врсте\n\nБлиски
+  сусрети 3. и 4. врсте. Контакти\, контактер
+ и\, отмице\, сценарио\, генетички експерим
+ енти\, индоктринација\, посебне карактер
+ истике\, докази\, отмице без повратка. Хоп
+ кинс\, Мек итд. Сакаћења\, криптозоологиј
+ а\, резервати?\n\nЈедан сат излагања\, једа
+ н сат дискусије. Примљени полазници ZOOM в
+ езу добијају имејлом.\nДетаљи: https://curs.asfan.
+ online/sr/#s4
+LOCATION:Онлајн\, преко ZOOM-а
+URL:https://curs.asfan.online/sr/#s4
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Курс удружења ASFAN почиње за један с
+ ат
+END:VALARM
+END:VEVENT
+END:VCALENDAR

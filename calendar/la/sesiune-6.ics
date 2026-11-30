@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//LA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cursus ASFAN – Introductio in Ufologiam
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s6-la@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
+SUMMARY:Cursus ASFAN – Introductio in Ufologiam (6/14)
+DESCRIPTION:Nexus cum paranormalibus\n\nNexus cum paranormalibus. Technica 
+ CRV (Controlled Remote Viewing\, visio remota moderata)\, channeling\, Aka
+ sha\, reincarnationes? Aspectus spirituales\, itinera spiritus\, shamani\,
+  technicae\, Mack.\n\nUna hora expositionis\, una hora disputationis. Admi
+ ssi nexum ZOOM per epistulam electronicam accipiunt.\nSingula: https://cur
+ s.asfan.online/la/#s6
+LOCATION:Online\, per ZOOM
+URL:https://curs.asfan.online/la/#s6
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Cursus ASFAN post unam horam incipit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

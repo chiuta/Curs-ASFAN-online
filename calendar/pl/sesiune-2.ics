@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurs ASFAN – Wprowadzenie do ufologii
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s2-pl@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:Kurs ASFAN – Wprowadzenie do ufologii (2/14)
+DESCRIPTION:Historia polityczno-wojskowa 1942–2017\n\nHistoria polityczno
+ -wojskowa 1942–2017\, powiązania nuklearne\, katastrofy\, konflikty\, p
+ rojekty\, Blue Book\, Hynek\, regulacje. Tajność\, dezinformacja\, tabu\
+ , wyśmiewanie\, współudział mediów\, mitologia UFO. Także w Rosji\, 
+ Wielkiej Brytanii\, Francji\, Ameryce Południowej itd.\n\nGodzina wykład
+ u\, godzina dyskusji. Przyjęte osoby otrzymują link ZOOM e-mailem.\nSzcz
+ egóły: https://curs.asfan.online/pl/#s2
+LOCATION:Online\, przez ZOOM
+URL:https://curs.asfan.online/pl/#s2
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Kurs ASFAN rozpoczyna się za godzinę
+END:VALARM
+END:VEVENT
+END:VCALENDAR

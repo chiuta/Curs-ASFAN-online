@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//RMY
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso le ASFAN-eskoro – Introdukcia ando ufologia
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-rmy@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurso le ASFAN-eskoro – Introdukcia ando ufologia (13/14)
+DESCRIPTION:Metodologia le rodimaskiri thaj čoře UFO-ura\n\nMetodologia\,
+  sar rodas e UAP cazuri\, ASFAN resursi (baza le datengiri\, arhiva le dat
+ engiri etc.). Sar pindžaras/ašaras jek UFO\, čoře UFO-ura\, aeroplani\
+ , satelitura\, fotografii thaj filmi\, falšificacii.\n\nJek ora prezentac
+ ia\, jek ora vorba. Ola save lelas len o ZOOM link e-mailosa.\nDetali: htt
+ ps://curs.asfan.online/rmy/#s13
+LOCATION:Online\, ko ZOOM
+URL:https://curs.asfan.online/rmy/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:O kurso le ASFAN-eskoro lel peskoro dilibe ando jek ora
+END:VALARM
+END:VEVENT
+END:VCALENDAR

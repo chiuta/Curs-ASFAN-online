@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//HR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN-ov tečaj – Uvod u ufologiju
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-hr@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN-ov tečaj – Uvod u ufologiju (13/14)
+DESCRIPTION:Metodologija istraživanja i lažni NLO-i\n\nMetodologija\, kak
+ o istražujemo slučajeve UAP-a\, ASFAN-ovi resursi (baza podataka\, arhiv
+ a podataka itd.). Kako prepoznati/razlikovati NLO\, lažni NLO-i\, zrakopl
+ ovi\, sateliti\, fotografije i filmovi\, krivotvorine.\n\nJedan sat izlaga
+ nja\, jedan sat rasprave. Primljeni dobivaju ZOOM poveznicu e-poštom.\nPo
+ jedinosti: https://curs.asfan.online/hr/#s13
+LOCATION:Online\, putem ZOOM-a
+URL:https://curs.asfan.online/hr/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN-ov tečaj počinje za sat vremena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

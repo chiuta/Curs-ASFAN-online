@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//EO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Kurso de ASFAN – Enkonduko en ufologion
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-eo@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:Kurso de ASFAN – Enkonduko en ufologion (13/14)
+DESCRIPTION:Esplormetodologio kaj falsaj ufoj\n\nMetodologio\, kiel ni espl
+ oras kazojn de UAP\, rimedoj de ASFAN (datumbazo\, datuma arkivo ktp.). Ki
+ el rekoni/distingi ufon\, falsaj ufoj\, aviadiloj\, satelitoj\, fotoj kaj 
+ filmoj\, falsaĵoj.\n\nUnu horo da prezentado\, unu horo da diskuto. La ak
+ ceptitoj ricevas la ZOOM-ligilon per retpoŝto.\nDetaloj: https://curs.asf
+ an.online/eo/#s13
+LOCATION:Rete\, per ZOOM
+URL:https://curs.asfan.online/eo/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:La kurso de ASFAN komenciĝas post unu horo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

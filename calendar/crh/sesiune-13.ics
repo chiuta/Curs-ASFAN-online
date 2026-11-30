@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ASFAN//Curs Ufologie 4//CRH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ASFAN kursı – Ufologiyağa kirsiş
+BEGIN:VEVENT
+UID:asfan-ufologie-4-s13-crh@curs.asfan.online
+DTSTAMP:20261130T181848Z
+SEQUENCE:762
+STATUS:CONFIRMED
+DTSTART:20270512T160000Z
+DTEND:20270512T180000Z
+SUMMARY:ASFAN kursı – Ufologiyağa kirsiş (13/14)
+DESCRIPTION:Teşkerüv metodologiyası ve yalan UFO’lar\n\nMetodologiya\,
+  UAP vaqialarını nasıl teşkeremiz\, ASFAN imkânları (malümat bazas
+ ı\, malümat arhivi ve ilâh). UFO’nı nasıl tanımaq/ayırmaq\, yalan
+  UFO’lar\, ayrıplanlar\, kök cismleri\, fotosuretler ve filmler\, saht
+ eler.\n\nBir saat maruza\, bir saat muzakere. Qabul etilgenler ZOOM bağla
+ ntısını e-poçta ile alırlar.\nTafsilât: https://curs.asfan.online/cr
+ h/#s13
+LOCATION:Onlayn\, ZOOM vastasınen
+URL:https://curs.asfan.online/crh/#s13
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:ASFAN kursı bir saattan soñ başlana
+END:VALARM
+END:VEVENT
+END:VCALENDAR
