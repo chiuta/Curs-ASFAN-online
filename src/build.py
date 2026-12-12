@@ -30,6 +30,11 @@ E = html.escape
 import hashlib
 BUILD_UTC = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 BUILD_SEQ = int((dt.datetime.now(dt.timezone.utc) - dt.datetime(2026,10,30,tzinfo=dt.timezone.utc)).total_seconds() // 3600)
+# Singurul script inline al paginilor (tema, înainte de prima afișare). CSP-ul îl admite prin hash SHA-256,
+# nu prin 'unsafe-inline': orice alt script inline (injectat) este blocat de browser.
+THEME_JS = "document.documentElement.classList.add('js');try{var t=new URLSearchParams(location.search).get('tema')||localStorage.getItem('asfan-theme-v3');if(t==='anzi'||t==='moai')document.documentElement.setAttribute('data-theme',t)}catch(e){}"
+import base64 as _b64
+THEME_JS_HASH = "sha256-" + _b64.b64encode(hashlib.sha256(THEME_JS.encode("utf-8")).digest()).decode()
 def av(rel): return hashlib.md5(open(f"{OUT}/assets/{rel}","rb").read()).hexdigest()[:8]
 CODE = "ro"; LD = DATA["ro"]; UI = LD["ui"]; P = ""; CAL = "calendar/"; SESS = []
 
@@ -134,11 +139,11 @@ def head(title, desc, page, path, extra=""):
 <meta property="og:url" content="{canon}"><meta property="og:site_name" content="ASFAN – curs.asfan.online"><meta property="og:image" content="{SITE}/assets/og.jpg">
 <meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A("og_alt")}"><meta name="twitter:image:alt" content="{A("og_alt")}">
 {"".join(f'<meta property="og:locale:alternate" content="{DATA[l]["meta"]["locale"]}">' for l in LANGS if l != CODE)}
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' '{THEME_JS_HASH}'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="build" content="{BUILD}">
 <meta name="twitter:card" content="summary_large_image">
-<script>document.documentElement.classList.add('js');try{{var t=new URLSearchParams(location.search).get('tema')||localStorage.getItem('asfan-theme-v3');if(t==='anzi'||t==='moai')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
+<script>{THEME_JS}</script>
 <link rel="preload" href="{P}assets/fonts/mont-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{P}assets/style.css?v={av("style.css")}">
 {extra}

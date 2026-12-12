@@ -56,7 +56,7 @@ document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener(
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)})}else document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});
 /* ---- Lightbox ---- */
 var lb=document.getElementById('lb');
-document.querySelectorAll('[data-poster]').forEach(function(b){b.addEventListener('click',function(){if(!lb||!lb.showModal){window.open(b.dataset.poster,'_blank');return}
+document.querySelectorAll('[data-poster]').forEach(function(b){b.addEventListener('click',function(){if(!lb||!lb.showModal){window.open(b.dataset.poster,'_blank','noopener');return}
   lb.querySelector('img').src=b.dataset.poster;lb.querySelector('a.dl').href=b.dataset.poster;lb.showModal()})});
 if(lb){lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('in'))lb.close()});var cl=lb.querySelector('.close');if(cl)cl.addEventListener('click',function(){lb.close()})}
 /* ---- Program accordion ---- */
