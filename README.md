@@ -41,6 +41,8 @@ The texts are in `src/i18n/<code>.json` (source: `ro.json`). For a new language:
 
 ## Credits and licences
 
+Code (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`): Apache-2.0, see [LICENSE](LICENSE). Not covered: the course texts, the ASFAN logo, names, poster artwork and photographs, which are © ASFAN / their authors and used with permission.
+
 Fonts: **Montserrat** and **Source Sans 3**, under the SIL Open Font License 1.1 (texts in `assets/fonts/OFL-*.txt`), bundled through the Fontsource packages. The poster images and the photograph belong to ASFAN / their authors.
 
 ## Registration

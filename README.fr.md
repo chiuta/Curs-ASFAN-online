@@ -41,6 +41,8 @@ Les textes se trouvent dans `src/i18n/<code>.json` (source : `ro.json`). Pour un
 
 ## Crédits et licences
 
+Code (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`) : Apache-2.0, voir [LICENSE](LICENSE). Ne sont pas couverts : les textes du cours, le logo d’ASFAN, les noms, les visuels d’affiche et les photographies, qui sont © ASFAN / leurs auteurs et utilisés avec autorisation.
+
 Polices : **Montserrat** et **Source Sans 3**, sous licence SIL Open Font License 1.1 (textes dans `assets/fonts/OFL-*.txt`), intégrées via les paquets Fontsource. Les images de l’affiche et la photographie appartiennent à ASFAN / à leurs auteurs.
 
 ## Inscription

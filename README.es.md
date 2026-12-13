@@ -41,6 +41,8 @@ Los textos están en `src/i18n/<código>.json` (fuente: `ro.json`). Para un idio
 
 ## Créditos y licencias
 
+Código (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`): Apache-2.0, véase [LICENSE](LICENSE). No quedan cubiertos: los textos del curso, el logotipo de ASFAN, los nombres, los carteles y las fotografías, que son © ASFAN / sus autores y se usan con permiso.
+
 Fuentes: **Montserrat** y **Source Sans 3**, con licencia SIL Open Font License 1.1 (textos en `assets/fonts/OFL-*.txt`), incluidas mediante los paquetes de Fontsource. Las imágenes del cartel y la fotografía pertenecen a ASFAN / a sus autores.
 
 ## Inscripción

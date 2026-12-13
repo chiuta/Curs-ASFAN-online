@@ -41,6 +41,8 @@ A szövegek a `src/i18n/<kód>.json` fájlokban vannak (forrás: `ro.json`). Új
 
 ## Köszönetnyilvánítás és licencek
 
+Kód (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`): Apache-2.0, lásd [LICENSE](LICENSE). Nem vonatkozik rá: a kurzus szövegei, az ASFAN logója, a nevek, a plakátgrafikák és a fényképek, amelyek © ASFAN / szerzőik, és engedéllyel szerepelnek.
+
 Betűtípusok: **Montserrat** és **Source Sans 3**, SIL Open Font License 1.1 alatt (szövegek: `assets/fonts/OFL-*.txt`), a Fontsource csomagokon keresztül beépítve. A plakát képei és a fénykép az ASFAN-t / szerzőiket illetik.
 
 ## Jelentkezés

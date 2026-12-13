@@ -43,6 +43,8 @@ Textele sunt în `src/i18n/<cod>.json` (sursa: `ro.json`). Pentru o limbă nouă
 
 ## Credite și licențe
 
+Cod (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`): Apache-2.0, vezi [LICENSE](LICENSE). Nu sunt acoperite: textele cursului, logo-ul ASFAN, numele, afișele și fotografiile, care sunt © ASFAN / autorii lor și folosite cu permisiune.
+
 Fonturi: **Montserrat** și **Source Sans 3**, sub licența SIL Open Font License 1.1 (textele în `assets/fonts/OFL-*.txt`), încorporate prin pachetele Fontsource. Imaginile afișului și fotografia aparțin ASFAN / autorilor lor.
 
 ## Înscriere

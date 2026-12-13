@@ -41,6 +41,8 @@ I testi sono in `src/i18n/<codice>.json` (sorgente: `ro.json`). Per una nuova li
 
 ## Crediti e licenze
 
+Codice (`src/build.py`, `src/build_single.py`, `assets/app.js`, `assets/style.css`): Apache-2.0, vedi [LICENSE](LICENSE). Non sono coperti: i testi del corso, il logo ASFAN, i nomi, le grafiche del manifesto e le fotografie, che sono © ASFAN / i rispettivi autori e usati con permesso.
+
 Font: **Montserrat** e **Source Sans 3**, con licenza SIL Open Font License 1.1 (testi in `assets/fonts/OFL-*.txt`), inclusi tramite i pacchetti Fontsource. Le immagini del manifesto e la fotografia appartengono ad ASFAN / ai rispettivi autori.
 
 ## Iscrizione
