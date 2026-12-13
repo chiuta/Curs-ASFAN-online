@@ -1,0 +1,9 @@
+Curs-ASFAN-online
+Copyright 2026 Alexandru-Ionuț Chiuță (Alexio) <alexio@trom.tf>
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Versions released before 2026-12-02 were released under the MIT License.
+
+The Apache-2.0 license covers the source code only (src/build.py, src/build_single.py, assets/app.js, assets/style.css).
+Not covered: texts of the course (invitație, plan), the ASFAN logo, names, poster artwork and photographs, which are © ASFAN / their authors, used with permission.
+Fonts (Montserrat, Source Sans 3) are under the SIL Open Font License 1.1 (assets/fonts/OFL-*.txt).
