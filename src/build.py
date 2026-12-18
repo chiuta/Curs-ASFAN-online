@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Generează site-ul static multilingv curs.asfan.online în ./site (ro la rădăcină, celelalte limbi în ./site/<cod>/)"""
-import os, json, html, datetime as dt, shutil
+import os, re, json, html, datetime as dt, shutil
 import segno
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -139,10 +139,12 @@ def head(title, desc, page, path, extra=""):
 <meta property="og:url" content="{canon}"><meta property="og:site_name" content="ASFAN – curs.asfan.online"><meta property="og:image" content="{SITE}/assets/og.jpg">
 <meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A("og_alt")}"><meta name="twitter:image:alt" content="{A("og_alt")}">
 {"".join(f'<meta property="og:locale:alternate" content="{DATA[l]["meta"]["locale"]}">' for l in LANGS if l != CODE)}
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' '{THEME_JS_HASH}'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self' '{THEME_JS_HASH}'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="build" content="{BUILD}">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title, quote=True)}"><meta name="twitter:description" content="{E(desc, quote=True)}"><meta name="twitter:image" content="{SITE}/assets/og.jpg">
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="author" content="ASFAN">
+<link rel="manifest" href="{P}manifest.webmanifest"><link rel="apple-touch-icon" href="{P}assets/apple-touch-icon.png"><link rel="icon" href="{P}assets/icon-192.png" sizes="192x192" type="image/png">
 <script>{THEME_JS}</script>
 <link rel="preload" href="{P}assets/fonts/mont-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{P}assets/style.css?v={av("style.css")}">
@@ -192,7 +194,7 @@ def foot():
     </div></div>
   </div>
   {share_block()}
-  <div class="wrap foot-links">{links}<a href="mailto:{MAIL}">{MAIL}</a></div>
+  <div class="wrap foot-links">{links}<a href="calitate.html" lang="{CODE}">{QL[CODE][0]}</a><a href="mailto:{MAIL}">{MAIL}</a></div>
   <p class="wrap priv" data-k="foot_priv">{T("foot_priv")}</p>
 </footer>
 <script src="{P}assets/sessions.js?v={av("sessions.js")}"></script>
@@ -334,7 +336,7 @@ def page_index():
       <summary><span class="num">{x["n"]}</span><h3 class="sh"><span class="dt">{x["label"]} · 19:00–21:00</span>{"" if SIMPLE else '<span class="tt">' + E(x["title"]) + '</span>'}</h3></summary>
       <div class="body"><p>{E(x["text"])}</p>
         {"" if SIMPLE else '<ul class="chips">' + "".join(f"<li>{E(c)}</li>" for c in x["chips"]) + '</ul>'}
-        <p style="margin-top:14px"><a class="btn btn-ghost" href="{P}{CAL}sesiune-{x["n"]}.ics" data-ics="sesiune-{x["n"]}" download>{T("prog_cal")}</a></p></div>
+        <p class="mt14"><a class="btn btn-ghost" href="{P}{CAL}sesiune-{x["n"]}.ics" data-ics="sesiune-{x["n"]}" download>{T("prog_cal")}</a></p></div>
     </details>
 ''' for x in SESS)
     plan_block = f'''<section class="doc plan" id="plan" aria-labelledby="h-plan">
@@ -406,6 +408,20 @@ def page_index():
 '''
     return h + b + foot()
 
+# ------------------------------------------------------------------ calitate și securitate
+QL = {"ro":("Calitate și securitate","Indicatori de performanță și securitate ai site-ului curs.asfan.online: scoruri Lighthouse măsurate și verificări în direct în browserul tău."),
+      "en":("Quality and security","Performance and security indicators of curs.asfan.online: measured Lighthouse scores and live checks in your browser.")}
+for _l,_n in {"fr":"Qualité et sécurité","it":"Qualità e sicurezza","es":"Calidad y seguridad","pt":"Qualidade e segurança","de":"Qualität und Sicherheit","hu":"Minőség és biztonság"}.items(): QL[_l] = (_n, QL["en"][1])
+def page_quality():
+    h = head(QL[CODE][0] + " · ASFAN", QL[CODE][1], "calitate", "calitate.html")
+    return re.sub(r'href="#(inv|plan|inscriere|afise|qr)"', r'href="index.html#\1"', h + notice() + f'''<section class="doc qpage" id="calitate">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">{T("crumb_home")}</a> › {E(QL[CODE][0])}</div>
+    <div id="calitate-root" data-src="{P}quality.json" data-sec="{P}.well-known/security.txt" data-repo="https://github.com/chiuta/Curs-ASFAN-online"><h2>{E(QL[CODE][0])}</h2><p>{E(QL[CODE][1])} <a href="mailto:alexio@trom.tf">alexio@trom.tf</a> · <a href="{P}.well-known/security.txt">security.txt</a></p></div>
+  </div>
+</section>
+''' + foot().replace('</body></html>', f'<script src="{P}assets/calitate.js?v={av("calitate.js")}"></script>\n</body></html>'))
+
 # ------------------------------------------------------------------ scriere
 for CODE in LANGS:
     LD = DATA[CODE]; UI = LD["ui"]; SESS = build_sess()
@@ -423,6 +439,7 @@ for CODE in LANGS:
         titles={"index":UI["title_index"]},
         cd_start=UI["cd_start"]),ensure_ascii=False)+";\n")
     write("index.html", page_index())
+    write("calitate.html", page_quality())
     base = SITE + "/" + ("" if CODE == "ro" else CODE + "/")
     olds = {"program.html":"#plan","detalii.html":"#inv","inscriere.html":"#inscriere","qr.html":"#qr"}
     olds.update({f"sesiune-{i}.html": f"#s{i}" for i in range(1, 15)})
@@ -442,8 +459,11 @@ open(f"{OUT}/404.html","w",encoding="utf-8").write(f'''<!DOCTYPE html>
 <body><main><h1>Pagina nu a fost găsită</h1><p>Te ducem la pagina cursului „Introducere în ufologie”…</p><p><a href="{SITE}/">curs.asfan.online</a></p></main></body></html>
 ''')
 open(f"{OUT}/assets/favicon.svg","w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#06142f"/><ellipse cx="32" cy="30" rx="24" ry="8" fill="#4cc9ff"/><ellipse cx="32" cy="26" rx="11" ry="9" fill="#bfe6ff"/><path d="M22 38l-6 14h32l-6-14z" fill="#f7b733" opacity=".55"/></svg>')
+os.makedirs(f"{OUT}/.well-known", exist_ok=True)
+open(f"{OUT}/.well-known/security.txt","w").write(f"Contact: mailto:alexio@trom.tf\nExpires: 2027-12-18T00:00:00.000Z\nPreferred-Languages: ro, en\nCanonical: {SITE}/.well-known/security.txt\n")
+open(f"{OUT}/manifest.webmanifest","w",encoding="utf-8").write(json.dumps({"name":"Introducere în ufologie – curs ASFAN","short_name":"Curs ASFAN","description":DATA["ro"]["ui"]["desc_index"],"lang":"ro","start_url":"/","scope":"/","display":"browser","background_color":"#030a1c","theme_color":"#030a1c","icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}]},ensure_ascii=False,indent=1)+"\n")
 open(f"{OUT}/robots.txt","w").write(f"User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: {SITE}/sitemap.xml\n")
-pages = ["index.html"]
+pages = ["index.html", "calitate.html"]
 def alt(p): return "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{loc_url(l, p)}"/>' for l in LANGS) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{loc_url("ro", p)}"/>'
 open(f"{OUT}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
     + "".join(f"<url><loc>{loc_url(l, p)}</loc><lastmod>{dt.date.today().isoformat()}</lastmod>{alt(p)}</url>\n" for p in pages for l in LANGS) + "</urlset>\n")

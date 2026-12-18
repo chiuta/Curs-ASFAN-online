@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-18",
+ "measures": {
+  "ro": [
+   "CSP strictă: default-src „none”, stiluri și scripturi doar de pe acest domeniu, fără „unsafe-inline”",
+   "Fără cookie-uri, fără urmărire, fără scripturi sau fonturi de la terți; fonturi locale",
+   "localStorage doar pentru tema vizuală",
+   "Referrer: no-referrer; 8 limbi cu hreflang, JSON-LD, sitemap, robots, manifest",
+   "Calendar ICS generat local"
+  ],
+  "en": [
+   "Strict CSP: default-src 'none', styles and scripts only from this domain, no 'unsafe-inline'",
+   "No cookies, tracking, third-party scripts or fonts; local fonts",
+   "localStorage used only for the visual theme",
+   "Referrer: no-referrer; 8 languages with hreflang, JSON-LD, sitemap, robots, manifest",
+   "ICS calendar generated locally"
+  ]
+ }
+}
